@@ -1,6 +1,6 @@
 {
   "owner": "github-seo-auto-publisher-v1",
-  "enabled": true,
+  "enabled": false,
   "site": "https://www.zavronsolutions.com",
   "branch": "main",
   "profile": "default",
