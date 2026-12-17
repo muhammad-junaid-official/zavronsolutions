@@ -1,9 +1,31 @@
 {
   "owner": "github-seo-auto-publisher-v1",
-  "checkedAt": "2026-12-17T14:38:44.707Z",
-  "eligible": 0,
-  "processed": 0,
-  "pending": 0,
+  "checkedAt": "2026-12-17T15:00:49.471Z",
+  "eligible": 10,
+  "processed": 1,
+  "pending": 1,
   "missingSecrets": 0,
-  "rows": []
+  "rows": [
+    {
+      "slug": "optimizing-b2b-website-performance",
+      "title": "Optimizing B2B Website Performance for High-Value Lead Acquisition",
+      "date": "2026-12-17T14:48:51.963Z",
+      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
+      "deliveries": {
+        "facebook": {
+          "status": "pending",
+          "url": ""
+        },
+        "instagram": {
+          "status": "pending",
+          "url": ""
+        },
+        "linkedin": {
+          "status": "pending",
+          "url": ""
+        }
+      },
+      "updatedAt": "2026-12-17T15:00:46.477Z"
+    }
+  ]
 }
