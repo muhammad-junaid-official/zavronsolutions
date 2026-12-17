@@ -1,0 +1,31 @@
+# github-seo-auto-publisher-v1
+name: SEO Social Publisher
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "7/30 * * * *"
+permissions:
+  contents: write
+concurrency:
+  group: github-seo-social-publisher
+  cancel-in-progress: false
+jobs:
+  shares:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node .seo-publisher/social-run.mjs
+        env:
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          SEO_GITHUB_TOKEN: ${{ secrets.SEO_GITHUB_TOKEN || github.token }}
+          ZAVRON_ADMIN_EMAIL: ${{ secrets.ZAVRON_ADMIN_EMAIL }}
+          ZAVRON_ADMIN_PASSWORD: ${{ secrets.ZAVRON_ADMIN_PASSWORD }}
+          SOCIAL_UPLOAD_POST_KEY: ${{ secrets.SOCIAL_UPLOAD_POST_KEY }}
+          SOCIAL_FACEBOOK_PAGE_TOKEN: ${{ secrets.SOCIAL_FACEBOOK_PAGE_TOKEN }}
+          SOCIAL_TELEGRAM_TOKEN: ${{ secrets.SOCIAL_TELEGRAM_TOKEN }}

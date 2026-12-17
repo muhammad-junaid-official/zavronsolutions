@@ -1,0 +1,24 @@
+{
+  "owner": "github-seo-auto-publisher-v1",
+  "enabled": true,
+  "site": "https://www.zavronsolutions.com",
+  "branch": "main",
+  "profile": "default",
+  "platforms": [
+    "facebook",
+    "instagram",
+    "linkedin"
+  ],
+  "targets": {
+    "facebook": "1311009522100278",
+    "linkedin": "144705016",
+    "pinterest": "",
+    "gbp": "",
+    "telegram": "",
+    "directFacebook": ""
+  },
+  "count": 1,
+  "frequency": "30",
+  "extra": "#ZavronSolutions #WebDevelopment",
+  "startAt": "2026-12-17T14:37:50.150Z"
+}
