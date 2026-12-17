@@ -3,7 +3,7 @@ name: SEO Social Publisher
 on:
   workflow_dispatch:
   schedule:
-    - cron: "7/30 * * * *"
+    - cron: "7/15 * * * *"
 permissions:
   contents: write
 concurrency:
