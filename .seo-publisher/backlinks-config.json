@@ -1,0 +1,12 @@
+{
+  "owner": "github-seo-auto-publisher-v1",
+  "enabled": true,
+  "branch": "main",
+  "site": "https://www.zavronsolutions.com",
+  "frequency": "daily",
+  "sources": [
+    "https://www.linkedin.com/feed/update/urn:li:share:7539343856086032384/",
+    "https://www.facebook.com/1311009522100278_122138653023461835",
+    "https://github.com/muhammad-junaid-official/zavronsolutions"
+  ]
+}
