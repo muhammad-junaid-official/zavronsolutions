@@ -1,15 +1,159 @@
 {
   "owner": "github-seo-auto-publisher-v1",
-  "checkedAt": "2026-12-17T15:00:49.471Z",
+  "checkedAt": "2026-12-17T15:03:45.369Z",
   "eligible": 10,
-  "processed": 1,
-  "pending": 1,
+  "processed": 10,
+  "pending": 9,
   "missingSecrets": 0,
   "rows": [
     {
-      "slug": "optimizing-b2b-website-performance",
-      "title": "Optimizing B2B Website Performance for High-Value Lead Acquisition",
-      "date": "2026-12-17T14:48:51.963Z",
+      "slug": "website-localization-for-us-regional-service-businesses",
+      "title": "Website Localization for US Regional Service Businesses: A Growth Guide",
+      "date": "2026-12-17T14:51:43.640Z",
+      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
+      "deliveries": {
+        "facebook": {
+          "status": "deferred",
+          "url": "",
+          "note": "Provider quota or plan restriction; will recheck."
+        },
+        "instagram": {
+          "status": "deferred",
+          "url": "",
+          "note": "Provider quota or plan restriction; will recheck."
+        },
+        "linkedin": {
+          "status": "deferred",
+          "url": "",
+          "note": "Provider quota or plan restriction; will recheck."
+        }
+      },
+      "updatedAt": "2026-12-17T15:03:42.377Z"
+    },
+    {
+      "slug": "wordpress-editorial-approval-workflow",
+      "title": "Mastering the WordPress Editorial Approval Workflow for Teams",
+      "date": "2026-12-17T14:51:37.457Z",
+      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
+      "deliveries": {
+        "facebook": {
+          "status": "deferred",
+          "url": "",
+          "note": "Provider quota or plan restriction; will recheck."
+        },
+        "instagram": {
+          "status": "deferred",
+          "url": "",
+          "note": "Provider quota or plan restriction; will recheck."
+        },
+        "linkedin": {
+          "status": "deferred",
+          "url": "",
+          "note": "Provider quota or plan restriction; will recheck."
+        }
+      },
+      "updatedAt": "2026-12-17T15:03:36.261Z"
+    },
+    {
+      "slug": "woocommerce-product-variation-ux-zavron-admin",
+      "title": "Optimizing WooCommerce Product Variation UX For Zavron Admin Growth",
+      "date": "2026-12-17T14:51:32.181Z",
+      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
+      "deliveries": {
+        "facebook": {
+          "status": "deferred",
+          "url": "",
+          "note": "Provider quota or plan restriction; will recheck."
+        },
+        "instagram": {
+          "status": "deferred",
+          "url": "",
+          "note": "Provider quota or plan restriction; will recheck."
+        },
+        "linkedin": {
+          "status": "deferred",
+          "url": "",
+          "note": "Provider quota or plan restriction; will recheck."
+        }
+      },
+      "updatedAt": "2026-12-17T15:03:29.783Z"
+    },
+    {
+      "slug": "website-lead-form-spam-prevention-design",
+      "title": "Website Lead Form Spam Prevention Design: Keeping Inquiries Clean",
+      "date": "2026-12-17T14:51:26.806Z",
+      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
+      "deliveries": {
+        "facebook": {
+          "status": "deferred",
+          "url": "",
+          "note": "Provider quota or plan restriction; will recheck."
+        },
+        "instagram": {
+          "status": "deferred",
+          "url": "",
+          "note": "Provider quota or plan restriction; will recheck."
+        },
+        "linkedin": {
+          "status": "deferred",
+          "url": "",
+          "note": "Provider quota or plan restriction; will recheck."
+        }
+      },
+      "updatedAt": "2026-12-17T15:03:23.557Z"
+    },
+    {
+      "slug": "b2b-saas-pricing-page-comparison-tables",
+      "title": "Optimizing B2B SaaS Pricing Page Comparison Tables for Conversions",
+      "date": "2026-12-17T14:51:20.675Z",
+      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
+      "deliveries": {
+        "facebook": {
+          "status": "deferred",
+          "url": "",
+          "note": "Provider quota or plan restriction; will recheck."
+        },
+        "instagram": {
+          "status": "deferred",
+          "url": "",
+          "note": "Provider quota or plan restriction; will recheck."
+        },
+        "linkedin": {
+          "status": "deferred",
+          "url": "",
+          "note": "Provider quota or plan restriction; will recheck."
+        }
+      },
+      "updatedAt": "2026-12-17T15:03:17.050Z"
+    },
+    {
+      "slug": "ecommerce-faceted-navigation-design-optimization",
+      "title": "Ecommerce Faceted Navigation Design: Enhancing User Experience and SEO",
+      "date": "2026-12-17T14:51:14.008Z",
+      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
+      "deliveries": {
+        "facebook": {
+          "status": "deferred",
+          "url": "",
+          "note": "Provider quota or plan restriction; will recheck."
+        },
+        "instagram": {
+          "status": "deferred",
+          "url": "",
+          "note": "Provider quota or plan restriction; will recheck."
+        },
+        "linkedin": {
+          "status": "deferred",
+          "url": "",
+          "note": "Provider quota or plan restriction; will recheck."
+        }
+      },
+      "updatedAt": "2026-12-17T15:03:09.978Z"
+    },
+    {
+      "slug": "service-business-website-crm-form-routing-admin",
+      "title": "Service Business Website CRM Form Routing For Zavron Admin Efficiency",
+      "date": "2026-12-17T14:51:08.142Z",
       "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
       "deliveries": {
         "facebook": {
@@ -25,7 +169,70 @@
           "url": ""
         }
       },
-      "updatedAt": "2026-12-17T15:00:46.477Z"
+      "updatedAt": "2026-12-17T15:03:03.345Z"
+    },
+    {
+      "slug": "wordpress-staging-content-freeze-checklist",
+      "title": "WordPress Staging Content Freeze Checklist for Seamless Deployments",
+      "date": "2026-12-17T14:51:02.753Z",
+      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
+      "deliveries": {
+        "facebook": {
+          "status": "pending",
+          "url": ""
+        },
+        "instagram": {
+          "status": "pending",
+          "url": ""
+        },
+        "linkedin": {
+          "status": "pending",
+          "url": ""
+        }
+      },
+      "updatedAt": "2026-12-17T15:02:56.942Z"
+    },
+    {
+      "slug": "woocommerce-b2b-quote-request-workflow",
+      "title": "Streamlining the WooCommerce B2B Quote Request Workflow for Sales",
+      "date": "2026-12-17T14:50:57.781Z",
+      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
+      "deliveries": {
+        "facebook": {
+          "status": "pending",
+          "url": ""
+        },
+        "instagram": {
+          "status": "pending",
+          "url": ""
+        },
+        "linkedin": {
+          "status": "pending",
+          "url": ""
+        }
+      },
+      "updatedAt": "2026-12-17T15:02:50.426Z"
+    },
+    {
+      "slug": "optimizing-b2b-website-performance",
+      "title": "Optimizing B2B Website Performance for High-Value Lead Acquisition",
+      "date": "2026-12-17T14:48:51.963Z",
+      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
+      "deliveries": {
+        "facebook": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122138653023461835"
+        },
+        "instagram": {
+          "status": "failed",
+          "url": ""
+        },
+        "linkedin": {
+          "status": "published",
+          "url": "https://www.linkedin.com/feed/update/urn:li:share:7539343856086032384/"
+        }
+      },
+      "updatedAt": "2026-12-17T15:02:43.865Z"
     }
   ]
 }
