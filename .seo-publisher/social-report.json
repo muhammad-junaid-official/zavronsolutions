@@ -1,11 +1,29 @@
 {
   "owner": "github-seo-auto-publisher-v1",
-  "checkedAt": "2026-12-18T07:36:45.726Z",
-  "eligible": 11,
+  "checkedAt": "2026-12-18T07:53:36.196Z",
+  "eligible": 12,
   "processed": 1,
   "pending": 9,
   "missingSecrets": 0,
   "rows": [
+    {
+      "slug": "wordpress-content-approval-permissions",
+      "title": "Mastering WordPress Content Approval Permissions: A Scaling Guide",
+      "date": "2026-12-18T07:51:51.985Z",
+      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122138784003461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhFQwFSCeYy/",
+          "note": "Instagram confirmed media ID 18108177527651653."
+        }
+      },
+      "updatedAt": "2026-12-18T07:53:32.955Z"
+    },
     {
       "slug": "service-page-conversion-audits-lead-generation",
       "title": "Service Page Conversion Audits: A Practical US Guide",
