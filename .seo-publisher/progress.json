@@ -1,19 +1,14 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "55e64d5a-76ce-4b2e-8a03-c289468ec968",
-  "processed": 0,
+  "processed": 1,
   "published": 0,
-  "drafts": 0,
-  "pending": {
-    "slug": "woocommerce-wholesale-account-design",
-    "title": "WooCommerce Wholesale Account Design: B2B Portal Guide",
-    "keyword": "WooCommerce wholesale account design",
-    "status": "draft"
-  },
+  "drafts": 1,
+  "pending": null,
   "activeRun": {
     "id": "cbbeb3ef-2f52-4376-8114-6799be17f6c7",
     "target": 1,
-    "done": 0
+    "done": 1
   },
-  "updated": "2026-12-18T07:45:59.971Z"
+  "updated": "2026-12-18T07:46:04.448Z"
 }
