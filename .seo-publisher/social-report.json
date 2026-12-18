@@ -1,11 +1,191 @@
 {
   "owner": "github-seo-auto-publisher-v1",
-  "checkedAt": "2026-12-18T07:53:36.196Z",
-  "eligible": 12,
-  "processed": 1,
+  "checkedAt": "2026-12-18T15:26:02.381Z",
+  "eligible": 22,
+  "processed": 5,
   "pending": 9,
   "missingSecrets": 0,
   "rows": [
+    {
+      "slug": "website-integration-testing-checklist",
+      "title": "Website Integration Testing Checklist for Secure Systems",
+      "date": "2026-12-18T14:48:40.239Z",
+      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122138877825461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhGEiIXmg1H/",
+          "note": "Instagram confirmed media ID 18218069455362311."
+        }
+      },
+      "updatedAt": "2026-12-18T15:25:58.844Z"
+    },
+    {
+      "slug": "ecommerce-stock-notification-ux",
+      "title": "Ecommerce Stock Notification UX Strategies to Boost Sales",
+      "date": "2026-12-18T14:48:26.574Z",
+      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122138877375461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhGEeADGv5n/",
+          "note": "Instagram confirmed media ID 18164521561507869."
+        }
+      },
+      "updatedAt": "2026-12-18T15:25:24.748Z"
+    },
+    {
+      "slug": "local-business-website-service-area-pages",
+      "title": "Mastering Local Business Website Service Area Pages for SEO",
+      "date": "2026-12-18T14:47:43.032Z",
+      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122138876943461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhGEZ2WmjFO/",
+          "note": "Instagram confirmed media ID 17907708639609640."
+        }
+      },
+      "updatedAt": "2026-12-18T15:24:51.148Z"
+    },
+    {
+      "slug": "b2b-service-page-trust-signals",
+      "title": "Optimizing B2B Service Page Trust Signals for Conversions",
+      "date": "2026-12-18T14:47:28.293Z",
+      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122138876571461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhGEVp1mn5H/",
+          "note": "Instagram confirmed media ID 18109792337345945."
+        }
+      },
+      "updatedAt": "2026-12-18T15:24:16.884Z"
+    },
+    {
+      "slug": "wordpress-media-library-governance",
+      "title": "WordPress Media Library Governance: Best Practices for Growth",
+      "date": "2026-12-18T14:47:18.547Z",
+      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122138872035461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhGERPTGh9o/",
+          "note": "Instagram confirmed media ID 18476042281138045."
+        }
+      },
+      "updatedAt": "2026-12-18T15:23:41.605Z"
+    },
+    {
+      "slug": "responsive-navigation-usability-audits",
+      "title": "Responsive Navigation Usability Audits: A Guide for US SMBs",
+      "date": "2026-12-18T14:46:31.290Z",
+      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122138871759461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhGBQfxGv2r/",
+          "note": "Instagram confirmed media ID 18461131621192318."
+        }
+      },
+      "updatedAt": "2026-12-18T14:57:15.693Z"
+    },
+    {
+      "slug": "website-contact-form-conversion-tracking",
+      "title": "Website Contact Form Conversion Tracking: A Complete Guide",
+      "date": "2026-12-18T14:46:21.193Z",
+      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122138871477461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhGBNwOEXR1/",
+          "note": "Instagram confirmed media ID 18033646790944107."
+        }
+      },
+      "updatedAt": "2026-12-18T14:56:52.784Z"
+    },
+    {
+      "slug": "ecommerce-return-policy-page-design",
+      "title": "Ecommerce Return Policy Page Design: Guide for US Stores",
+      "date": "2026-12-18T14:46:05.492Z",
+      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122138871189461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhGBKuxDF5J/",
+          "note": "Instagram confirmed media ID 17930286492199916."
+        }
+      },
+      "updatedAt": "2026-12-18T14:56:27.983Z"
+    },
+    {
+      "slug": "agency-website-project-scoping-guide",
+      "title": "Agency Website Project Scoping: A Guide to Success",
+      "date": "2026-12-18T14:45:51.868Z",
+      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122138871099461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhGBHjZieio/",
+          "note": "Instagram confirmed media ID 18183566527450731."
+        }
+      },
+      "updatedAt": "2026-12-18T14:56:03.408Z"
+    },
+    {
+      "slug": "website-development-and-its-importance-for-small-business",
+      "title": "Website Development and its Importance for US Small Business",
+      "date": "2026-12-18T09:20:31.592Z",
+      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122138870907461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhGBDZLHdnk/",
+          "note": "Instagram confirmed media ID 17943196551124784."
+        }
+      },
+      "updatedAt": "2026-12-18T14:55:31.157Z"
+    },
     {
       "slug": "wordpress-content-approval-permissions",
       "title": "Mastering WordPress Content Approval Permissions: A Scaling Guide",
