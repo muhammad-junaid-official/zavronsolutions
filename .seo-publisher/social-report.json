@@ -1,11 +1,30 @@
 {
   "owner": "github-seo-auto-publisher-v1",
-  "checkedAt": "2026-12-18T05:04:19.845Z",
-  "eligible": 10,
-  "processed": 10,
+  "checkedAt": "2026-12-18T07:19:39.731Z",
+  "eligible": 11,
+  "processed": 1,
   "pending": 9,
   "missingSecrets": 0,
   "rows": [
+    {
+      "slug": "service-page-conversion-audits-lead-generation",
+      "title": "Service Page Conversion Audits: A Practical US Guide",
+      "date": "2026-12-18T07:17:59.606Z",
+      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 401; review connection and account."
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 401; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-18T07:19:37.083Z"
+    },
     {
       "slug": "website-localization-for-us-regional-service-businesses",
       "title": "Website Localization for US Regional Service Businesses: A Growth Guide",
