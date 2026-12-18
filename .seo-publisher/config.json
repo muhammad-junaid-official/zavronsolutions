@@ -1,0 +1,31 @@
+{
+  "owner": "github-seo-auto-publisher-v1",
+  "settings": {
+    "branch": "main",
+    "site": "https://www.zavronsolutions.com",
+    "root": "blog",
+    "urlPrefix": "/blog",
+    "format": "zavron",
+    "niche": "US web development, WordPress, ecommerce, SEO & digital marketing for small businesses. Target Zavron SEO 100: 50–60 char title, 140–160 char meta, keyword in both plus slug, opening & H2; 1200+ words, 4+ H2s, natural keyword use, relevant internal links, FAQs; no stuffing or invented claims.",
+    "country": "United States",
+    "language": "English",
+    "tone": "Professional, helpful, specific, non-promotional",
+    "words": 1300,
+    "keywords": "Service page conversion audits\nWooCommerce wholesale account design\nWordPress content approval permissions\nAgency website project scoping\nEcommerce return policy page design\nWebsite contact form conversion tracking\nResponsive navigation usability audits\nWordPress media library governance\nB2B service page trust signals\nLocal business website service area pages\nEcommerce stock notification UX\nWebsite integration testing checklist",
+    "model": "gemini-3.1-flash-lite",
+    "times": "09:00",
+    "days": "1,2,3,4,5",
+    "mode": "publish",
+    "enabled": true,
+    "liveApproved": true,
+    "category": "web-development",
+    "author": "Muhammad Junaid",
+    "scheduleLimit": 0,
+    "perRun": 1,
+    "timezone": "America/New_York",
+    "duration": "continuous",
+    "startDate": "2026-12-18",
+    "endDate": "",
+    "scheduleId": "55e64d5a-76ce-4b2e-8a03-c289468ec968"
+  }
+}

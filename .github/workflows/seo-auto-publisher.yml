@@ -1,0 +1,40 @@
+# github-seo-auto-publisher-v1
+name: SEO Auto Publisher
+on:
+  workflow_dispatch:
+    inputs:
+      continuation:
+        description: Resume a saved batch (internal)
+        required: false
+        type: string
+  schedule:
+    - cron: '0 9 * * 1,2,3,4,5'
+      timezone: "America/New_York"
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: github-seo-auto-publisher
+  cancel-in-progress: false
+jobs:
+  article:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Generate and save article
+        run: node .seo-publisher/run.mjs
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SEO_GITHUB_TOKEN: ${{ secrets.SEO_GITHUB_TOKEN || github.token }}
+          VERCEL_DEPLOY_HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+          ZAVRON_ADMIN_EMAIL: ${{ secrets.ZAVRON_ADMIN_EMAIL }}
+          ZAVRON_ADMIN_PASSWORD: ${{ secrets.ZAVRON_ADMIN_PASSWORD }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          SCHEDULE_CONTINUATION: ${{ inputs.continuation }}
+          SCHEDULE_DISPATCH_TOKEN: ${{ github.token }}
