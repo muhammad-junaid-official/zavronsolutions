@@ -1,21 +1,22 @@
 {
   "owner": "github-seo-auto-publisher-v1",
-  "enabled": false,
+  "enabled": true,
   "site": "https://www.zavronsolutions.com",
   "branch": "main",
-  "profile": "default",
+  "profile": "",
   "platforms": [
-    "facebook",
-    "instagram",
-    "linkedin"
+    "facebook-direct",
+    "instagram-direct"
   ],
   "targets": {
-    "facebook": "1311009522100278",
-    "linkedin": "144705016",
+    "facebook": "",
+    "linkedin": "",
     "pinterest": "",
     "gbp": "",
     "telegram": "",
-    "directFacebook": ""
+    "directFacebook": "1311009522100278",
+    "directInstagram": "17841412009595418",
+    "instagramMode": "facebook"
   },
   "count": 10,
   "frequency": "15",
