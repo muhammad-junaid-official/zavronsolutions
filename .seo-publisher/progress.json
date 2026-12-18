@@ -1,19 +1,14 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "55e64d5a-76ce-4b2e-8a03-c289468ec968",
-  "processed": 1,
-  "published": 0,
+  "processed": 2,
+  "published": 1,
   "drafts": 1,
-  "pending": {
-    "slug": "wordpress-content-approval-permissions",
-    "title": "Mastering WordPress Content Approval Permissions: A Scaling Guide",
-    "keyword": "WordPress content approval permissions",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "0e200e91-88a3-4c1d-bd60-9163f7b0cd51",
     "target": 1,
-    "done": 0
+    "done": 1
   },
-  "updated": "2026-12-18T07:51:48.612Z"
+  "updated": "2026-12-18T07:51:52.004Z"
 }
