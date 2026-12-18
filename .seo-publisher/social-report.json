@@ -1,6 +1,6 @@
 {
   "owner": "github-seo-auto-publisher-v1",
-  "checkedAt": "2026-12-18T07:19:39.731Z",
+  "checkedAt": "2026-12-18T07:36:45.726Z",
   "eligible": 11,
   "processed": 1,
   "pending": 9,
@@ -13,17 +13,16 @@
       "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
       "deliveries": {
         "facebook-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 401; review connection and account."
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122138782233461835"
         },
         "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 401; review connection and account."
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhFO1udjcq-/",
+          "note": "Instagram confirmed media ID 18116858240350203."
         }
       },
-      "updatedAt": "2026-12-18T07:19:37.083Z"
+      "updatedAt": "2026-12-18T07:36:42.536Z"
     },
     {
       "slug": "website-localization-for-us-regional-service-businesses",
