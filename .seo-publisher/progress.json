@@ -4,11 +4,16 @@
   "processed": 0,
   "published": 0,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "woocommerce-wholesale-account-design",
+    "title": "WooCommerce Wholesale Account Design: B2B Portal Guide",
+    "keyword": "WooCommerce wholesale account design",
+    "status": "draft"
+  },
   "activeRun": {
     "id": "cbbeb3ef-2f52-4376-8114-6799be17f6c7",
     "target": 1,
     "done": 0
   },
-  "updated": "2026-12-18T07:45:45.113Z"
+  "updated": "2026-12-18T07:45:59.971Z"
 }
