@@ -4,11 +4,16 @@
   "processed": 1,
   "published": 0,
   "drafts": 1,
-  "pending": null,
+  "pending": {
+    "slug": "wordpress-content-approval-permissions",
+    "title": "Mastering WordPress Content Approval Permissions: A Scaling Guide",
+    "keyword": "WordPress content approval permissions",
+    "status": "published"
+  },
   "activeRun": {
     "id": "0e200e91-88a3-4c1d-bd60-9163f7b0cd51",
     "target": 1,
     "done": 0
   },
-  "updated": "2026-12-18T07:51:36.561Z"
+  "updated": "2026-12-18T07:51:48.612Z"
 }
