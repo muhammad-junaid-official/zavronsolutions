@@ -5,6 +5,10 @@
   "published": 0,
   "drafts": 0,
   "pending": null,
-  "activeRun": null,
-  "updated": "2026-12-18T07:44:09.900Z"
+  "activeRun": {
+    "id": "cbbeb3ef-2f52-4376-8114-6799be17f6c7",
+    "target": 1,
+    "done": 0
+  },
+  "updated": "2026-12-18T07:45:45.113Z"
 }
