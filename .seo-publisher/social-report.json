@@ -1,6 +1,6 @@
 {
   "owner": "github-seo-auto-publisher-v1",
-  "checkedAt": "2026-12-17T15:03:45.369Z",
+  "checkedAt": "2026-12-18T05:04:19.845Z",
   "eligible": 10,
   "processed": 10,
   "pending": 9,
@@ -26,9 +26,19 @@
           "status": "deferred",
           "url": "",
           "note": "Provider quota or plan restriction; will recheck."
+        },
+        "facebook-direct": {
+          "status": "skipped",
+          "url": "",
+          "note": "Already submitted through the alternate connection route."
+        },
+        "instagram-direct": {
+          "status": "skipped",
+          "url": "",
+          "note": "Already submitted through the alternate connection route."
         }
       },
-      "updatedAt": "2026-12-17T15:03:42.377Z"
+      "updatedAt": "2026-12-18T05:04:16.993Z"
     },
     {
       "slug": "wordpress-editorial-approval-workflow",
@@ -50,9 +60,19 @@
           "status": "deferred",
           "url": "",
           "note": "Provider quota or plan restriction; will recheck."
+        },
+        "facebook-direct": {
+          "status": "skipped",
+          "url": "",
+          "note": "Already submitted through the alternate connection route."
+        },
+        "instagram-direct": {
+          "status": "skipped",
+          "url": "",
+          "note": "Already submitted through the alternate connection route."
         }
       },
-      "updatedAt": "2026-12-17T15:03:36.261Z"
+      "updatedAt": "2026-12-18T05:04:12.185Z"
     },
     {
       "slug": "woocommerce-product-variation-ux-zavron-admin",
@@ -74,9 +94,19 @@
           "status": "deferred",
           "url": "",
           "note": "Provider quota or plan restriction; will recheck."
+        },
+        "facebook-direct": {
+          "status": "skipped",
+          "url": "",
+          "note": "Already submitted through the alternate connection route."
+        },
+        "instagram-direct": {
+          "status": "skipped",
+          "url": "",
+          "note": "Already submitted through the alternate connection route."
         }
       },
-      "updatedAt": "2026-12-17T15:03:29.783Z"
+      "updatedAt": "2026-12-18T05:04:07.350Z"
     },
     {
       "slug": "website-lead-form-spam-prevention-design",
@@ -98,9 +128,19 @@
           "status": "deferred",
           "url": "",
           "note": "Provider quota or plan restriction; will recheck."
+        },
+        "facebook-direct": {
+          "status": "skipped",
+          "url": "",
+          "note": "Already submitted through the alternate connection route."
+        },
+        "instagram-direct": {
+          "status": "skipped",
+          "url": "",
+          "note": "Already submitted through the alternate connection route."
         }
       },
-      "updatedAt": "2026-12-17T15:03:23.557Z"
+      "updatedAt": "2026-12-18T05:04:02.573Z"
     },
     {
       "slug": "b2b-saas-pricing-page-comparison-tables",
@@ -122,9 +162,19 @@
           "status": "deferred",
           "url": "",
           "note": "Provider quota or plan restriction; will recheck."
+        },
+        "facebook-direct": {
+          "status": "skipped",
+          "url": "",
+          "note": "Already submitted through the alternate connection route."
+        },
+        "instagram-direct": {
+          "status": "skipped",
+          "url": "",
+          "note": "Already submitted through the alternate connection route."
         }
       },
-      "updatedAt": "2026-12-17T15:03:17.050Z"
+      "updatedAt": "2026-12-18T05:03:57.663Z"
     },
     {
       "slug": "ecommerce-faceted-navigation-design-optimization",
@@ -146,9 +196,19 @@
           "status": "deferred",
           "url": "",
           "note": "Provider quota or plan restriction; will recheck."
+        },
+        "facebook-direct": {
+          "status": "skipped",
+          "url": "",
+          "note": "Already submitted through the alternate connection route."
+        },
+        "instagram-direct": {
+          "status": "skipped",
+          "url": "",
+          "note": "Already submitted through the alternate connection route."
         }
       },
-      "updatedAt": "2026-12-17T15:03:09.978Z"
+      "updatedAt": "2026-12-18T05:03:53.129Z"
     },
     {
       "slug": "service-business-website-crm-form-routing-admin",
@@ -167,9 +227,19 @@
         "linkedin": {
           "status": "pending",
           "url": ""
+        },
+        "facebook-direct": {
+          "status": "skipped",
+          "url": "",
+          "note": "Already submitted through the alternate connection route."
+        },
+        "instagram-direct": {
+          "status": "skipped",
+          "url": "",
+          "note": "Already submitted through the alternate connection route."
         }
       },
-      "updatedAt": "2026-12-17T15:03:03.345Z"
+      "updatedAt": "2026-12-18T05:03:48.545Z"
     },
     {
       "slug": "wordpress-staging-content-freeze-checklist",
@@ -188,9 +258,19 @@
         "linkedin": {
           "status": "pending",
           "url": ""
+        },
+        "facebook-direct": {
+          "status": "skipped",
+          "url": "",
+          "note": "Already submitted through the alternate connection route."
+        },
+        "instagram-direct": {
+          "status": "skipped",
+          "url": "",
+          "note": "Already submitted through the alternate connection route."
         }
       },
-      "updatedAt": "2026-12-17T15:02:56.942Z"
+      "updatedAt": "2026-12-18T05:03:44.129Z"
     },
     {
       "slug": "woocommerce-b2b-quote-request-workflow",
@@ -209,9 +289,19 @@
         "linkedin": {
           "status": "pending",
           "url": ""
+        },
+        "facebook-direct": {
+          "status": "skipped",
+          "url": "",
+          "note": "Already submitted through the alternate connection route."
+        },
+        "instagram-direct": {
+          "status": "skipped",
+          "url": "",
+          "note": "Already submitted through the alternate connection route."
         }
       },
-      "updatedAt": "2026-12-17T15:02:50.426Z"
+      "updatedAt": "2026-12-18T05:03:39.494Z"
     },
     {
       "slug": "optimizing-b2b-website-performance",
@@ -230,9 +320,19 @@
         "linkedin": {
           "status": "published",
           "url": "https://www.linkedin.com/feed/update/urn:li:share:7539343856086032384/"
+        },
+        "facebook-direct": {
+          "status": "skipped",
+          "url": "",
+          "note": "Already submitted through the alternate connection route."
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhE9TZBnoX2/",
+          "note": "Instagram confirmed media ID 18166565101499196."
         }
       },
-      "updatedAt": "2026-12-17T15:02:43.865Z"
+      "updatedAt": "2026-12-18T05:03:34.274Z"
     }
   ]
 }
