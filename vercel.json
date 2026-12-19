@@ -78,8 +78,12 @@
           "value": "max-age=63072000"
         },
         {
+          "key": "Cross-Origin-Opener-Policy",
+          "value": "same-origin-allow-popups"
+        },
+        {
           "key": "Content-Security-Policy",
-          "value": "upgrade-insecure-requests"
+          "value": "base-uri 'self'; frame-ancestors 'self'; object-src 'none'; upgrade-insecure-requests"
         }
       ]
     },
@@ -120,7 +124,16 @@
       ]
     },
     {
-      "source": "/(robots.txt|sitemap.xml|llms.txt|llms-full.txt|ads.txt|site.webmanifest)",
+      "source": "/(sitemap.xml|blog-sitemap.xml)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=60, s-maxage=60, stale-while-revalidate=300"
+        }
+      ]
+    },
+    {
+      "source": "/(robots.txt|llms.txt|llms-full.txt|ads.txt|site.webmanifest)",
       "headers": [
         {
           "key": "Cache-Control",
@@ -182,6 +195,10 @@
     {
       "source": "/api/admin/:action",
       "destination": "/api/admin?action=:action"
+    },
+    {
+      "source": "/sitemap.xml",
+      "destination": "/api/blog?sitemap=all"
     },
     {
       "source": "/blog-sitemap.xml",
