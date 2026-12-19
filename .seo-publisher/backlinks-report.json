@@ -1,24 +1,26 @@
 {
   "owner": "github-seo-auto-publisher-v1",
-  "checkedAt": "2026-12-18T09:57:50.594Z",
+  "checkedAt": "2026-12-19T09:34:23.013Z",
   "results": [
     {
       "source": "https://www.linkedin.com/feed/update/urn:li:share:7539343856086032384/",
-      "checkedAt": "2026-12-18T09:57:48.718Z",
+      "checkedAt": "2026-12-19T09:34:20.770Z",
       "status": "not-found",
       "links": [],
-      "note": "No direct website link in returned HTML. JS-rendered links may require manual verification."
+      "note": "No direct website link in returned HTML. JS-rendered links may require manual verification.",
+      "origin": "manual"
     },
     {
       "source": "https://www.facebook.com/1311009522100278_122138653023461835",
-      "checkedAt": "2026-12-18T09:57:49.151Z",
+      "checkedAt": "2026-12-19T09:34:21.298Z",
       "status": "unreachable",
       "links": [],
-      "note": "The remote service returned an unexpected redirect. Verify the canonical API URL; credentials were not forwarded."
+      "note": "The remote service returned an unexpected redirect. Verify the canonical API URL; credentials were not forwarded.",
+      "origin": "manual"
     },
     {
       "source": "https://github.com/muhammad-junaid-official/zavronsolutions",
-      "checkedAt": "2026-12-18T09:57:49.535Z",
+      "checkedAt": "2026-12-19T09:34:21.590Z",
       "status": "verified",
       "links": [
         {
@@ -27,7 +29,12 @@
           "rel": "nofollow"
         }
       ],
-      "note": "Visible link found in returned HTML. Not a guarantee of indexing or ranking credit."
+      "note": "Visible link found in returned HTML. Not a guarantee of indexing or ranking credit.",
+      "origin": "manual"
     }
-  ]
+  ],
+  "checked": 3,
+  "placement": null,
+  "tracked": 3,
+  "confirmedShares": 0
 }
