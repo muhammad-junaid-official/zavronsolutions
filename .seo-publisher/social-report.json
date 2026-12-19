@@ -1,11 +1,29 @@
 {
   "owner": "github-seo-auto-publisher-v1",
-  "checkedAt": "2026-12-18T19:59:26.485Z",
-  "eligible": 23,
+  "checkedAt": "2026-12-19T21:44:18.496Z",
+  "eligible": 24,
   "processed": 1,
   "pending": 9,
   "missingSecrets": 0,
   "rows": [
+    {
+      "slug": "custom-website-development-for-small-businesses",
+      "title": "Custom Website Development for Small Businesses: A Strategic Guide",
+      "date": "2026-12-19T19:39:49.045Z",
+      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139270933461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhJUnRUjksW/",
+          "note": "Instagram confirmed media ID 18130381628317904."
+        }
+      },
+      "updatedAt": "2026-12-19T21:44:15.940Z"
+    },
     {
       "slug": "woocommerce-wholesale-account-design",
       "title": "WooCommerce Wholesale Account Design: B2B Portal Guide",
