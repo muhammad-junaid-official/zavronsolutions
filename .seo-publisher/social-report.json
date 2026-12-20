@@ -1,11 +1,29 @@
 {
   "owner": "github-seo-auto-publisher-v1",
-  "checkedAt": "2026-12-20T17:35:26.291Z",
+  "checkedAt": "2026-12-20T17:37:26.465Z",
   "eligible": 35,
-  "processed": 10,
+  "processed": 1,
   "pending": 9,
   "missingSecrets": 0,
   "rows": [
+    {
+      "slug": "how-to-optimize-your-website-for-chatgpt-search",
+      "title": "How to optimize your website for ChatGPT search: A 2026 Guide",
+      "date": "2026-12-20T17:28:21.978Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/how-to-optimize-your-website-for-chatgpt-search.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139458409461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhLdKWgGOpi/",
+          "note": "Instagram confirmed media ID 17903112033405138."
+        }
+      },
+      "updatedAt": "2026-12-20T17:37:23.851Z"
+    },
     {
       "slug": "how-to-improve-organic-website-traffic",
       "title": "Proven Strategies: How to Improve Organic Website Traffic in 2026",
