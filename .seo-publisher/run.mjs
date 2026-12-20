@@ -1,9 +1,10 @@
 // github-seo-auto-publisher-v1
 import {readFile} from 'node:fs/promises';
-import {ownerTag,state,runScheduledCampaign,validateConfig,fetchNoRedirect,gh} from './core.mjs';
-const config=JSON.parse(await readFile(new URL('./config.json',import.meta.url),'utf8'));
+import {ownerTag,state,runScheduledCampaign,validateConfig,fetchNoRedirect,gh,schedulePaths} from './core.mjs';
+const slot=process.env.SCHEDULE_SLOT||'';const paths=schedulePaths(slot);
+const config=JSON.parse(await readFile(new URL('./'+paths.configPath.replace(/^\.seo-publisher\//,''),import.meta.url),'utf8'));
 if(config.owner!==ownerTag)throw Error('Unknown config owner.');
-const cfg=validateConfig(config.settings), conn={repository:process.env.GITHUB_REPOSITORY,token:process.env.SEO_GITHUB_TOKEN};
+const cfg=validateConfig(config.settings), conn={repository:process.env.GITHUB_REPOSITORY,token:process.env.SEO_GITHUB_TOKEN,slot};
 if(!cfg.enabled){console.log('Campaign paused. No generation.');process.exit(0)}
 try{
  const result=await runScheduledCampaign(cfg,conn,config.settings,{
@@ -24,7 +25,7 @@ try{
   console.log('Saved batch progress: '+result.remaining+' articles remain.');
   try{
    if(!process.env.SCHEDULE_DISPATCH_TOKEN)throw Error('Workflow dispatch token not available.');
-   await gh({repository:conn.repository,token:process.env.SCHEDULE_DISPATCH_TOKEN},'/actions/workflows/seo-auto-publisher.yml/dispatches','POST',{ref:cfg.branch,inputs:{continuation:result.continuation}});
+   await gh({repository:conn.repository,token:process.env.SCHEDULE_DISPATCH_TOKEN},'/actions/workflows/'+paths.workflowPath.split('/').pop()+'/dispatches','POST',{ref:cfg.branch,inputs:{continuation:result.continuation}});
    console.log('Queued continuation workflow.');
   }catch(e){console.warn('Continuation could not be queued. The next scheduled or manual run will resume the saved batch. '+String(e.message).slice(0,200));}
  }else console.log(result.deferred?'Recoverable article failures: unfinished batch will resume at the next scheduled run.':result.complete?'Campaign article limit or end date reached. No further articles will be generated.':result.upcoming?'Campaign start date has not arrived.':result.stopped?'Schedule paused or changed.':'Scheduled run completed: '+result.processed+' articles.');

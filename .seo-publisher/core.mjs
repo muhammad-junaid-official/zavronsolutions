@@ -258,8 +258,10 @@ function scheduleCrons(cfg){
  const days=cfg.days.split(',').map(Number).sort((a,b)=>a-b);
  return parsePublishingTimes(cfg.times).map(t=>{const [h,m]=t.split(':').map(Number);return m+' '+h+' * * '+days.join(',');});
 }
-function workflowText(cfg){let triggers=scheduleCrons(cfg).map(t=>"    - cron: '"+t+"'\n      timezone: "+JSON.stringify(cfg.timezone||'UTC')).join('\n');return '# '+ownerTag+'\nname: SEO Auto Publisher\non:\n  workflow_dispatch:\n    inputs:\n      continuation:\n        description: Resume a saved batch (internal)\n        required: false\n        type: string\n  schedule:\n'+triggers+'\npermissions:\n  contents: write\n  actions: write\nconcurrency:\n  group: github-seo-auto-publisher\n  cancel-in-progress: false\njobs:\n  article:\n    runs-on: ubuntu-latest\n    timeout-minutes: 40\n    steps:\n      - uses: actions/checkout@v4\n        with:\n          persist-credentials: false\n      - uses: actions/setup-node@v4\n        with:\n          node-version: 22\n      - name: Generate and save article\n        run: node .seo-publisher/run.mjs\n        env:\n          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}\n          SEO_GITHUB_TOKEN: ${{ secrets.SEO_GITHUB_TOKEN || github.token }}\n          VERCEL_DEPLOY_HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}\n          ZAVRON_ADMIN_EMAIL: ${{ secrets.ZAVRON_ADMIN_EMAIL }}\n          ZAVRON_ADMIN_PASSWORD: ${{ secrets.ZAVRON_ADMIN_PASSWORD }}\n          GITHUB_REPOSITORY: ${{ github.repository }}\n          SCHEDULE_CONTINUATION: ${{ inputs.continuation }}\n          SCHEDULE_DISPATCH_TOKEN: ${{ github.token }}\n';}
+function schedulePaths(slot=''){if(slot&&!/^[a-f0-9-]{36}$/.test(slot))throw Error('Invalid schedule ID.');const root=slot?'.seo-publisher/schedules/'+slot+'/':'.seo-publisher/';return {configPath:root+'config.json',pausePath:root+'paused.json',progressPath:root+'progress.json',workflowPath:'.github/workflows/seo-auto-publisher'+(slot?'-'+slot:'')+'.yml'};}
+function workflowText(cfg,slot=''){schedulePaths(slot);let triggers=scheduleCrons(cfg).map(t=>"    - cron: '"+t+"'\n      timezone: "+JSON.stringify(cfg.timezone||'UTC')).join('\n');return '# '+ownerTag+'\nname: SEO Auto Publisher'+(slot?' '+slot.slice(0,8):'')+'\non:\n  workflow_dispatch:\n    inputs:\n      continuation:\n        description: Resume a saved batch (internal)\n        required: false\n        type: string\n  schedule:\n'+triggers+'\npermissions:\n  contents: write\n  actions: write\nconcurrency:\n  group: github-seo-auto-publisher\n  cancel-in-progress: false\njobs:\n  article:\n    runs-on: ubuntu-latest\n    timeout-minutes: 40\n    steps:\n      - uses: actions/checkout@v4\n        with:\n          persist-credentials: false\n      - uses: actions/setup-node@v4\n        with:\n          node-version: 22\n      - name: Generate and save article\n        run: node .seo-publisher/run.mjs\n        env:\n          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}\n          SEO_GITHUB_TOKEN: ${{ secrets.SEO_GITHUB_TOKEN || github.token }}\n          VERCEL_DEPLOY_HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}\n          ZAVRON_ADMIN_EMAIL: ${{ secrets.ZAVRON_ADMIN_EMAIL }}\n          ZAVRON_ADMIN_PASSWORD: ${{ secrets.ZAVRON_ADMIN_PASSWORD }}\n          GITHUB_REPOSITORY: ${{ github.repository }}\n          SCHEDULE_SLOT: '+JSON.stringify(slot)+'\n          SCHEDULE_CONTINUATION: ${{ inputs.continuation }}\n          SCHEDULE_DISPATCH_TOKEN: ${{ github.token }}\n';}
 async function state(conn,branch){
+ const {configPath,pausePath,progressPath}=schedulePaths(conn.slot);
  const base=await head(conn,branch);
  const [m,conf,p]=await Promise.all([manifest(conn,base.sha),getFile(conn,configPath,base.sha),getFile(conn,pausePath,base.sha)]);
  const remote=parseOwned(conf,'automation configuration'),paused=parseOwned(p,'pause state');
@@ -270,6 +272,7 @@ function newScheduleProgress(cfg){return {owner:ownerTag,scheduleId:cfg.schedule
 function scheduleRemaining(cfg,progress){return cfg.scheduleLimit?Math.max(0,cfg.scheduleLimit-(progress?.processed||0)):Infinity;}
 function scheduleResult(progress,status){return {...progress,processed:progress.processed+1,published:progress.published+(status==='published'?1:0),drafts:progress.drafts+(status==='draft'?1:0),pending:null,...(progress.activeRun?{activeRun:{...progress.activeRun,done:progress.activeRun.done+1}}:{}),updated:new Date().toISOString()};}
 async function saveScheduleProgress(conn,cfg,expectedConfig,expected,next){
+ const {configPath,pausePath,progressPath}=schedulePaths(conn.slot);
  const base=await head(conn,cfg.branch);
  const [conf,p,raw]=await Promise.all([getFile(conn,configPath,base.sha),getFile(conn,pausePath,base.sha),getFile(conn,progressPath,base.sha)]);
  const live=parseOwned(conf,'automation configuration'),paused=parseOwned(p,'pause state'),old=parseOwned(raw,'schedule progress');
@@ -279,13 +282,13 @@ async function saveScheduleProgress(conn,cfg,expectedConfig,expected,next){
  await commitFiles(conn,cfg.branch,base,{[progressPath]:JSON.stringify(next,null,2)+'\n'},'SEO Publisher: update campaign progress');
  return next;
 }
-async function setPause(conn,cfg,reason){const base=await head(conn,cfg.branch);parseOwned(await getFile(conn,pausePath,base.sha),'pause state');return commitFiles(conn,cfg.branch,base,{[pausePath]:JSON.stringify({owner:ownerTag,paused:true,reason:safeText(reason,300),date:new Date().toISOString()},null,2)+'\n'},'SEO Publisher: pause automation');}
+async function setPause(conn,cfg,reason){const {pausePath}=schedulePaths(conn.slot);const base=await head(conn,cfg.branch);parseOwned(await getFile(conn,pausePath,base.sha),'pause state');return commitFiles(conn,cfg.branch,base,{[pausePath]:JSON.stringify({owner:ownerTag,paused:true,reason:safeText(reason,300),date:new Date().toISOString()},null,2)+'\n'},'SEO Publisher: pause automation');}
 async function inspectRepo(conn){
  const r=await gh(conn);const branch=r.default_branch;await head(conn,branch);let pkg=null;try{const p=await getFile(conn,'package.json',branch);pkg=p?JSON.parse(p):null;}catch{}
  const deps={...pkg?.dependencies,...pkg?.devDependencies};let framework=deps.next?'Next.js':deps.vite?'Vite / React':deps.astro?'Astro':pkg?'JavaScript project':'Static / other';
  return {name:r.full_name,branch,private:!!r.private,framework,root:pkg?'public/seo-blog':'seo-blog',urlPrefix:'/seo-blog',repoUrl:r.html_url};
 }
-export {parsePublishingTimes,SCHEDULE_ZONES,validDate,durationEnd,scheduleLocalDate,scheduleWindow,isDuplicateError,sameTopic,scheduleCrons,progressPath,newScheduleProgress,scheduleRemaining,scheduleResult,saveScheduleProgress,effectiveGeminiModel,DEFAULT_GEMINI_MODEL,FALLBACK_GEMINI_MODEL,ownerTag,storePath,configPath,pausePath,normalRepo,safeBranch,safePath,safeUrl,defaultConfig,validateConfig,b64decode,b64encode,gh,getFile,parseOwned,head,manifest,commitFiles,normalizeArticle,needsReview,gemini,generate,checkDuplicate,staticUrl,staticHTML,markdown,publishArticle,workflowText,state,setPause,inspectRepo};
+export {schedulePaths,parsePublishingTimes,SCHEDULE_ZONES,validDate,durationEnd,scheduleLocalDate,scheduleWindow,isDuplicateError,sameTopic,scheduleCrons,progressPath,newScheduleProgress,scheduleRemaining,scheduleResult,saveScheduleProgress,effectiveGeminiModel,DEFAULT_GEMINI_MODEL,FALLBACK_GEMINI_MODEL,ownerTag,storePath,configPath,pausePath,normalRepo,safeBranch,safePath,safeUrl,defaultConfig,validateConfig,b64decode,b64encode,gh,getFile,parseOwned,head,manifest,commitFiles,normalizeArticle,needsReview,gemini,generate,checkDuplicate,staticUrl,staticHTML,markdown,publishArticle,workflowText,state,setPause,inspectRepo};
 
 // Zavron-specific adapter reuses the production website's existing admin API.
 const ZAVRON_REPO='muhammad-junaid-official/zavronsolutions';
@@ -445,7 +448,7 @@ function nativeArticle(p){
  for(let i=1;i<bits.length;i+=2){const h=decodeText(bits[i]),b=bits[i+1]||'';if(h.toLowerCase()==='frequently asked questions'){const f=b.split(/<h3>([\s\S]*?)<\/h3>/gi);for(let j=1;j<f.length;j+=2)a.faq.push({question:decodeText(f[j]),answer:paras(f[j+1]||'').join('\n\n')});}else a.sections.push({heading:h,paragraphs:paras(b)});}
  return a;
 }
-async function nativeSave(session,cfg,raw,{draft=false,fromDraft=false}={}){
+async function nativeSave(session,cfg,raw,{draft=false,fromDraft=false,strictLive=false}={}){
  cfg=nativeConfig(cfg);const a=normalizeArticle(raw,cfg), inventory=await nativeInventory(session);
  let existing=null;if(fromDraft){existing=inventory.posts.find(p=>p.id===raw.nativeId&&p.slug===a.slug&&p.status==='draft'&&String(p.contentHtml||'').includes(ZAVRON_MARK));if(!existing)throw Error('Native draft no longer exists or is not owned by this bot.');}
  nativeDuplicate(a,inventory,existing?.id||'');
@@ -454,7 +457,7 @@ async function nativeSave(session,cfg,raw,{draft=false,fromDraft=false}={}){
  const cat=ZAVRON_CATEGORIES[imageCategory]||ZAVRON_CATEGORIES[cfg.category];
  const contentHtml=nativeBody(a,cfg,inventory.records),data={...(existing?{id:existing.id}:{}),title:a.title,slug:a.slug,focusKeyword:a.keyword,category:cfg.category,featuredImage:cat[1],metaDescription:a.description,contentHtml,status:draft?'draft':'published',author:cfg.author};
  const report=nativeSeoReport(data);data.wordCount=report.wordCount;data.seoScore=report.score;
- const qualityHeld=!draft&&report.score<99;if(qualityHeld)data.status='draft';
+ const qualityHeld=!draft&&report.score<99;if(qualityHeld&&strictLive)throw qualityError('Native SEO score '+report.score+' below 99: '+report.issues.join(', '));if(qualityHeld)data.status='draft';
  const {data:result}=await zFetch('post-save',{method:'POST',cookie:session,body:data});
  if(!result.post?.id||result.post.slug!==a.slug||result.post.status!==data.status)throw Error('Native save response did not verify the requested post and status.');
  const record=nativeRecord(result.post);return {record,native:true,postId:result.post.id,verifiedStatus:result.post.status,qualityHeld,seoIssues:report.issues};
@@ -497,7 +500,7 @@ async function runScheduledCampaign(cfg,conn,expectedConfig,{key,email,password,
   let records=native?(await inventory(session)).records:current.articles;
   if(progress?.pending){
    const p=progress.pending, existing=records.find(x=>x.slug===p.slug);
-   if(existing&&existing.title===p.title&&String(existing.keyword).toLowerCase()===p.keyword.toLowerCase()&&(existing.status===p.status||(native&&p.status==='published'&&existing.status==='draft'&&existing.seoScore!=null&&existing.seoScore<99))&&(!native||existing.bot)){
+   if(existing&&existing.title===p.title&&String(existing.keyword).toLowerCase()===p.keyword.toLowerCase()&&existing.status===p.status&&(!native||existing.bot)){
     progress=await saveProgress(conn,cfg,expectedConfig,progress,scheduleResult(progress,existing.status));
     processed++;await onResult({record:existing,native,recovered:true});
     continue;
@@ -513,7 +516,8 @@ async function runScheduledCampaign(cfg,conn,expectedConfig,{key,email,password,
    i--;continue;
   }
   if(cfg.mode==='publish'&&!cfg.liveApproved)throw Error('Live authorization absent.');
-  const draft=cfg.mode!=='publish'||needsReview(a,cfg)||(native&&a.seoScore!=null&&a.seoScore<99);
+  const draft=cfg.mode!=='publish';
+  if(!draft&&(needsReview(a,cfg)||(native&&a.seoScore!=null&&a.seoScore<99))){await onWarning('Live-only quality check: replacing a review-required or low-score topic.');if(++topicFailures>=Math.max(3,Math.min(target,8)))return {processed,complete:false,deferred:true,remaining:target-processed};i--;continue;}
   if(cfg.scheduleId){
    progress=await saveProgress(conn,cfg,expectedConfig,progress,{...progress,pending:{slug:a.slug,title:a.title,keyword:a.keyword,status:draft?'draft':'published'},updated:new Date().toISOString()});
   }else if(!matches(await readState(conn,cfg.branch)))return {processed,stopped:true};
@@ -521,14 +525,14 @@ async function runScheduledCampaign(cfg,conn,expectedConfig,{key,email,password,
   if(!matches(await readState(conn,cfg.branch)))return {processed,stopped:true};
   if(scheduleWindow(cfg,now())!=='active')return {processed,complete:scheduleWindow(cfg,now())==='complete',stopped:true};
   let result;
-  try{result=native?await writeNative(session,cfg,a,{draft}):await writeGit(conn,cfg,a,{draft});}
+  try{result=native?await writeNative(session,cfg,a,{draft,strictLive:!draft}):await writeGit(conn,cfg,a,{draft});}
   catch(e){
-   if(!isDuplicateError(e))throw e;
+   if(!isDuplicateError(e)&&!isArticleRetryable(e))throw e;
    if(cfg.scheduleId)progress=await saveProgress(conn,cfg,expectedConfig,progress,{...progress,pending:null,updated:new Date().toISOString()});
    if(++collisionRetries>3){await onWarning('Repeated destination collisions; unfinished batch will resume on the next scheduled run.');return {processed,complete:false,deferred:true,remaining:target-processed};}
    i--;continue;
   }
-  if(result.record?.status!==(draft?'draft':'published')&&!(native&&!draft&&result.qualityHeld&&result.record?.status==='draft'))throw Error('Scheduled post status was not verified.');
+  if(result.record?.status!==(draft?'draft':'published'))throw Error('Scheduled post status was not verified.');
   if(cfg.scheduleId)progress=await saveProgress(conn,cfg,expectedConfig,progress,scheduleResult(progress,result.record.status));
   processed++;collisionRetries=0;topicFailures=0;
   await onResult(result);

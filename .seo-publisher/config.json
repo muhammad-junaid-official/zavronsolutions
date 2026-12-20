@@ -13,7 +13,7 @@
     "words": 1300,
     "keywords": "Website redesign SEO checklist\nWebsite accessibility best practices for small businesses\nHow to evaluate a web development agency\nWordPress website maintenance checklist\nLocal business website conversion improvements\nEcommerce product page usability\nCustom website development for small businesses\nHow much does a business website cost in the USA\nSigns your business needs a website redesign\nWebsite speed optimization best practices\nMobile-first website design for small businesses\nHow to choose a WordPress development company\nWordPress security best practices\nCommon WordPress website problems and solutions\nWooCommerce store optimization guide\nShopify vs WooCommerce for small businesses\nEcommerce checkout optimization strategies\nHow to reduce ecommerce cart abandonment\nTechnical SEO checklist for business websites\nHow to improve Google indexing for a website\nCore Web Vitals optimization guide\nLocal SEO strategies for US small businesses\nGoogle Business Profile optimization tips\nHow to improve organic website traffic\nOn-page SEO best practices\nSEO vs GEO: understanding the differences\nHow to optimize your website for ChatGPT search\nGenerative Engine Optimization strategies\nAnswer Engine Optimization best practices\nHow AI search engines discover business websites\nHow to improve website visibility in AI search\nUI UX design principles for business websites\nWebsite navigation best practices\nHow to improve landing page conversions\nWebsite forms that generate more leads\nGraphic design trends for small businesses\nWhy brand consistency matters for businesses\nVideo marketing strategies for small businesses\nHow promotional videos improve conversions\nDigital marketing strategies for startups\nHow to generate qualified business leads online\nDigital marketing budget for small businesses\nHow to choose a digital marketing agency\nHealthcare website design best practices\nDental practice website features\nHome care website design requirements\nReal estate website design best practices\nRestaurant website design and online ordering\nLaw firm website design essentials\nWebsite maintenance costs in the USA\nWebsite security checklist for business owners\nHow to hire a professional web developer\nCustom website vs website templates\nWebsite redesign mistakes to avoid\nHow to improve website user experience\nAI tools for web developers in 2027\nWeb development trends for US businesses in 2027",
     "model": "gemini-3.1-flash-lite",
-    "times": "09:00",
+    "times": "08:00",
     "days": "0,1,2,3,4,5,6",
     "mode": "publish",
     "enabled": false,
@@ -21,11 +21,11 @@
     "category": "web-development",
     "author": "Muhammad Junaid",
     "scheduleLimit": 3650,
-    "perRun": 10,
+    "perRun": 20,
     "timezone": "America/New_York",
     "duration": "year",
-    "startDate": "2026-12-18",
-    "endDate": "2027-12-17",
-    "scheduleId": "13569e24-a464-41e2-b968-b41f28187fbc"
+    "startDate": "2026-12-21",
+    "endDate": "2027-12-20",
+    "scheduleId": "39040738-ec7b-45bf-8472-117306319c17"
   }
 }
