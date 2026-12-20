@@ -1,10 +1,10 @@
 {
   "owner": "github-seo-auto-publisher-v1",
-  "checkedAt": "2026-12-19T09:34:23.013Z",
+  "checkedAt": "2026-12-20T09:41:38.802Z",
   "results": [
     {
       "source": "https://www.linkedin.com/feed/update/urn:li:share:7539343856086032384/",
-      "checkedAt": "2026-12-19T09:34:20.770Z",
+      "checkedAt": "2026-12-20T09:41:36.220Z",
       "status": "not-found",
       "links": [],
       "note": "No direct website link in returned HTML. JS-rendered links may require manual verification.",
@@ -12,7 +12,7 @@
     },
     {
       "source": "https://www.facebook.com/1311009522100278_122138653023461835",
-      "checkedAt": "2026-12-19T09:34:21.298Z",
+      "checkedAt": "2026-12-20T09:41:36.795Z",
       "status": "unreachable",
       "links": [],
       "note": "The remote service returned an unexpected redirect. Verify the canonical API URL; credentials were not forwarded.",
@@ -20,7 +20,7 @@
     },
     {
       "source": "https://github.com/muhammad-junaid-official/zavronsolutions",
-      "checkedAt": "2026-12-19T09:34:21.590Z",
+      "checkedAt": "2026-12-20T09:41:37.148Z",
       "status": "verified",
       "links": [
         {
