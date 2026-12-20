@@ -192,6 +192,11 @@ const actions = {
     if (!input.title || !String(input.title).trim()) fail(400, 'Article title is required.');
     const staticSlugs = new Set((await loadStaticPosts(req)).map((p) => p.slug));
     try {
+      // High-resolution cover uses the published article title and category. Existing custom images are preserved.
+      if (String(input.contentHtml || '').includes('<!-- github-seo-auto-publisher-v1:native -->') && ['/assets/og-image.jpg', ...['web-development','wordpress-development','ecommerce-development','seo','local-seo','digital-marketing'].map(x => '/assets/images/' + x + '.png')].includes(String(input.featuredImage || ''))) {
+        const coverSlug = String(input.slug || '').toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0,90);
+        if (coverSlug) input.featuredImage = '/assets/article-covers/' + coverSlug + '.png';
+      }
       const post = await savePost(input, staticSlugs);
       return { success: true, post, url: `/blog/${post.slug}/` };
     } catch (e) { fail(e.status || 500, e.message); }
