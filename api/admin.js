@@ -211,7 +211,7 @@ const actions = {
   async 'audit-run'(req) {
     const origin = originOf(req);
     const [mainXml, blogXml] = await Promise.all([
-      fetch(`${origin}/sitemap.xml`).then((r) => (r.ok ? r.text() : '')).catch(() => ''),
+      fetch(`${origin}/static-sitemap.xml`).then((r) => (r.ok ? r.text() : '')).catch(() => ''),
       fetch(`${origin}/blog-sitemap.xml`).then((r) => (r.ok ? r.text() : '')).catch(() => ''),
     ]);
     let routes = [...new Set([...routesFromSitemap(mainXml), ...routesFromSitemap(blogXml)])];

@@ -337,14 +337,16 @@ class ZavronAdminApp {
       : `<a href="/blog/${esc(post.slug)}/" target="_blank" rel="noopener" class="btn-action">View</a>
          <button class="btn-action" data-seo-edit="/blog/${esc(post.slug)}/">Edit SEO</button>`;
     const cat = CATEGORY_LABELS[post.category] || post.categoryLabel || post.category || 'General';
+    const seoRelatedTags = (() => { try { const m = String(post.contentHtml || '').match(/<!-- gseo-secondary:([A-Za-z0-9+/=]+) -->/); const tags = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(m?.[1] || ''), x => x.charCodeAt(0)))); return Array.isArray(tags) ? tags.filter(x => typeof x === 'string').slice(0,12) : []; } catch { return []; } })();
     return `<tr>
       <td><strong>${esc(post.title)}</strong>${badge}<br><span style="font-size:0.75rem;color:var(--adm-text-muted);">/blog/${esc(post.slug)}/</span></td>
       <td><span style="font-size:0.8rem;background:rgba(255,255,255,0.05);padding:4px 8px;border-radius:4px;">${esc(cat)}</span></td>
-      ${compact ? '' : `<td><span style="color:var(--adm-cyan);font-size:0.85rem;">${esc(post.focusKeyword || '—')}</span></td>`}
+      ${compact ? '' : `<td><span style="color:var(--adm-cyan);font-size:0.85rem;">${esc(post.focusKeyword || '—')}</span>${seoRelatedTags.length ? '<br><small>' + esc(seoRelatedTags.join(', ')) + '</small>' : ''}</td>`}
       ${compact ? '' : `<td>${post.wordCount || 0}</td>`}
       ${compact ? `<td><span style="color:var(--adm-cyan);font-size:0.85rem;">${esc(post.focusKeyword || '—')}</span></td>` : ''}
       <td><span class="seo-score-pill ${scoreClass(post.seoScore || 0)}">${post.seoScore || 0}</span></td>
       <td><span class="seo-score-pill ${status === 'published' ? 'score-excellent' : 'score-good'}" style="text-transform:capitalize;">${esc(status)}</span></td>
+        ${compact ? '' : `<td style="white-space:nowrap;">${(post.publishedAt || post.updatedAt || post.createdAt) ? esc(fmtDate(post.publishedAt || post.updatedAt || post.createdAt)) : '—'}</td>`}
       <td style="white-space:nowrap;">${actions}</td>
     </tr>`;
   }
@@ -371,7 +373,7 @@ class ZavronAdminApp {
       return [p.title, p.slug, p.focusKeyword, p.category, p.categoryLabel].some((v) => String(v || '').toLowerCase().includes(q));
     });
     const tbody = $('allPostsTableBody');
-    tbody.innerHTML = rows.length ? rows.map((p) => this.postRow(p)).join('') : '<tr><td colspan="7" style="text-align:center;padding:24px;">No articles match your search.</td></tr>';
+    tbody.innerHTML = rows.length ? rows.map((p) => this.postRow(p)).join('') : '<tr><td colspan="8" style="text-align:center;padding:24px;">No articles match your search.</td></tr>';
     this.bindPostActions(tbody);
   }
 
