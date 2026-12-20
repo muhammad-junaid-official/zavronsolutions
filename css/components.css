@@ -3143,3 +3143,21 @@ p.why-card-title, p.process-title { font-family: var(--font-heading); font-weigh
 .article-meta > span:not(.eyebrow-pill) { color: rgba(255, 255, 255, 0.75); }
 .article-content-wrap .cta-banner { margin-top: 3.5rem; text-align: center; }
 .blog-pill { padding: 0.2rem 0.6rem; font-size: 0.75rem; }
+
+/* Zavron premium founder layout v1 */ 
+.home-intro .container{max-width:1200px}
+.home-intro-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(300px,.8fr);gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.home-intro-text{min-width:0}
+.home-intro .founder-card{position:relative;isolation:isolate;display:flex;flex-direction:column;align-items:center;text-align:center;border-radius:1.75rem;background:radial-gradient(ellipse at top right,#204664 0%,transparent 55%),linear-gradient(145deg,#142e49,#081826 75%);border:1px solid rgba(255,162,75,.32);box-shadow:0 24px 60px rgba(10,25,45,.21),inset 0 1px 0 rgba(255,255,255,.08);padding:clamp(1.5rem,3vw,2.75rem);overflow:hidden;color:#fff;opacity:1;transform:none}
+.home-intro .founder-card-media{width:min(100%,270px);aspect-ratio:1;border-radius:50%;padding:7px;background:linear-gradient(135deg,#ffd6ae,#ff8500 38%,#843d00 65%,#13c9eb);box-shadow:0 18px 36px #020b15aa,0 0 38px #ff8a0033,inset 0 2px 6px #ffffff55;position:relative;margin:0 auto 1.65rem}
+.home-intro .founder-card-media img,.founder-profile-photo{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 37%;border-radius:50%}
+.home-intro .founder-card-body{position:relative;z-index:1;width:100%}
+.home-intro .founder-card-badge{display:inline-flex;align-items:center;gap:.45rem;font-size:.72rem;letter-spacing:.08em;font-weight:700;text-transform:uppercase;color:#ffb76e;border:1px solid #ff8a0052;background:#ff8a0012;padding:.4rem .75rem;border-radius:999px}
+.home-intro .founder-card-name{color:#fff;font-size:1.6rem;margin:.8rem 0 .25rem;letter-spacing:-.035em}
+.home-intro .founder-card-role{color:#ff9b3a;font-size:.85rem;font-weight:700;margin:.25rem 0 1rem}
+.home-intro .founder-card-quote{border-top:1px solid #ffffff24;padding-top:1rem;color:#d4e2ef;font-size:.95rem;line-height:1.75}
+.home-intro .founder-card-link{display:inline-flex;color:#101c2b;background:#ff9b3a;font-weight:700;border-radius:.75rem;padding:.8rem 1.1rem;margin-top:.5rem;box-shadow:0 7px 20px #ff850025;text-decoration:none}
+.home-intro .founder-card-link:hover{background:#ffc28c;transform:translateY(-2px)}
+.hero h1,.hero-headline,main h1,main .section-header h2,.home-intro h2{font-size:2rem!important;line-height:1.25!important}
+@media(max-width:860px){.home-intro-grid{grid-template-columns:1fr;gap:2rem}.home-intro .founder-card{max-width:520px;width:100%;margin:0 auto}}
+@media(max-width:480px){.home-intro .founder-card{padding:1.5rem}.home-intro .founder-card-media{width:min(100%,205px)}}
