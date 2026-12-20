@@ -1,11 +1,191 @@
 {
   "owner": "github-seo-auto-publisher-v1",
-  "checkedAt": "2026-12-19T21:44:18.496Z",
-  "eligible": 24,
-  "processed": 1,
+  "checkedAt": "2026-12-20T17:35:26.291Z",
+  "eligible": 35,
+  "processed": 10,
   "pending": 9,
   "missingSecrets": 0,
   "rows": [
+    {
+      "slug": "how-to-improve-organic-website-traffic",
+      "title": "Proven Strategies: How to Improve Organic Website Traffic in 2026",
+      "date": "2026-12-20T17:27:41.040Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/how-to-improve-organic-website-traffic.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139458055461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhLc8Vvjv7I/",
+          "note": "Instagram confirmed media ID 18006910155043038."
+        }
+      },
+      "updatedAt": "2026-12-20T17:35:23.095Z"
+    },
+    {
+      "slug": "technical-seo-checklist-for-business-websites",
+      "title": "Technical SEO Checklist for Business Websites: A 2026 Guide",
+      "date": "2026-12-20T17:13:30.292Z",
+      "image": "https://www.zavronsolutions.com/assets/images/seo.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139457833461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhLc32CDoz-/",
+          "note": "Instagram confirmed media ID 17920968570517579."
+        }
+      },
+      "updatedAt": "2026-12-20T17:34:47.052Z"
+    },
+    {
+      "slug": "how-to-reduce-ecommerce-cart-abandonment",
+      "title": "How to reduce ecommerce cart abandonment: Proven Tactics (2026)",
+      "date": "2026-12-20T17:13:16.164Z",
+      "image": "https://www.zavronsolutions.com/assets/images/ecommerce-development.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139457671461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhLc0TGpfX5/",
+          "note": "Instagram confirmed media ID 18533063884104009."
+        }
+      },
+      "updatedAt": "2026-12-20T17:34:17.841Z"
+    },
+    {
+      "slug": "ecommerce-checkout-optimization-strategies",
+      "title": "Ecommerce Checkout Optimization Strategies: Boost Your Sales",
+      "date": "2026-12-20T17:13:02.119Z",
+      "image": "https://www.zavronsolutions.com/assets/images/ecommerce-development.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139457467461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhLcxLrDW3v/",
+          "note": "Instagram confirmed media ID 18197641405409189."
+        }
+      },
+      "updatedAt": "2026-12-20T17:33:51.662Z"
+    },
+    {
+      "slug": "woocommerce-store-optimization-guide",
+      "title": "WooCommerce Store Optimization Guide: Scaling US Revenue",
+      "date": "2026-12-20T17:12:34.442Z",
+      "image": "https://www.zavronsolutions.com/assets/images/ecommerce-development.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139457287461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhLcuFrG54E/",
+          "note": "Instagram confirmed media ID 17961839625069217."
+        }
+      },
+      "updatedAt": "2026-12-20T17:33:26.884Z"
+    },
+    {
+      "slug": "common-wordpress-website-problems-and-solutions",
+      "title": "Common WordPress Website Problems and Solutions: 2026 Guide",
+      "date": "2026-12-20T17:12:18.585Z",
+      "image": "https://www.zavronsolutions.com/assets/images/wordpress-development.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139456891461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhLcqc3F1qR/",
+          "note": "Instagram confirmed media ID 18078333836490227."
+        }
+      },
+      "updatedAt": "2026-12-20T17:32:58.302Z"
+    },
+    {
+      "slug": "wordpress-security-best-practices-hardening-guide",
+      "title": "WordPress Security Best Practices: The Ultimate 2026 Guide",
+      "date": "2026-12-20T17:12:05.331Z",
+      "image": "https://www.zavronsolutions.com/assets/images/wordpress-development.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139456675461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhLcnYyoQ3O/",
+          "note": "Instagram confirmed media ID 18123373162795723."
+        }
+      },
+      "updatedAt": "2026-12-20T17:32:31.959Z"
+    },
+    {
+      "slug": "mobile-first-website-design-for-small-businesses",
+      "title": "Mobile-first Website Design for Small Businesses: 2026 Strategy",
+      "date": "2026-12-20T17:11:32.438Z",
+      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139456477461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhLckCiDL0V/",
+          "note": "Instagram confirmed media ID 18040527662902588."
+        }
+      },
+      "updatedAt": "2026-12-20T17:32:04.849Z"
+    },
+    {
+      "slug": "website-speed-optimization-best-practices",
+      "title": "10 Proven Website Speed Optimization Best Practices for US Growth",
+      "date": "2026-12-20T17:11:19.226Z",
+      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139456207461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhLcg7YiWMI/",
+          "note": "Instagram confirmed media ID 18141461644646008."
+        }
+      },
+      "updatedAt": "2026-12-20T17:31:40.091Z"
+    },
+    {
+      "slug": "signs-your-business-needs-a-website-redesign",
+      "title": "Signs Your Business Needs a Website Redesign: 2026 Strategy",
+      "date": "2026-12-20T17:10:58.922Z",
+      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139456057461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhLcd0XlXXT/",
+          "note": "Instagram confirmed media ID 18241744189321728."
+        }
+      },
+      "updatedAt": "2026-12-20T17:31:14.536Z"
+    },
     {
       "slug": "custom-website-development-for-small-businesses",
       "title": "Custom Website Development for Small Businesses: A Strategic Guide",
