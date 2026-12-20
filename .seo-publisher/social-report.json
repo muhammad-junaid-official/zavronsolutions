@@ -1,11 +1,137 @@
 {
   "owner": "github-seo-auto-publisher-v1",
-  "checkedAt": "2026-12-20T19:43:04.647Z",
+  "checkedAt": "2026-12-20T22:57:51.406Z",
   "eligible": 52,
-  "processed": 10,
+  "processed": 7,
   "pending": 9,
   "missingSecrets": 0,
   "rows": [
+    {
+      "slug": "on-page-seo-best-practices",
+      "title": "On-page SEO Best Practices: A Guide for US Websites in 2026",
+      "date": "2026-12-20T18:55:37.113Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/on-page-seo-best-practices.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139503691461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhMB0-JiaSS/",
+          "note": "Instagram confirmed media ID 18122833538589734."
+        }
+      },
+      "updatedAt": "2026-12-20T22:57:48.195Z"
+    },
+    {
+      "slug": "google-business-profile-optimization-tips",
+      "title": "Google Business Profile Optimization Tips for Local Growth",
+      "date": "2026-12-20T18:54:52.192Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/google-business-profile-optimization-tips.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139503463461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhMBwsqCdTk/",
+          "note": "Instagram confirmed media ID 18159379768555868."
+        }
+      },
+      "updatedAt": "2026-12-20T22:57:11.706Z"
+    },
+    {
+      "slug": "core-web-vitals-optimization-guide",
+      "title": "Core Web Vitals Optimization Guide for US Website Success",
+      "date": "2026-12-20T18:54:39.426Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/core-web-vitals-optimization-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139503175461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhMBsLdiecT/",
+          "note": "Instagram confirmed media ID 17906435970386821."
+        }
+      },
+      "updatedAt": "2026-12-20T22:56:34.495Z"
+    },
+    {
+      "slug": "how-to-generate-qualified-business-leads-online",
+      "title": "How to Generate Qualified Business Leads Online for Growth",
+      "date": "2026-12-20T18:18:04.819Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/how-to-generate-qualified-business-leads-online.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139502953461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhMBnYWiTeb/",
+          "note": "Instagram confirmed media ID 17969812890210327."
+        }
+      },
+      "updatedAt": "2026-12-20T22:55:57.748Z"
+    },
+    {
+      "slug": "digital-marketing-strategies-for-startups",
+      "title": "Digital Marketing Strategies for Startups: A 2026 Growth Guide",
+      "date": "2026-12-20T18:17:45.441Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/digital-marketing-strategies-for-startups.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139502737461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhMBi8GCfJA/",
+          "note": "Instagram confirmed media ID 18577209589077635."
+        }
+      },
+      "updatedAt": "2026-12-20T22:55:18.617Z"
+    },
+    {
+      "slug": "how-promotional-videos-improve-conversions",
+      "title": "How Promotional Videos Improve Conversions: A 2026 Strategy",
+      "date": "2026-12-20T18:17:10.413Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/how-promotional-videos-improve-conversions.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139502569461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhMBeY6iai6/",
+          "note": "Instagram confirmed media ID 18117754958126242."
+        }
+      },
+      "updatedAt": "2026-12-20T22:54:41.999Z"
+    },
+    {
+      "slug": "video-marketing-strategies-for-small-businesses",
+      "title": "Video Marketing Strategies for Small Businesses: 2026 Guide",
+      "date": "2026-12-20T18:16:11.922Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/video-marketing-strategies-for-small-businesses.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139502389461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhMBZ86Cc3i/",
+          "note": "Instagram confirmed media ID 18119274566122586."
+        }
+      },
+      "updatedAt": "2026-12-20T22:54:05.862Z"
+    },
     {
       "slug": "why-brand-consistency-matters-for-businesses",
       "title": "Why Brand Consistency Matters for Businesses: 2026 Strategy",
@@ -599,212 +725,6 @@
         }
       },
       "updatedAt": "2026-12-18T14:55:31.157Z"
-    },
-    {
-      "slug": "wordpress-content-approval-permissions",
-      "title": "Mastering WordPress Content Approval Permissions: A Scaling Guide",
-      "date": "2026-12-18T07:51:51.985Z",
-      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122138784003461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhFQwFSCeYy/",
-          "note": "Instagram confirmed media ID 18108177527651653."
-        }
-      },
-      "updatedAt": "2026-12-18T07:53:32.955Z"
-    },
-    {
-      "slug": "service-page-conversion-audits-lead-generation",
-      "title": "Service Page Conversion Audits: A Practical US Guide",
-      "date": "2026-12-18T07:17:59.606Z",
-      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122138782233461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhFO1udjcq-/",
-          "note": "Instagram confirmed media ID 18116858240350203."
-        }
-      },
-      "updatedAt": "2026-12-18T07:36:42.536Z"
-    },
-    {
-      "slug": "website-localization-for-us-regional-service-businesses",
-      "title": "Website Localization for US Regional Service Businesses: A Growth Guide",
-      "date": "2026-12-17T14:51:43.640Z",
-      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
-      "deliveries": {
-        "facebook": {
-          "status": "deferred",
-          "url": "",
-          "note": "Provider quota or plan restriction; will recheck."
-        },
-        "instagram": {
-          "status": "deferred",
-          "url": "",
-          "note": "Provider quota or plan restriction; will recheck."
-        },
-        "linkedin": {
-          "status": "deferred",
-          "url": "",
-          "note": "Provider quota or plan restriction; will recheck."
-        },
-        "facebook-direct": {
-          "status": "skipped",
-          "url": "",
-          "note": "Already submitted through the alternate connection route."
-        },
-        "instagram-direct": {
-          "status": "skipped",
-          "url": "",
-          "note": "Already submitted through the alternate connection route."
-        }
-      },
-      "updatedAt": "2026-12-18T05:04:16.993Z"
-    },
-    {
-      "slug": "wordpress-editorial-approval-workflow",
-      "title": "Mastering the WordPress Editorial Approval Workflow for Teams",
-      "date": "2026-12-17T14:51:37.457Z",
-      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
-      "deliveries": {
-        "facebook": {
-          "status": "deferred",
-          "url": "",
-          "note": "Provider quota or plan restriction; will recheck."
-        },
-        "instagram": {
-          "status": "deferred",
-          "url": "",
-          "note": "Provider quota or plan restriction; will recheck."
-        },
-        "linkedin": {
-          "status": "deferred",
-          "url": "",
-          "note": "Provider quota or plan restriction; will recheck."
-        },
-        "facebook-direct": {
-          "status": "skipped",
-          "url": "",
-          "note": "Already submitted through the alternate connection route."
-        },
-        "instagram-direct": {
-          "status": "skipped",
-          "url": "",
-          "note": "Already submitted through the alternate connection route."
-        }
-      },
-      "updatedAt": "2026-12-18T05:04:12.185Z"
-    },
-    {
-      "slug": "woocommerce-product-variation-ux-zavron-admin",
-      "title": "Optimizing WooCommerce Product Variation UX For Zavron Admin Growth",
-      "date": "2026-12-17T14:51:32.181Z",
-      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
-      "deliveries": {
-        "facebook": {
-          "status": "deferred",
-          "url": "",
-          "note": "Provider quota or plan restriction; will recheck."
-        },
-        "instagram": {
-          "status": "deferred",
-          "url": "",
-          "note": "Provider quota or plan restriction; will recheck."
-        },
-        "linkedin": {
-          "status": "deferred",
-          "url": "",
-          "note": "Provider quota or plan restriction; will recheck."
-        },
-        "facebook-direct": {
-          "status": "skipped",
-          "url": "",
-          "note": "Already submitted through the alternate connection route."
-        },
-        "instagram-direct": {
-          "status": "skipped",
-          "url": "",
-          "note": "Already submitted through the alternate connection route."
-        }
-      },
-      "updatedAt": "2026-12-18T05:04:07.350Z"
-    },
-    {
-      "slug": "website-lead-form-spam-prevention-design",
-      "title": "Website Lead Form Spam Prevention Design: Keeping Inquiries Clean",
-      "date": "2026-12-17T14:51:26.806Z",
-      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
-      "deliveries": {
-        "facebook": {
-          "status": "deferred",
-          "url": "",
-          "note": "Provider quota or plan restriction; will recheck."
-        },
-        "instagram": {
-          "status": "deferred",
-          "url": "",
-          "note": "Provider quota or plan restriction; will recheck."
-        },
-        "linkedin": {
-          "status": "deferred",
-          "url": "",
-          "note": "Provider quota or plan restriction; will recheck."
-        },
-        "facebook-direct": {
-          "status": "skipped",
-          "url": "",
-          "note": "Already submitted through the alternate connection route."
-        },
-        "instagram-direct": {
-          "status": "skipped",
-          "url": "",
-          "note": "Already submitted through the alternate connection route."
-        }
-      },
-      "updatedAt": "2026-12-18T05:04:02.573Z"
-    },
-    {
-      "slug": "b2b-saas-pricing-page-comparison-tables",
-      "title": "Optimizing B2B SaaS Pricing Page Comparison Tables for Conversions",
-      "date": "2026-12-17T14:51:20.675Z",
-      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
-      "deliveries": {
-        "facebook": {
-          "status": "deferred",
-          "url": "",
-          "note": "Provider quota or plan restriction; will recheck."
-        },
-        "instagram": {
-          "status": "deferred",
-          "url": "",
-          "note": "Provider quota or plan restriction; will recheck."
-        },
-        "linkedin": {
-          "status": "deferred",
-          "url": "",
-          "note": "Provider quota or plan restriction; will recheck."
-        },
-        "facebook-direct": {
-          "status": "skipped",
-          "url": "",
-          "note": "Already submitted through the alternate connection route."
-        },
-        "instagram-direct": {
-          "status": "skipped",
-          "url": "",
-          "note": "Already submitted through the alternate connection route."
-        }
-      },
-      "updatedAt": "2026-12-18T05:03:57.663Z"
     }
   ]
 }
