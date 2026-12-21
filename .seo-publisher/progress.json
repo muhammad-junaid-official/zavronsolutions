@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 3,
-  "published": 3,
+  "processed": 4,
+  "published": 4,
   "drafts": 0,
-  "pending": {
-    "slug": "website-discovery-workshops",
-    "title": "Website Discovery Workshops: The Foundation of Digital Success",
-    "keyword": "Website discovery workshops",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "f0b8c388-14d3-4525-9c26-2f6efbe704a2",
     "slot": "2026-12-21T09:30",
     "target": 20,
-    "done": 3
+    "done": 4
   },
-  "updated": "2026-12-21T20:31:24.601Z",
+  "updated": "2026-12-21T20:31:29.411Z",
   "lastSlot": "2026-12-21T09:30",
   "rejectedTopics": [
     {
