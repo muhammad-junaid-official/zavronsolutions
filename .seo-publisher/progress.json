@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 5,
-  "published": 5,
+  "processed": 6,
+  "published": 6,
   "drafts": 0,
-  "pending": {
-    "slug": "accessible-navigation-for-zavron-admin",
-    "title": "Accessible Navigation for Zavron Admin: A Strategic Guide",
-    "keyword": "Accessible navigation",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "f0b8c388-14d3-4525-9c26-2f6efbe704a2",
     "slot": "2026-12-21T09:30",
     "target": 20,
-    "done": 5
+    "done": 6
   },
-  "updated": "2026-12-21T20:32:48.905Z",
+  "updated": "2026-12-21T20:32:53.532Z",
   "lastSlot": "2026-12-21T09:30",
   "rejectedTopics": [
     {
