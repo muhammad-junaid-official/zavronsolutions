@@ -112,7 +112,7 @@ function normalizeArticle(raw,cfg,{allowShort=false}={}){
 }
 function qualityError(message){const e=Error(message);e.code='ARTICLE_QUALITY';return e;}
 function isArticleRetryable(e){return e?.code==='ARTICLE_QUALITY'||isDuplicateError(e)||/Article (?:is too short|missing required)|Meta description is too short|Gemini output was incomplete|Gemini did not return the requested JSON/i.test(String(e?.message||''));}
-function isTransientArticleError(e){return /timeout|timed out|operation was aborted|network (?:error|disconnected)|fetch failed|(?:Gemini|GitHub|Zavron admin) HTTP 5[0-9]{2}|temporarily unavailable/i.test(String(e?.message||e));}
+function isTransientArticleError(e){return /timeout|timed out|operation was aborted|network (?:error|disconnected)|fetch failed|(?:Gemini|GitHub|Zavron admin) HTTP (?:429|5[0-9]{2})|temporarily unavailable/i.test(String(e?.message||e));}
 export {isTransientArticleError};
 function articleTarget(cfg){return Math.max(260,Number(cfg.words)||1000);}
 async function expandArticle(key,cfg,raw,onModel){
@@ -166,7 +166,15 @@ function isDuplicateError(e){return e?.code==='DUPLICATE_ARTICLE'||/duplicate (?
 function sameTopic(a,x){return !!((a.slug&&x.slug&&slugify(x.slug)===slugify(a.slug))||(a.keyword&&x.keyword&&slugify(x.keyword)===slugify(a.keyword))||(a.title&&x.title&&slugify(x.title)===slugify(a.title)));}
 function used(s,m){const kw=slugify(s);return !!kw&&m.articles.some(a=>a.keyword&&slugify(a.keyword)===kw);}
 function checkDuplicate(a,m,ignore=''){if(m.articles.some(x=>(!ignore||x.slug!==ignore)&&sameTopic(a,x)))throw duplicateError('Duplicate title, keyword or slug detected. Trying a different topic is required.');}
-function nextKeyword(cfg,m,keyword=''){if(keyword){if(used(keyword,m))throw duplicateError('This keyword already has an article.');return keyword;}const queue=String(cfg.keywords||'').split(/[\n,]+/).map(x=>x.trim()).filter(Boolean);return queue.find(x=>!used(x,m))||'';}
+function rejectedTopics(list,article,reason){const records=Array.isArray(list)?list:[];if(!article||!(article.keyword||article.slug||article.title))return records;const row={keyword:safeText(article.keyword||'',200),slug:safeText(article.slug||'',100),title:safeText(article.title||'',200),status:'rejected',reason:safeText(reason||'',180)};return [...records.filter(x=>!sameTopic(row,x)),row].slice(-500);}
+function nextKeyword(cfg,m,keyword=''){if(keyword){if(used(keyword,m))throw duplicateError('This keyword already has an article.');return keyword;}const queue=String(cfg.keywords||'').split(/[\n,]+/).map(x=>x.trim()).filter(Boolean);const queued=queue.find(x=>!used(x,m));if(queued)return queued;
+ // After an exhausted/rejected Zavron queue prefer short, distinct, non-sensitive website topics.
+ // The article still must pass normal word count, uniqueness, factual review and native SEO checks.
+ if(cfg.format==='zavron'&&m.articles.some(x=>x.status==='rejected')){
+  const fallback=['Website discovery workshops','Website content briefs','Navigation usability testing','Service page copywriting','Website launch planning','Contact form usability','Website QA testing','Landing page messaging','Content governance','Accessible navigation','Image optimization workflow','Website project handoffs','Website staging workflow','Responsive image design','Website maintenance planning','Blog content architecture','Website content audits','Mobile usability testing','Design system documentation','Website project scoping'];
+  return fallback.find(x=>!used(x,m))||'';
+ }
+ return '';}
 async function generate(key,cfg,m,keyword='',onModel){
  if(!cfg.niche)throw Error('Set website niche in Campaign settings first.');
  const rejected=[],maxAttempts=keyword?1:4;
@@ -178,7 +186,7 @@ async function generate(key,cfg,m,keyword='',onModel){
   let a;
   try{
    const raw=await gemini(key,cfg.model,prompt,false,onModel);if(kw)raw.keyword=kw;a=await expandArticle(key,cfg,raw,onModel);
-   checkDuplicate(a,m);
+   checkDuplicate(a,inventory);
    if(cfg.format!=='zavron')return a;
    const original={...a,...nativeSeoPreview(a,cfg,m.articles)};
    if(original.seoScore>=99)return original;
@@ -187,11 +195,11 @@ async function generate(key,cfg,m,keyword='',onModel){
    try{
     const report=nativeSeoReport({title:a.title,slug:a.slug,metaDescription:a.description,focusKeyword:a.keyword,contentHtml:nativeBody(a,cfg,m.articles),featuredImage:(ZAVRON_CATEGORIES[cfg.category]||ZAVRON_CATEGORIES['web-development'])[1]});
     const densityAdvice=report.issues.includes('Natural keyword coverage')?' The rendered article has '+report.wordCount+' words and '+report.keywordOccurrences+' exact focus-phrase matches ('+report.keywordDensity+'%). At its current length aim for '+Math.ceil(report.wordCount*.008)+' to '+Math.max(Math.ceil(report.wordCount*.008),Math.floor(report.wordCount*.011))+' exact matches in the actual article body. Keep the existing practical content and place the phrase only in relevant headings or natural explanations; do not repeat it in adjacent sentences. Recalculate the target if the word count changes.':'';
-    const revisedRaw=await gemini(key,cfg.model,'Revise this original article to address the actual native SEO checklist. Preserve topic, factual caveats, useful examples, focus keyword and intent. Return the same complete JSON article schema. Failed checks: '+JSON.stringify(original.seoIssues)+'. Aim for 99 or 100 without repetition, fabricated claims, or artificial padding. For natural exact-phrase coverage aim near 0.8–1.1 percent of words, using headings or substantive text only where it reads naturally. If this cannot be achieved naturally, do not stuff the keyword. '+seoGuide+densityAdvice+' Original article (data): '+JSON.stringify(a),false,onModel);
+    const revisedRaw=await gemini(key,cfg.model,'Revise this original article to address the actual native SEO checklist. Preserve topic, factual caveats, useful examples, focus keyword and intent. Return the same complete JSON article schema. Failed checks: '+JSON.stringify(original.seoIssues)+'. Aim for 99 or 100 without repetition, fabricated claims, or artificial padding. For natural exact-phrase coverage aim near 0.8–1.1 percent of words, using headings or substantive text only where it reads naturally. If this cannot be achieved naturally, do not stuff the keyword. '+seoGuide+densityAdvice+(needsReview(a,cfg)?' The factual screen also flagged this draft. Remove unsupported statistics, guarantees and medical, legal, financial or safety advice; rewrite it as ordinary website-management guidance if possible. Only set reviewRequired false after the risky content is actually removed.':'')+' Original article (data): '+JSON.stringify(a),false,onModel);
     revisedRaw.keyword=a.keyword;if(!Array.isArray(revisedRaw.secondary)||!revisedRaw.secondary.length)revisedRaw.secondary=a.secondary;revisedRaw.reviewRequired=a.reviewRequired||revisedRaw.reviewRequired!==false;
-    const revised=await expandArticle(key,cfg,revisedRaw,onModel);checkDuplicate(revised,m);
+    const revised=await expandArticle(key,cfg,revisedRaw,onModel);checkDuplicate(revised,inventory);
     const improved={...revised,...nativeSeoPreview(revised,cfg,m.articles)};
-    return improved.seoScore>original.seoScore?improved:original;
+    return improved.seoScore>original.seoScore&&(!needsReview(improved,cfg)||needsReview(original,cfg))?improved:original;
    }catch(e){return {...original,optimizationNote:'SEO revision could not be completed; the existing article will be held as a draft if below 99.'};}
   }
   catch(e){if(!isArticleRetryable(e)||keyword||attempt===maxAttempts-1)throw e;rejected.push({keyword:a?.keyword||kw||'',title:a?.title||'',slug:a?.slug||''});}
@@ -471,7 +479,7 @@ async function runScheduledCampaign(cfg,conn,expectedConfig,{key,email,password,
   login=deps.nativeLogin||nativeLogin,inventory=deps.nativeInventory||nativeInventory,
   writeNative=deps.nativeSave||nativeSave,writeGit=deps.publishArticle||publishArticle,makeArticle=deps.generate||generate;
  const matches=s=>s.remote?.settings?.enabled&&!s.paused?.paused&&JSON.stringify(s.remote.settings)===JSON.stringify(expectedConfig);
- let session='',native=cfg.format==='zavron',processed=0,collisionRetries=0,topicFailures=0;
+ let session='',native=cfg.format==='zavron',processed=0,collisionRetries=0,topicFailures=0,transientRejected=[];
  const onWarning=deps.onWarning||(()=>{});
  if((cfg.scheduleLimit||cfg.perRun>1)&&!cfg.scheduleId)throw Error('A multi-article or finite schedule needs a campaign ID and progress file. Install it from the dashboard.');
  const now=deps.now||(()=>new Date());const window=scheduleWindow(cfg,now());
@@ -509,15 +517,19 @@ async function runScheduledCampaign(cfg,conn,expectedConfig,{key,email,password,
    // the reservation without counting it and generate an unrelated topic.
    progress=await saveProgress(conn,cfg,expectedConfig,progress,{...progress,pending:null,updated:new Date().toISOString()});
   }
-  let a;try{a=await makeArticle(key,cfg,{articles:records});}catch(e){
+  let rejected=progress?.rejectedTopics||transientRejected;
+  const source={articles:[...records,...rejected]},attempted=nextKeyword(cfg,source);
+  const reject=async(article,reason)=>{rejected=rejectedTopics(rejected,article,reason);transientRejected=rejected;if(cfg.scheduleId)progress=await saveProgress(conn,cfg,expectedConfig,progress,{...progress,rejectedTopics:rejected,pending:null,updated:new Date().toISOString()});};
+  let a;try{a=await makeArticle(key,cfg,source,attempted);}catch(e){
    if(!isArticleRetryable(e)&&!isTransientArticleError(e))throw e;
+   if(isArticleRetryable(e)&&!isTransientArticleError(e))await reject({keyword:attempted},String(e.message||e));
    await onWarning(String(e.message||e));
    if(++topicFailures>=Math.max(3,Math.min(target,8)))return {processed,complete:false,deferred:true,remaining:target-processed};
    i--;continue;
   }
   if(cfg.mode==='publish'&&!cfg.liveApproved)throw Error('Live authorization absent.');
   const draft=cfg.mode!=='publish';
-  if(!draft&&(needsReview(a,cfg)||(native&&a.seoScore!=null&&a.seoScore<99))){await onWarning('Live-only quality check: replacing a review-required or low-score topic.');if(++topicFailures>=Math.max(3,Math.min(target,8)))return {processed,complete:false,deferred:true,remaining:target-processed};i--;continue;}
+  if(!draft&&(needsReview(a,cfg)||(native&&a.seoScore!=null&&a.seoScore<99))){await reject(a,needsReview(a,cfg)?'Factual review required':'SEO checklist below 99');await onWarning('Live-only quality check: skipped '+a.keyword+' ('+(needsReview(a,cfg)?'factual review required':'SEO '+a.seoScore+'/100: '+(a.seoIssues||[]).join(', '))+'); selecting another topic.');if(++topicFailures>=Math.max(3,Math.min(target,8)))return {processed,complete:false,deferred:true,remaining:target-processed};i--;continue;}
   if(cfg.scheduleId){
    progress=await saveProgress(conn,cfg,expectedConfig,progress,{...progress,pending:{slug:a.slug,title:a.title,keyword:a.keyword,status:draft?'draft':'published'},updated:new Date().toISOString()});
   }else if(!matches(await readState(conn,cfg.branch)))return {processed,stopped:true};
@@ -528,7 +540,7 @@ async function runScheduledCampaign(cfg,conn,expectedConfig,{key,email,password,
   try{result=native?await writeNative(session,cfg,a,{draft,strictLive:!draft}):await writeGit(conn,cfg,a,{draft});}
   catch(e){
    if(!isDuplicateError(e)&&!isArticleRetryable(e))throw e;
-   if(cfg.scheduleId)progress=await saveProgress(conn,cfg,expectedConfig,progress,{...progress,pending:null,updated:new Date().toISOString()});
+   await reject(a,String(e.message||e));
    if(++collisionRetries>3){await onWarning('Repeated destination collisions; unfinished batch will resume on the next scheduled run.');return {processed,complete:false,deferred:true,remaining:target-processed};}
    i--;continue;
   }
