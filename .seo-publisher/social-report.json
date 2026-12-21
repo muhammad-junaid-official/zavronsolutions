@@ -1,11 +1,191 @@
 {
   "owner": "github-seo-auto-publisher-v1",
-  "checkedAt": "2026-12-20T22:57:51.406Z",
-  "eligible": 52,
-  "processed": 7,
+  "checkedAt": "2026-12-21T08:46:30.764Z",
+  "eligible": 62,
+  "processed": 10,
   "pending": 9,
   "missingSecrets": 0,
   "rows": [
+    {
+      "slug": "website-launch-planning-strategy",
+      "title": "Website Launch Planning: A Strategic Guide for US Businesses",
+      "date": "2026-12-21T08:22:36.374Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/website-launch-planning-strategy.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139587133461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhNFM9kAKb2/",
+          "note": "Instagram confirmed media ID 18117158894178907."
+        }
+      },
+      "updatedAt": "2026-12-21T08:46:27.249Z"
+    },
+    {
+      "slug": "service-page-copywriting-for-zavron-admin",
+      "title": "Service page copywriting for Zavron: Scaling Conversion Rates",
+      "date": "2026-12-21T08:22:22.636Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/service-page-copywriting-for-zavron-admin.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139586959461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhNFIx2Dr4E/",
+          "note": "Instagram confirmed media ID 18139457254782667."
+        }
+      },
+      "updatedAt": "2026-12-21T08:45:53.877Z"
+    },
+    {
+      "slug": "navigation-usability-testing-guide",
+      "title": "Navigation Usability Testing: A Strategic Guide for US Sites",
+      "date": "2026-12-21T08:22:07.663Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/navigation-usability-testing-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139586755461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhNFEFAkRe7/",
+          "note": "Instagram confirmed media ID 18128792068973230."
+        }
+      },
+      "updatedAt": "2026-12-21T08:45:17.964Z"
+    },
+    {
+      "slug": "website-content-briefs-strategic-guide",
+      "title": "Website Content Briefs: A Strategic Guide for Digital Success",
+      "date": "2026-12-21T08:21:49.231Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/website-content-briefs-strategic-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139586467461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhNE_fdkcgQ/",
+          "note": "Instagram confirmed media ID 17983736760150550."
+        }
+      },
+      "updatedAt": "2026-12-21T08:44:41.041Z"
+    },
+    {
+      "slug": "how-to-improve-website-user-experience",
+      "title": "How to Improve Website User Experience: A Complete 2026 Guide",
+      "date": "2026-12-21T08:08:03.191Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/how-to-improve-website-user-experience.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139586275461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhNE63tkXQI/",
+          "note": "Instagram confirmed media ID 17903890473397993."
+        }
+      },
+      "updatedAt": "2026-12-21T08:44:04.660Z"
+    },
+    {
+      "slug": "restaurant-website-design-and-online-ordering",
+      "title": "Restaurant Website Design and Online Ordering for Growth",
+      "date": "2026-12-21T08:03:39.716Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/restaurant-website-design-and-online-ordering.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139585879461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhNE2AkkV_g/",
+          "note": "Instagram confirmed media ID 18110786647989515."
+        }
+      },
+      "updatedAt": "2026-12-21T08:43:23.763Z"
+    },
+    {
+      "slug": "how-to-improve-google-indexing-for-a-website",
+      "title": "How to Improve Google Indexing for a Website: A Complete Guide",
+      "date": "2026-12-21T06:28:45.990Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/how-to-improve-google-indexing-for-a-website.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139585693461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhNExYJEcHy/",
+          "note": "Instagram confirmed media ID 17928191856222224."
+        }
+      },
+      "updatedAt": "2026-12-21T08:42:46.204Z"
+    },
+    {
+      "slug": "shopify-vs-woocommerce-for-small-businesses",
+      "title": "Shopify vs WooCommerce for Small Businesses: A 2026 Comparison",
+      "date": "2026-12-21T06:28:21.345Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/shopify-vs-woocommerce-for-small-businesses.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139585441461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhNEsqfESrs/",
+          "note": "Instagram confirmed media ID 18110213791994558."
+        }
+      },
+      "updatedAt": "2026-12-21T08:42:07.642Z"
+    },
+    {
+      "slug": "seo-vs-geo-understanding-the-differences",
+      "title": "SEO vs GEO: Understanding the Differences for US Businesses",
+      "date": "2026-12-21T06:27:47.102Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/seo-vs-geo-understanding-the-differences.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139585255461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhNEoMxnZBS/",
+          "note": "Instagram confirmed media ID 18024536507959818."
+        }
+      },
+      "updatedAt": "2026-12-21T08:41:26.014Z"
+    },
+    {
+      "slug": "local-seo-strategies-for-us-small-businesses",
+      "title": "Local SEO Strategies for US Small Businesses: Success Guide",
+      "date": "2026-12-21T06:26:54.019Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/local-seo-strategies-for-us-small-businesses.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139585081461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhNEkn6Fpnb/",
+          "note": "Instagram confirmed media ID 18421852219082935."
+        }
+      },
+      "updatedAt": "2026-12-21T08:40:54.549Z"
+    },
     {
       "slug": "on-page-seo-best-practices",
       "title": "On-page SEO Best Practices: A Guide for US Websites in 2026",
@@ -545,186 +725,6 @@
         }
       },
       "updatedAt": "2026-12-18T19:59:23.851Z"
-    },
-    {
-      "slug": "website-integration-testing-checklist",
-      "title": "Website Integration Testing Checklist for Secure Systems",
-      "date": "2026-12-18T14:48:40.239Z",
-      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122138877825461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhGEiIXmg1H/",
-          "note": "Instagram confirmed media ID 18218069455362311."
-        }
-      },
-      "updatedAt": "2026-12-18T15:25:58.844Z"
-    },
-    {
-      "slug": "ecommerce-stock-notification-ux",
-      "title": "Ecommerce Stock Notification UX Strategies to Boost Sales",
-      "date": "2026-12-18T14:48:26.574Z",
-      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122138877375461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhGEeADGv5n/",
-          "note": "Instagram confirmed media ID 18164521561507869."
-        }
-      },
-      "updatedAt": "2026-12-18T15:25:24.748Z"
-    },
-    {
-      "slug": "local-business-website-service-area-pages",
-      "title": "Mastering Local Business Website Service Area Pages for SEO",
-      "date": "2026-12-18T14:47:43.032Z",
-      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122138876943461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhGEZ2WmjFO/",
-          "note": "Instagram confirmed media ID 17907708639609640."
-        }
-      },
-      "updatedAt": "2026-12-18T15:24:51.148Z"
-    },
-    {
-      "slug": "b2b-service-page-trust-signals",
-      "title": "Optimizing B2B Service Page Trust Signals for Conversions",
-      "date": "2026-12-18T14:47:28.293Z",
-      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122138876571461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhGEVp1mn5H/",
-          "note": "Instagram confirmed media ID 18109792337345945."
-        }
-      },
-      "updatedAt": "2026-12-18T15:24:16.884Z"
-    },
-    {
-      "slug": "wordpress-media-library-governance",
-      "title": "WordPress Media Library Governance: Best Practices for Growth",
-      "date": "2026-12-18T14:47:18.547Z",
-      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122138872035461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhGERPTGh9o/",
-          "note": "Instagram confirmed media ID 18476042281138045."
-        }
-      },
-      "updatedAt": "2026-12-18T15:23:41.605Z"
-    },
-    {
-      "slug": "responsive-navigation-usability-audits",
-      "title": "Responsive Navigation Usability Audits: A Guide for US SMBs",
-      "date": "2026-12-18T14:46:31.290Z",
-      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122138871759461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhGBQfxGv2r/",
-          "note": "Instagram confirmed media ID 18461131621192318."
-        }
-      },
-      "updatedAt": "2026-12-18T14:57:15.693Z"
-    },
-    {
-      "slug": "website-contact-form-conversion-tracking",
-      "title": "Website Contact Form Conversion Tracking: A Complete Guide",
-      "date": "2026-12-18T14:46:21.193Z",
-      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122138871477461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhGBNwOEXR1/",
-          "note": "Instagram confirmed media ID 18033646790944107."
-        }
-      },
-      "updatedAt": "2026-12-18T14:56:52.784Z"
-    },
-    {
-      "slug": "ecommerce-return-policy-page-design",
-      "title": "Ecommerce Return Policy Page Design: Guide for US Stores",
-      "date": "2026-12-18T14:46:05.492Z",
-      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122138871189461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhGBKuxDF5J/",
-          "note": "Instagram confirmed media ID 17930286492199916."
-        }
-      },
-      "updatedAt": "2026-12-18T14:56:27.983Z"
-    },
-    {
-      "slug": "agency-website-project-scoping-guide",
-      "title": "Agency Website Project Scoping: A Guide to Success",
-      "date": "2026-12-18T14:45:51.868Z",
-      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122138871099461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhGBHjZieio/",
-          "note": "Instagram confirmed media ID 18183566527450731."
-        }
-      },
-      "updatedAt": "2026-12-18T14:56:03.408Z"
-    },
-    {
-      "slug": "website-development-and-its-importance-for-small-business",
-      "title": "Website Development and its Importance for US Small Business",
-      "date": "2026-12-18T09:20:31.592Z",
-      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122138870907461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhGBDZLHdnk/",
-          "note": "Instagram confirmed media ID 17943196551124784."
-        }
-      },
-      "updatedAt": "2026-12-18T14:55:31.157Z"
     }
   ]
 }
