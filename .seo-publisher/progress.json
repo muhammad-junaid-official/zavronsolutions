@@ -11,13 +11,20 @@
     "target": 20,
     "done": 1
   },
-  "updated": "2026-12-21T20:22:12.084Z",
+  "updated": "2026-12-21T20:22:31.290Z",
   "lastSlot": "2026-12-21T09:30",
   "rejectedTopics": [
     {
       "keyword": "Digital marketing budget for small businesses",
       "slug": "digital-marketing-budget-for-small-businesses",
       "title": "Digital Marketing Budget for Small Businesses: A 2026 Allocation Guide",
+      "status": "rejected",
+      "reason": "Factual review required"
+    },
+    {
+      "keyword": "Healthcare website design best practices",
+      "slug": "healthcare-website-design-best-practices",
+      "title": "Healthcare Website Design Best Practices for Patient Trust",
       "status": "rejected",
       "reason": "Factual review required"
     }
