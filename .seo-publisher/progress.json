@@ -11,7 +11,7 @@
     "target": 20,
     "done": 6
   },
-  "updated": "2026-12-21T20:33:15.208Z",
+  "updated": "2026-12-21T20:35:46.400Z",
   "lastSlot": "2026-12-21T09:30",
   "rejectedTopics": [
     {
@@ -74,6 +74,13 @@
       "keyword": "Website maintenance planning",
       "slug": "website-maintenance-planning-strategic-guide",
       "title": "Website Maintenance Planning: A Strategic Guide for US Brands",
+      "status": "rejected",
+      "reason": "Factual review required"
+    },
+    {
+      "keyword": "continuous website evolution",
+      "slug": "continuous-website-evolution-growth-strategy",
+      "title": "Continuous Website Evolution: A Strategy for Sustainable Growth",
       "status": "rejected",
       "reason": "Factual review required"
     }
