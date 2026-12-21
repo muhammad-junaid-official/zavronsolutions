@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 2,
-  "published": 2,
+  "processed": 3,
+  "published": 3,
   "drafts": 0,
-  "pending": {
-    "slug": "how-to-hire-a-professional-web-developer",
-    "title": "How to Hire a Professional Web Developer: A Strategic Guide",
-    "keyword": "How to hire a professional web developer",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "f0b8c388-14d3-4525-9c26-2f6efbe704a2",
     "slot": "2026-12-21T09:30",
     "target": 20,
-    "done": 2
+    "done": 3
   },
-  "updated": "2026-12-21T20:28:48.724Z",
+  "updated": "2026-12-21T20:28:53.431Z",
   "lastSlot": "2026-12-21T09:30",
   "rejectedTopics": [
     {
