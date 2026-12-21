@@ -9,7 +9,7 @@ import {
 } from '../lib/auth.js';
 import {
   listLeads, getLead, updateLead, deleteLead, LEAD_STATUSES,
-  listChats, getChat, chatMessages, addChatMessage, updateChat,
+  listChats, getChat, chatMessages, addChatMessage, updateChat, CHAT_HISTORY_DAYS,
   listPosts, getPost, savePost, deletePost,
   getProfile, saveProfile, versions,
 } from '../lib/store.js';
@@ -80,9 +80,9 @@ const actions = {
     const clientChatsVer = Number(req.query.chatsVer);
     const out = { success: true, serverTime: Date.now(), versions: ver };
     if (clientChatsVer !== ver.chats) {
-      const active = (await listChats(ACTIVE_CHAT_MS)).filter((c) => !c.closed);
-      out.chats = active.map(summarizeChat);
-      out.unreadChats = active.reduce((s, c) => s + (c.unread || 0), 0);
+      const recent = await listChats(CHAT_HISTORY_DAYS * 86400e3, 100);
+      out.chats = recent.map(summarizeChat);
+      out.unreadChats = recent.reduce((s, c) => s + (c.unread || 0), 0);
     }
     return out;
   },
@@ -137,16 +137,17 @@ const actions = {
 
   /* ------------------------------ live chat */
   async chats(req) {
-    const days = Math.min(14, Math.max(1, parseInt(req.query.days, 10) || 7));
-    const chats = await listChats(days * 86400e3);
-    return { success: true, chats: chats.map(summarizeChat) };
+    const days = Math.min(CHAT_HISTORY_DAYS, Math.max(1, parseInt(req.query.days, 10) || CHAT_HISTORY_DAYS));
+    const offset = Math.max(0, parseInt(req.query.offset, 10) || 0);
+    const chats = await listChats(days * 86400e3, 100, offset);
+    return { success: true, chats: chats.map(summarizeChat), nextOffset: offset + 100, hasMore: chats.length === 100 };
   },
 
   async chat(req) {
     const id = String(req.query.id || '');
     const chat = await getChat(id);
     if (!chat) fail(404, 'Chat session not found');
-    const since = Number(req.query.since) || 0;
+    const since = Math.max(0, (Number(req.query.since) || 0) - 1);
     const messages = await chatMessages(id, since);
     if (chat.unread && req.query.markRead !== '0') await updateChat(id, { unread: 0 });
     return { success: true, chat: summarizeChat({ ...chat, unread: 0 }), messages };
@@ -299,6 +300,8 @@ function summarizeChat(c) {
     lastActivity: c.lastActivity,
     userInfo: c.userInfo || {},
     page: c.page || '',
+    visitor: c.visitor || {},
+    lang: c.lang || '',
     adminJoined: Boolean(c.adminJoined),
     closed: Boolean(c.closed),
     unread: c.unread || 0,

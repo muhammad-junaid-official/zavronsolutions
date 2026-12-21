@@ -3,7 +3,7 @@
  * Robust Lead Capture Handler with Server-Side Validation & Abuse Protection
  */
 import { sendInquiryEmails, checkSmtp } from '../scripts/emailService.js';
-import { isPersistent, rateLimit, clientIp, pingDatabase } from '../lib/db.js';
+import { isPersistent, rateLimit, clientIp, pingDatabase, visitorMetadata } from '../lib/db.js';
 import { createLead, updateLead, getChat, updateChat, addChatMessage } from '../lib/store.js';
 
 export default async function handler(req, res) {
@@ -70,10 +70,11 @@ export default async function handler(req, res) {
       return res.status(429).json({ success: false, error: 'Too many submissions. Please wait a few minutes and try again.' });
     }
 
+    if (process.env.NODE_ENV === 'production' && !isPersistent) return res.status(503).json({ success: false, error: 'Lead storage temporarily unavailable. Please retry.' });
     // 1. Save the lead first so it is never lost, even if email delivery fails
     let lead = null;
     try {
-      lead = await createLead({ ...data, name, email, service, message });
+      lead = await createLead({ ...data, name, email, service, message, visitor: visitorMetadata(req) });
       if (data.sessionId) {
         const chat = await getChat(String(data.sessionId));
         if (chat) {
@@ -83,6 +84,7 @@ export default async function handler(req, res) {
       }
     } catch (dbErr) {
       console.error('Lead storage error:', dbErr.message);
+      if (!lead) return res.status(503).json({ success: false, error: 'Could not save inquiry. Please retry.' });
     }
 
     // 2. Dispatch emails via SMTP (admin notification + client confirmation)
@@ -107,7 +109,7 @@ export default async function handler(req, res) {
     }
 
     // Accept the inquiry when it was emailed OR safely stored in the database
-    if (!smtpError || (lead && isPersistent)) {
+    if (lead && (isPersistent || process.env.NODE_ENV !== 'production')) {
       return res.status(200).json({
         success: true,
         accepted: true,
@@ -116,7 +118,7 @@ export default async function handler(req, res) {
         delivery
       });
     }
-    throw smtpError;
+    throw smtpError || new Error('Lead could not be saved to persistent storage');
   } catch (error) {
     console.error('API Email Dispatch Error:', error);
     // Return sanitized error without exposing credentials or internal paths
