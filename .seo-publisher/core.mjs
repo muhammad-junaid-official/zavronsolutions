@@ -112,7 +112,7 @@ function normalizeArticle(raw,cfg,{allowShort=false}={}){
 }
 function qualityError(message){const e=Error(message);e.code='ARTICLE_QUALITY';return e;}
 function isArticleRetryable(e){return e?.code==='ARTICLE_QUALITY'||isDuplicateError(e)||/Article (?:is too short|missing required)|Meta description is too short|Gemini output was incomplete|Gemini did not return the requested JSON/i.test(String(e?.message||''));}
-function isTransientArticleError(e){return /timeout|timed out|operation was aborted|network (?:error|disconnected)|fetch failed|(?:Gemini|GitHub|Zavron admin) HTTP (?:429|5[0-9]{2})|temporarily unavailable/i.test(String(e?.message||e));}
+function isTransientArticleError(e){return /timeout|timed out|operation was aborted|network (?:error|disconnected)|connection lost|fetch failed|(?:Gemini|GitHub|Zavron admin) HTTP (?:429|5[0-9]{2})|temporarily unavailable/i.test(String(e?.message||e));}
 export {isTransientArticleError};
 function articleTarget(cfg){return Math.max(260,Number(cfg.words)||1000);}
 async function expandArticle(key,cfg,raw,onModel){
@@ -146,7 +146,7 @@ async function gemini(key,model,prompt,test=false,onModel){
  for(let i=0;i<models.length;i++){
   const chosen=models[i],url='https://generativelanguage.googleapis.com/v1beta/models/'+encodeURIComponent(chosen)+':generateContent';
   const res=await fetchNoRedirect(url,{method:'POST',headers:{'x-goog-api-key':key,'content-type':'application/json'},body:JSON.stringify({contents:[{parts:[{text:test?'Return exactly this JSON object: {"ok":true}':prompt}]}],generationConfig:{responseMimeType:'application/json',maxOutputTokens:test?256:16384}}),signal:AbortSignal.timeout(test?30000:90000)});
-  if(res.status===404&&i+1<models.length)continue;
+  if([404,500,502,503,504].includes(res.status)&&i+1<models.length)continue;
   let j;try{j=await res.json()}catch{j={};}
   if(res.status===404)throw Error('Gemini HTTP 404: model '+chosen+' is unavailable for this API key. Open AI Provider and test a supported Flash-Lite model.');
   if(res.status===429)throw Error('Gemini HTTP 429: free quota or rate limit reached. Wait for quota to reset; no automatic paid fallback.');
@@ -266,8 +266,26 @@ function scheduleCrons(cfg){
  const days=cfg.days.split(',').map(Number).sort((a,b)=>a-b);
  return parsePublishingTimes(cfg.times).map(t=>{const [h,m]=t.split(':').map(Number);return m+' '+h+' * * '+days.join(',');});
 }
+// Recovery triggers are deliberately offset from the regular scheduled slot.
+function recoveryCrons(cfg){
+ const days=cfg.days.split(',').map(Number);
+ return [...new Set(parsePublishingTimes(cfg.times).flatMap(t=>{
+  const [h,m]=t.split(':').map(Number);
+  return [0,15,60,180].map(offset=>h*60+m+offset).filter(n=>n<1440).map(n=>(n%60)+' '+Math.floor(n/60)+' * * '+days.join(','));
+ }))];
+}
+function dueScheduleSlot(cfg,now){
+ const parts=new Intl.DateTimeFormat('en-US',{timeZone:cfg.timezone||'UTC',weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(now);
+ const value=t=>parts.find(p=>p.type===t)?.value;
+ const weekday=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(value('weekday'));
+ if(!cfg.days.split(',').includes(String(weekday)))return '';
+ const time=value('hour')+':'+value('minute');
+ const latest=parsePublishingTimes(cfg.times).filter(t=>t<=time).sort().at(-1);
+ return latest?scheduleLocalDate(cfg,now)+'T'+latest:'';
+}
+export {recoveryCrons,dueScheduleSlot};
 function schedulePaths(slot=''){if(slot&&!/^[a-f0-9-]{36}$/.test(slot))throw Error('Invalid schedule ID.');const root=slot?'.seo-publisher/schedules/'+slot+'/':'.seo-publisher/';return {configPath:root+'config.json',pausePath:root+'paused.json',progressPath:root+'progress.json',workflowPath:'.github/workflows/seo-auto-publisher'+(slot?'-'+slot:'')+'.yml'};}
-function workflowText(cfg,slot=''){schedulePaths(slot);let triggers=scheduleCrons(cfg).map(t=>"    - cron: '"+t+"'\n      timezone: "+JSON.stringify(cfg.timezone||'UTC')).join('\n');return '# '+ownerTag+'\nname: SEO Auto Publisher'+(slot?' '+slot.slice(0,8):'')+'\non:\n  workflow_dispatch:\n    inputs:\n      continuation:\n        description: Resume a saved batch (internal)\n        required: false\n        type: string\n  schedule:\n'+triggers+'\npermissions:\n  contents: write\n  actions: write\nconcurrency:\n  group: github-seo-auto-publisher\n  cancel-in-progress: false\njobs:\n  article:\n    runs-on: ubuntu-latest\n    timeout-minutes: 40\n    steps:\n      - uses: actions/checkout@v4\n        with:\n          persist-credentials: false\n      - uses: actions/setup-node@v4\n        with:\n          node-version: 22\n      - name: Generate and save article\n        run: node .seo-publisher/run.mjs\n        env:\n          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}\n          SEO_GITHUB_TOKEN: ${{ secrets.SEO_GITHUB_TOKEN || github.token }}\n          VERCEL_DEPLOY_HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}\n          ZAVRON_ADMIN_EMAIL: ${{ secrets.ZAVRON_ADMIN_EMAIL }}\n          ZAVRON_ADMIN_PASSWORD: ${{ secrets.ZAVRON_ADMIN_PASSWORD }}\n          GITHUB_REPOSITORY: ${{ github.repository }}\n          SCHEDULE_SLOT: '+JSON.stringify(slot)+'\n          SCHEDULE_CONTINUATION: ${{ inputs.continuation }}\n          SCHEDULE_DISPATCH_TOKEN: ${{ github.token }}\n';}
+function workflowText(cfg,slot=''){schedulePaths(slot);let triggers=recoveryCrons(cfg).map(t=>"    - cron: '"+t+"'\n      timezone: "+JSON.stringify(cfg.timezone||'UTC')).join('\n');return '# '+ownerTag+'\nname: SEO Auto Publisher'+(slot?' '+slot.slice(0,8):'')+'\non:\n  workflow_dispatch:\n    inputs:\n      continuation:\n        description: Resume a saved batch (internal)\n        required: false\n        type: string\n  schedule:\n'+triggers+'\npermissions:\n  contents: write\n  actions: write\nconcurrency:\n  group: github-seo-auto-publisher\n  cancel-in-progress: false\njobs:\n  article:\n    runs-on: ubuntu-latest\n    timeout-minutes: 40\n    steps:\n      - uses: actions/checkout@v4\n        with:\n          persist-credentials: false\n      - uses: actions/setup-node@v4\n        with:\n          node-version: 22\n      - name: Generate and save article\n        run: node .seo-publisher/run.mjs\n        env:\n          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}\n          SEO_GITHUB_TOKEN: ${{ secrets.SEO_GITHUB_TOKEN || github.token }}\n          VERCEL_DEPLOY_HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}\n          ZAVRON_ADMIN_EMAIL: ${{ secrets.ZAVRON_ADMIN_EMAIL }}\n          ZAVRON_ADMIN_PASSWORD: ${{ secrets.ZAVRON_ADMIN_PASSWORD }}\n          GITHUB_REPOSITORY: ${{ github.repository }}\n          SCHEDULE_SLOT: '+JSON.stringify(slot)+'\n          SCHEDULE_CONTINUATION: ${{ inputs.continuation }}\n          SCHEDULE_DISPATCH_TOKEN: ${{ github.token }}\n';}
 async function state(conn,branch){
  const {configPath,pausePath,progressPath}=schedulePaths(conn.slot);
  const base=await head(conn,branch);
@@ -474,7 +492,7 @@ export {nativeSeoReport,nativeSeoPreview,nativeLinkPlan,nativeBody,fetchNoRedire
 
 // Executes a bounded scheduled batch with a durable per-article reservation.
 // A reservation is reconciled against actual post inventory after an interrupted run.
-async function runScheduledCampaign(cfg,conn,expectedConfig,{key,email,password,onResult=()=>{},deps={},deadline=Infinity,continuation=''}={}){
+async function runScheduledCampaign(cfg,conn,expectedConfig,{key,email,password,onResult=()=>{},deps={},deadline=Infinity,continuation='',trigger=''}={}){
  const readState=deps.state||state, saveProgress=deps.saveScheduleProgress||saveScheduleProgress,
   login=deps.nativeLogin||nativeLogin,inventory=deps.nativeInventory||nativeInventory,
   writeNative=deps.nativeSave||nativeSave,writeGit=deps.publishArticle||publishArticle,makeArticle=deps.generate||generate;
@@ -489,11 +507,15 @@ async function runScheduledCampaign(cfg,conn,expectedConfig,{key,email,password,
  if(cfg.scheduleId&&(!first.progress||first.progress.scheduleId!==cfg.scheduleId))throw Error('Scheduled campaign progress is missing or belongs to a different campaign.');
  if(scheduleRemaining(cfg,first.progress)===0)return {processed,complete:true};
  let active=first.progress?.activeRun;
+ const due=trigger?dueScheduleSlot(cfg,now()):'';
+ if(trigger==='schedule'&&!due)return {processed,stopped:true};
  if(continuation&&(!active||active.id!==continuation||active.done>=active.target))return {processed,stopped:true};
  if(cfg.scheduleId&&(!active||active.done>=active.target)){
-  active={id:crypto.randomUUID(),target:Math.min(cfg.perRun,scheduleRemaining(cfg,first.progress)),done:0};
-  await saveProgress(conn,cfg,expectedConfig,first.progress,{...first.progress,activeRun:active,updated:new Date().toISOString()});
+  if(due&&first.progress.lastSlot===due)return {processed,already:true};
+  active={id:crypto.randomUUID(),slot:due,target:Math.min(cfg.perRun,scheduleRemaining(cfg,first.progress)),done:0};
+  await saveProgress(conn,cfg,expectedConfig,first.progress,{...first.progress,activeRun:active,...(due?{lastSlot:due}:{}),updated:new Date().toISOString()});
  }
+ if(cfg.scheduleId&&due&&active&&active.done<active.target&&!active.slot){const latest=await readState(conn,cfg.branch);active={...active,slot:due};await saveProgress(conn,cfg,expectedConfig,latest.progress,{...latest.progress,activeRun:active,lastSlot:due,updated:new Date().toISOString()});}
  if(native){if(conn.repository.toLowerCase()!==ZAVRON_REPO)throw Error('Zavron native mode repository mismatch.');session=(await login(email,password)).session;}
  const target=active?active.target-active.done:cfg.perRun;
  for(let i=0;i<target;i++){
@@ -524,12 +546,13 @@ async function runScheduledCampaign(cfg,conn,expectedConfig,{key,email,password,
    if(!isArticleRetryable(e)&&!isTransientArticleError(e))throw e;
    if(isArticleRetryable(e)&&!isTransientArticleError(e))await reject({keyword:attempted},String(e.message||e));
    await onWarning(String(e.message||e));
-   if(++topicFailures>=Math.max(3,Math.min(target,8)))return {processed,complete:false,deferred:true,remaining:target-processed};
+   if(isTransientArticleError(e)&&deps.sleep){if(/HTTP 429/.test(String(e.message||e)))return {processed,deferred:true,remaining:target-processed};await deps.sleep(Math.min(45000,3000*2**Math.min(topicFailures,4)));}
+   if(++topicFailures>=Math.max(6,Math.min(target,12)))return {processed,complete:false,deferred:true,remaining:target-processed};
    i--;continue;
   }
   if(cfg.mode==='publish'&&!cfg.liveApproved)throw Error('Live authorization absent.');
   const draft=cfg.mode!=='publish';
-  if(!draft&&(needsReview(a,cfg)||(native&&a.seoScore!=null&&a.seoScore<99))){await reject(a,needsReview(a,cfg)?'Factual review required':'SEO checklist below 99');await onWarning('Live-only quality check: skipped '+a.keyword+' ('+(needsReview(a,cfg)?'factual review required':'SEO '+a.seoScore+'/100: '+(a.seoIssues||[]).join(', '))+'); selecting another topic.');if(++topicFailures>=Math.max(3,Math.min(target,8)))return {processed,complete:false,deferred:true,remaining:target-processed};i--;continue;}
+  if(!draft&&(needsReview(a,cfg)||(native&&a.seoScore!=null&&a.seoScore<99))){await reject(a,needsReview(a,cfg)?'Factual review required':'SEO checklist below 99');await onWarning('Live-only quality check: skipped '+a.keyword+' ('+(needsReview(a,cfg)?'factual review required':'SEO '+a.seoScore+'/100: '+(a.seoIssues||[]).join(', '))+'); selecting another topic.');if(++topicFailures>=Math.max(6,Math.min(target,12)))return {processed,complete:false,deferred:true,remaining:target-processed};i--;continue;}
   if(cfg.scheduleId){
    progress=await saveProgress(conn,cfg,expectedConfig,progress,{...progress,pending:{slug:a.slug,title:a.title,keyword:a.keyword,status:draft?'draft':'published'},updated:new Date().toISOString()});
   }else if(!matches(await readState(conn,cfg.branch)))return {processed,stopped:true};

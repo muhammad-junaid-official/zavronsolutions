@@ -8,9 +8,9 @@ const cfg=validateConfig(config.settings), conn={repository:process.env.GITHUB_R
 if(!cfg.enabled){console.log('Campaign paused. No generation.');process.exit(0)}
 try{
  const result=await runScheduledCampaign(cfg,conn,config.settings,{
-  deadline:Date.now()+20*60*1000,continuation:process.env.SCHEDULE_CONTINUATION||'',
+  deadline:Date.now()+20*60*1000,trigger:process.env.GITHUB_EVENT_NAME||'',continuation:process.env.SCHEDULE_CONTINUATION||'',
   key:process.env.GEMINI_API_KEY,email:process.env.ZAVRON_ADMIN_EMAIL,password:process.env.ZAVRON_ADMIN_PASSWORD,
-  deps:{onWarning:async message=>console.warn('Article retry: '+String(message).slice(0,250))},
+  deps:{sleep:ms=>new Promise(r=>setTimeout(r,ms)),onWarning:async message=>console.warn('Article retry: '+String(message).slice(0,250))},
   onResult:async result=>{
    console.log('Article '+result.record.status+(result.recovered?' (reconciled after interruption)':result.native?' using Zavron native admin API':' in commit '+result.sha));
    if(!result.recovered&&!result.native&&result.record.status==='published'&&process.env.VERCEL_DEPLOY_HOOK){
@@ -28,7 +28,7 @@ try{
    await gh({repository:conn.repository,token:process.env.SCHEDULE_DISPATCH_TOKEN},'/actions/workflows/'+paths.workflowPath.split('/').pop()+'/dispatches','POST',{ref:cfg.branch,inputs:{continuation:result.continuation}});
    console.log('Queued continuation workflow.');
   }catch(e){console.warn('Continuation could not be queued. The next scheduled or manual run will resume the saved batch. '+String(e.message).slice(0,200));}
- }else console.log(result.deferred?'Recoverable article failures: unfinished batch will resume at the next scheduled run.':result.complete?'Campaign article limit or end date reached. No further articles will be generated.':result.upcoming?'Campaign start date has not arrived.':result.stopped?'Schedule paused or changed.':'Scheduled run completed: '+result.processed+' articles.');
+ }else console.log(result.already?'Scheduled slot already completed; recovery trigger skipped.':result.deferred?'Recoverable article failures: unfinished batch will resume at the next scheduled run.':result.complete?'Campaign article limit or end date reached. No further articles will be generated.':result.upcoming?'Campaign start date has not arrived.':result.stopped?'Schedule paused or changed.':'Scheduled run completed: '+result.processed+' articles.');
 }catch(e){
  const message=String(e.message||'Unknown error').slice(0,300);
  // Preserve the enabled schedule and durable pending reservation. The next normal cron run retries safely.
