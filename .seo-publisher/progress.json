@@ -11,7 +11,7 @@
     "target": 20,
     "done": 6
   },
-  "updated": "2026-12-21T20:32:53.532Z",
+  "updated": "2026-12-21T20:33:15.208Z",
   "lastSlot": "2026-12-21T09:30",
   "rejectedTopics": [
     {
@@ -67,6 +67,13 @@
       "keyword": "Landing page messaging",
       "slug": "landing-page-messaging-strategy-guide",
       "title": "Mastering Landing Page Messaging: A Guide for Business Growth",
+      "status": "rejected",
+      "reason": "Factual review required"
+    },
+    {
+      "keyword": "Website maintenance planning",
+      "slug": "website-maintenance-planning-strategic-guide",
+      "title": "Website Maintenance Planning: A Strategic Guide for US Brands",
       "status": "rejected",
       "reason": "Factual review required"
     }
