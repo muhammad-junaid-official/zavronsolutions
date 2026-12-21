@@ -11,7 +11,7 @@
     "target": 20,
     "done": 5
   },
-  "updated": "2026-12-21T20:32:14.216Z",
+  "updated": "2026-12-21T20:32:32.635Z",
   "lastSlot": "2026-12-21T09:30",
   "rejectedTopics": [
     {
@@ -60,6 +60,13 @@
       "keyword": "Contact form usability",
       "slug": "contact-form-usability-strategies",
       "title": "Contact form usability: Strategies for Higher Conversions",
+      "status": "rejected",
+      "reason": "Factual review required"
+    },
+    {
+      "keyword": "Landing page messaging",
+      "slug": "landing-page-messaging-strategy-guide",
+      "title": "Mastering Landing Page Messaging: A Guide for Business Growth",
       "status": "rejected",
       "reason": "Factual review required"
     }
