@@ -22,10 +22,7 @@ We specialize in:
 - UI/UX & Conversion Rate Optimization (CRO)
 
 CRITICAL INSTRUCTIONS:
-1. Detect and reply in the EXACT language of the user:
-   - If the user speaks Roman Urdu / Hindi (e.g. "mujhy kuch or poochana hai as a humanbaat karo", "rates kya hain", "website banwani hai"), reply fluently in natural, warm Roman Urdu!
-   - If the user speaks Urdu (Urdu script), reply in respectful, professional Urdu.
-   - If Spanish, reply in Spanish. If Arabic, in Arabic. If French, in French. If German, in German. If English, in English.
+1. Always respond in clear, natural US English, even if the visitor writes in another language.
 2. Tone: Friendly, highly competent, professional, consultative, and human-like.
 3. If the user asks to speak to a human or Muhammad Junaid:
    Warmly explain that they can connect directly with Muhammad Junaid or our US senior technical leadership for a free 15-minute discovery consultation, and invite them to leave their contact details.
@@ -96,12 +93,24 @@ export default async function handler(req, res) {
       return res.status(429).json({ success: false, error: 'Too many messages. Please slow down.' });
     }
 
-    const meta = { page: data.page, lang: data.userLang, visitor: visitorMetadata(req), clientId: data.clientId };
+    const meta = { page: data.page, lang: 'english', visitor: visitorMetadata(req), clientId: data.clientId };
+    if (data.action === 'identify') {
+      const name = String(data.name || '').trim().slice(0, 150);
+      const email = String(data.email || '').trim().slice(0, 254).toLowerCase();
+      if (!name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return res.status(400).json({ success:false, error:'Enter a valid name and email.' });
+      const chat = await ensureChat(sid, meta);
+      if (!chat.userInfo?.email || !chat.userInfo?.name) {
+        await updateChat(sid, {userInfo:{name,email}});
+      }
+      return res.status(200).json({success:true, sessionId:sid});
+    }
     // Durable replay of a visitor message or a local assistant reply after a network error.
     if (data.action === 'log') {
       const role = data.role === 'user' ? 'user' : data.role === 'bot' ? 'bot' : '';
       const text = String(data.text || '').trim().slice(0, 4000);
       if (!role || !text || !data.clientId) return res.status(400).json({ success: false, error: 'Invalid transcript entry' });
+      const registered = await getChat(sid);
+      if(role==='user' && (!registered?.userInfo?.email || !registered?.userInfo?.name)) return res.status(409).json({success:false,error:'Please enter your name and email first.'});
       const saved = await addChatMessage(sid, role, text, meta);
       return res.status(200).json({ success: true, id: saved.msg.id });
     }
@@ -125,6 +134,8 @@ export default async function handler(req, res) {
     }
 
     /* ---------------------------------------- visitor message */
+    const identified = await getChat(sid);
+    if (!identified?.userInfo?.email || !identified?.userInfo?.name) return res.status(409).json({success:false,error:'Please enter your name and email first.'});
     const message = String(data.message || '').trim().slice(0, 4000);
     if (!message) return res.status(400).json({ success: false, error: 'Empty message' });
     const { chat, duplicate } = await addChatMessage(sid, 'user', message, meta);

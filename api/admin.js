@@ -9,7 +9,7 @@ import {
 } from '../lib/auth.js';
 import {
   listLeads, getLead, updateLead, deleteLead, LEAD_STATUSES,
-  listChats, getChat, chatMessages, addChatMessage, updateChat, CHAT_HISTORY_DAYS,
+  listChats, getChat, chatMessages, addChatMessage, deleteChatMessage, updateChat, CHAT_HISTORY_DAYS,
   listPosts, getPost, savePost, deletePost,
   getProfile, saveProfile, versions,
 } from '../lib/store.js';
@@ -153,6 +153,13 @@ const actions = {
     return { success: true, chat: summarizeChat({ ...chat, unread: 0 }), messages };
   },
 
+  async 'chat-delete-message'(req) {
+    if(req.method!=='POST')fail(405,'Method not allowed');
+    const {id,messageId}=body(req);
+    if(!id||!messageId)fail(400,'Chat and message IDs required');
+    if(!await deleteChatMessage(String(id),String(messageId)))fail(404,'Message not found');
+    return {success:true};
+  },
   async 'chat-join'(req) {
     const { id } = body(req);
     const chat = await getChat(id);

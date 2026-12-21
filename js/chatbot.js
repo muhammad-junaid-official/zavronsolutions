@@ -985,6 +985,7 @@ class ZavronLiveChat {
 
   open() {
     this.isOpen = true;
+    this.requireIdentity();
     document.getElementById('zv-panel').classList.add('open');
     document.getElementById('zv-btn').classList.add('open');
     document.getElementById('zv-greeting-bubble').style.display = 'none';
@@ -1004,13 +1005,37 @@ class ZavronLiveChat {
     document.getElementById('zv-btn').classList.remove('open');
   }
 
+  requireIdentity() {
+    const key='zv_identified_'+this.sessionId;
+    if(sessionStorage.getItem(key)==='1')return true;
+    const composer=document.getElementById('zv-form');
+    composer.style.display='none';
+    if(document.getElementById('zv-identify'))return false;
+    const box=document.createElement('div');
+    box.id='zv-identify';box.className='zv-lead-card';box.style.margin='10px';
+    box.innerHTML='<h5>Welcome to Zavron Solutions</h5><p>Before we start, please share your name and email so our team can identify your conversation and reply if needed.</p><form class="zv-lead-form"><input class="zv-lead-input" name="name" autocomplete="name" placeholder="Full name" aria-label="Full name" maxlength="150" required><input class="zv-lead-input" name="email" type="email" autocomplete="email" placeholder="Email address" aria-label="Email address" maxlength="254" required><button class="zv-lead-submit" type="submit">Start chat</button><p role="alert" style="color:#b91c1c"></p></form>';
+    const container=document.getElementById('zv-messages');container.prepend(box);
+    const form=box.querySelector('form');
+    form.addEventListener('submit',async e=>{
+      e.preventDefault();const button=form.querySelector('button');button.disabled=true;
+      try{
+        const payload=Object.fromEntries(new FormData(form));
+        const r=await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'identify',sessionId:this.sessionId,page:location.pathname,...payload})});
+        if(!r.ok)throw Error('Could not save your details. Please retry.');
+        sessionStorage.setItem(key,'1');box.remove();composer.style.display='';this.serverSession=true;this.schedulePoll(300);document.getElementById('zv-input').focus();
+      }catch(e){form.querySelector('[role=alert]').textContent=e.message;button.disabled=false;}
+    });
+    return false;
+  }
+
   async handleUser(text) {
+    if(!this.requireIdentity())return;
     const clientId = this.newMessageId();
     this.addUser(text);
     this.showTyping();
     
     // Detect user language accurately
-    const userLang = detectLanguage(text);
+    const userLang = 'english';
     this.lastLang = userLang;
 
     // Conversational query: first check if OpenAI is configured on backend

@@ -894,14 +894,10 @@ class ZavronAdminApp {
     const id = this.activeChatId;
     if (!id) return;
     try {
-      const d = await api('chat', { query: { id, since: full ? 0 : this.chatLastTs } });
+      const d = await api('chat', { query: { id, since: 0 } });
       if (this.activeChatId !== id) return;
       this.activeChat = d.chat;
-      if (full) this.chatMessages = d.messages;
-      else if (d.messages.length) {
-        const known = new Set(this.chatMessages.map((m) => m.id));
-        this.chatMessages.push(...d.messages.filter((m) => !known.has(m.id)));
-      }
+      this.chatMessages = d.messages;
       if (this.chatMessages.length) this.chatLastTs = this.chatMessages[this.chatMessages.length - 1].ts;
       const c = this.chats.find((x) => x.id === id);
       if (c) c.unread = 0;
@@ -925,8 +921,9 @@ class ZavronAdminApp {
     const atBottom = area.scrollHeight - area.scrollTop - area.clientHeight < 60;
     area.innerHTML = this.chatMessages.map((m) => {
       const who = m.from === 'user' ? name : m.from === 'admin' ? `${this.user.name} (you)` : m.from === 'bot' ? 'AI Assistant' : '';
-      return `<div class="chat-msg from-${esc(m.from)}"><div class="chat-bubble">${esc(m.text)}</div>${m.from !== 'system' ? `<div class="chat-msg-time">${esc(who)} • ${fmtDate(m.time)}</div>` : ''}</div>`;
+      return `<div class="chat-msg from-${esc(m.from)}"><div class="chat-bubble">${esc(m.text)}</div>${m.from !== 'system' ? `<div class="chat-msg-time">${esc(who)} • ${fmtDate(m.time)}</div>` : ''}<button type="button" data-delete-message="${esc(m.id)}" style="font-size:11px;color:#ef4444;background:none;border:none;cursor:pointer">Delete message</button></div>`;
     }).join('') || '<div style="text-align:center;color:var(--adm-text-muted);padding:20px;">No messages yet.</div>';
+    area.querySelectorAll('[data-delete-message]').forEach(button=>button.addEventListener('click',async()=>{if(!confirm('Permanently delete this message?'))return;button.disabled=true;try{await api('chat-delete-message',{method:'POST',body:{id:this.activeChatId,messageId:button.dataset.deleteMessage}});await this.fetchChat(true);this.toast('Message deleted.','success');}catch(e){button.disabled=false;this.toast(e.message,'error');}}));
     if (scroll || atBottom) area.scrollTop = area.scrollHeight;
   }
 
