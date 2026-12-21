@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 6,
-  "published": 6,
+  "processed": 7,
+  "published": 7,
   "drafts": 0,
-  "pending": {
-    "slug": "iterative-website-optimization-strategy",
-    "title": "Iterative Website Optimization Strategy for Long-Term Growth",
-    "keyword": "iterative website optimization strategy",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "f0b8c388-14d3-4525-9c26-2f6efbe704a2",
     "slot": "2026-12-21T09:30",
     "target": 20,
-    "done": 6
+    "done": 7
   },
-  "updated": "2026-12-21T22:11:37.014Z",
+  "updated": "2026-12-21T22:11:41.088Z",
   "lastSlot": "2026-12-21T09:30",
   "rejectedTopics": [
     {
