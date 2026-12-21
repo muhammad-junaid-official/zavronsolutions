@@ -11,7 +11,7 @@
     "target": 20,
     "done": 4
   },
-  "updated": "2026-12-21T20:31:29.411Z",
+  "updated": "2026-12-21T20:31:52.740Z",
   "lastSlot": "2026-12-21T09:30",
   "rejectedTopics": [
     {
@@ -53,6 +53,13 @@
       "keyword": "Web development trends for US businesses in 2027",
       "slug": "web-development-trends-for-us-businesses-in-2027",
       "title": "Web development trends for US businesses in 2027: Future-Proofing",
+      "status": "rejected",
+      "reason": "Factual review required"
+    },
+    {
+      "keyword": "Contact form usability",
+      "slug": "contact-form-usability-strategies",
+      "title": "Contact form usability: Strategies for Higher Conversions",
       "status": "rejected",
       "reason": "Factual review required"
     }
