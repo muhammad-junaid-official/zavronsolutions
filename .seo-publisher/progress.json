@@ -4,14 +4,19 @@
   "processed": 0,
   "published": 0,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "how-to-choose-a-digital-marketing-agency",
+    "title": "How to Choose a Digital Marketing Agency: A Strategic US Guide",
+    "keyword": "How to choose a digital marketing agency",
+    "status": "published"
+  },
   "activeRun": {
     "id": "f0b8c388-14d3-4525-9c26-2f6efbe704a2",
     "slot": "2026-12-21T09:30",
     "target": 20,
     "done": 0
   },
-  "updated": "2026-12-21T20:21:42.293Z",
+  "updated": "2026-12-21T20:22:06.988Z",
   "lastSlot": "2026-12-21T09:30",
   "rejectedTopics": [
     {
