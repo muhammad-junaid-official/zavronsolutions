@@ -1,11 +1,191 @@
 {
   "owner": "github-seo-auto-publisher-v1",
-  "checkedAt": "2026-12-21T08:46:30.764Z",
-  "eligible": 62,
+  "checkedAt": "2026-12-21T18:21:39.197Z",
+  "eligible": 77,
   "processed": 10,
   "pending": 9,
   "missingSecrets": 0,
   "rows": [
+    {
+      "slug": "responsive-image-design-guide",
+      "title": "Responsive Image Design: A Complete Guide for US Websites",
+      "date": "2026-12-21T17:12:58.590Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/responsive-image-design-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139713151461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhOHBAnjDYT/",
+          "note": "Instagram confirmed media ID 17912486478602919."
+        }
+      },
+      "updatedAt": "2026-12-21T18:21:35.393Z"
+    },
+    {
+      "slug": "website-staging-workflow-guide",
+      "title": "Website Staging Workflow: Best Practices for Seamless Updates",
+      "date": "2026-12-21T17:11:54.602Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/website-staging-workflow-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139712881461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhOG8lNDNkp/",
+          "note": "Instagram confirmed media ID 18125800291970031."
+        }
+      },
+      "updatedAt": "2026-12-21T18:20:58.131Z"
+    },
+    {
+      "slug": "website-project-handoffs-guide",
+      "title": "Website project handoffs: A Guide for Smooth Digital Transitions",
+      "date": "2026-12-21T17:11:32.992Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/website-project-handoffs-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139712713461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhOG4LEDEKy/",
+          "note": "Instagram confirmed media ID 17901534936415493."
+        }
+      },
+      "updatedAt": "2026-12-21T18:20:20.827Z"
+    },
+    {
+      "slug": "image-optimization-workflow-guide",
+      "title": "Mastering Your Image Optimization Workflow for Speed and SEO",
+      "date": "2026-12-21T17:11:16.313Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/image-optimization-workflow-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139712389461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhOGzzgjF0u/",
+          "note": "Instagram confirmed media ID 17948906223389731."
+        }
+      },
+      "updatedAt": "2026-12-21T18:19:45.740Z"
+    },
+    {
+      "slug": "content-governance-scaling-framework",
+      "title": "Content Governance: A Strategic Framework for Scaling Websites",
+      "date": "2026-12-21T17:08:49.667Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/content-governance-scaling-framework.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139712041461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhOGvd7jG0c/",
+          "note": "Instagram confirmed media ID 18133272823908086."
+        }
+      },
+      "updatedAt": "2026-12-21T18:19:09.944Z"
+    },
+    {
+      "slug": "website-redesign-mistakes-to-avoid",
+      "title": "Website Redesign Mistakes to Avoid: A Comprehensive Guide",
+      "date": "2026-12-21T16:40:29.410Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/website-redesign-mistakes-to-avoid.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139710907461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhOGqrGjA_V/",
+          "note": "Instagram confirmed media ID 18024924257975247."
+        }
+      },
+      "updatedAt": "2026-12-21T18:18:33.720Z"
+    },
+    {
+      "slug": "custom-website-vs-website-templates-guide",
+      "title": "Custom Website vs Website Templates: The True Value Comparison",
+      "date": "2026-12-21T16:39:50.967Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/custom-website-vs-website-templates-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139708603461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhOGmJ6jF9p/",
+          "note": "Instagram confirmed media ID 18658733878019729."
+        }
+      },
+      "updatedAt": "2026-12-21T18:17:53.834Z"
+    },
+    {
+      "slug": "website-maintenance-costs-in-the-usa",
+      "title": "Website Maintenance Costs in the USA: A 2026 Price Guide",
+      "date": "2026-12-21T16:38:41.403Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/website-maintenance-costs-in-the-usa.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139705717461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhOGhfwDM1L/",
+          "note": "Instagram confirmed media ID 18200716222403183."
+        }
+      },
+      "updatedAt": "2026-12-21T18:17:17.883Z"
+    },
+    {
+      "slug": "real-estate-website-design-best-practices",
+      "title": "Real estate website design best practices for high-intent leads",
+      "date": "2026-12-21T16:36:45.262Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/real-estate-website-design-best-practices.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139702513461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhOGc2yDHfD/",
+          "note": "Instagram confirmed media ID 17887845693533758."
+        }
+      },
+      "updatedAt": "2026-12-21T18:16:38.076Z"
+    },
+    {
+      "slug": "home-care-website-design-requirements",
+      "title": "Home Care Website Design Requirements: A Strategic Guide (2026)",
+      "date": "2026-12-21T15:32:07.350Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/home-care-website-design-requirements.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139698739461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhOGYI-DGYg/",
+          "note": "Instagram confirmed media ID 18061469480811509."
+        }
+      },
+      "updatedAt": "2026-12-21T18:16:00.237Z"
+    },
     {
       "slug": "website-launch-planning-strategy",
       "title": "Website Launch Planning: A Strategic Guide for US Businesses",
@@ -545,186 +725,6 @@
         }
       },
       "updatedAt": "2026-12-20T17:34:47.052Z"
-    },
-    {
-      "slug": "how-to-reduce-ecommerce-cart-abandonment",
-      "title": "How to reduce ecommerce cart abandonment: Proven Tactics (2026)",
-      "date": "2026-12-20T17:13:16.164Z",
-      "image": "https://www.zavronsolutions.com/assets/images/ecommerce-development.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139457671461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhLc0TGpfX5/",
-          "note": "Instagram confirmed media ID 18533063884104009."
-        }
-      },
-      "updatedAt": "2026-12-20T17:34:17.841Z"
-    },
-    {
-      "slug": "ecommerce-checkout-optimization-strategies",
-      "title": "Ecommerce Checkout Optimization Strategies: Boost Your Sales",
-      "date": "2026-12-20T17:13:02.119Z",
-      "image": "https://www.zavronsolutions.com/assets/images/ecommerce-development.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139457467461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhLcxLrDW3v/",
-          "note": "Instagram confirmed media ID 18197641405409189."
-        }
-      },
-      "updatedAt": "2026-12-20T17:33:51.662Z"
-    },
-    {
-      "slug": "woocommerce-store-optimization-guide",
-      "title": "WooCommerce Store Optimization Guide: Scaling US Revenue",
-      "date": "2026-12-20T17:12:34.442Z",
-      "image": "https://www.zavronsolutions.com/assets/images/ecommerce-development.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139457287461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhLcuFrG54E/",
-          "note": "Instagram confirmed media ID 17961839625069217."
-        }
-      },
-      "updatedAt": "2026-12-20T17:33:26.884Z"
-    },
-    {
-      "slug": "common-wordpress-website-problems-and-solutions",
-      "title": "Common WordPress Website Problems and Solutions: 2026 Guide",
-      "date": "2026-12-20T17:12:18.585Z",
-      "image": "https://www.zavronsolutions.com/assets/images/wordpress-development.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139456891461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhLcqc3F1qR/",
-          "note": "Instagram confirmed media ID 18078333836490227."
-        }
-      },
-      "updatedAt": "2026-12-20T17:32:58.302Z"
-    },
-    {
-      "slug": "wordpress-security-best-practices-hardening-guide",
-      "title": "WordPress Security Best Practices: The Ultimate 2026 Guide",
-      "date": "2026-12-20T17:12:05.331Z",
-      "image": "https://www.zavronsolutions.com/assets/images/wordpress-development.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139456675461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhLcnYyoQ3O/",
-          "note": "Instagram confirmed media ID 18123373162795723."
-        }
-      },
-      "updatedAt": "2026-12-20T17:32:31.959Z"
-    },
-    {
-      "slug": "mobile-first-website-design-for-small-businesses",
-      "title": "Mobile-first Website Design for Small Businesses: 2026 Strategy",
-      "date": "2026-12-20T17:11:32.438Z",
-      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139456477461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhLckCiDL0V/",
-          "note": "Instagram confirmed media ID 18040527662902588."
-        }
-      },
-      "updatedAt": "2026-12-20T17:32:04.849Z"
-    },
-    {
-      "slug": "website-speed-optimization-best-practices",
-      "title": "10 Proven Website Speed Optimization Best Practices for US Growth",
-      "date": "2026-12-20T17:11:19.226Z",
-      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139456207461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhLcg7YiWMI/",
-          "note": "Instagram confirmed media ID 18141461644646008."
-        }
-      },
-      "updatedAt": "2026-12-20T17:31:40.091Z"
-    },
-    {
-      "slug": "signs-your-business-needs-a-website-redesign",
-      "title": "Signs Your Business Needs a Website Redesign: 2026 Strategy",
-      "date": "2026-12-20T17:10:58.922Z",
-      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139456057461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhLcd0XlXXT/",
-          "note": "Instagram confirmed media ID 18241744189321728."
-        }
-      },
-      "updatedAt": "2026-12-20T17:31:14.536Z"
-    },
-    {
-      "slug": "custom-website-development-for-small-businesses",
-      "title": "Custom Website Development for Small Businesses: A Strategic Guide",
-      "date": "2026-12-19T19:39:49.045Z",
-      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139270933461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhJUnRUjksW/",
-          "note": "Instagram confirmed media ID 18130381628317904."
-        }
-      },
-      "updatedAt": "2026-12-19T21:44:15.940Z"
-    },
-    {
-      "slug": "woocommerce-wholesale-account-design",
-      "title": "WooCommerce Wholesale Account Design: B2B Portal Guide",
-      "date": "2026-12-18T15:32:32.464Z",
-      "image": "https://www.zavronsolutions.com/assets/images/web-development.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122138942973461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhGj07-jRa7/",
-          "note": "Instagram confirmed media ID 17970976631982968."
-        }
-      },
-      "updatedAt": "2026-12-18T19:59:23.851Z"
     }
   ]
 }
