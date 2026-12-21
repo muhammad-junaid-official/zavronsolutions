@@ -16,7 +16,7 @@
     "times": "09:15",
     "days": "0,1,2,3,4,5,6",
     "mode": "publish",
-    "enabled": false,
+    "enabled": true,
     "liveApproved": true,
     "category": "web-development",
     "author": "Muhammad Junaid",
