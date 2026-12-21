@@ -11,7 +11,7 @@
     "target": 20,
     "done": 3
   },
-  "updated": "2026-12-21T20:28:53.431Z",
+  "updated": "2026-12-21T20:30:46.957Z",
   "lastSlot": "2026-12-21T09:30",
   "rejectedTopics": [
     {
@@ -39,6 +39,13 @@
       "keyword": "Website security checklist for business owners",
       "slug": "website-security-checklist-for-business-owners",
       "title": "Website security checklist for business owners: 2026 Protection Guide",
+      "status": "rejected",
+      "reason": "SEO checklist below 99"
+    },
+    {
+      "keyword": "AI tools for web developers in 2027",
+      "slug": "ai-tools-for-web-developers-in-2027",
+      "title": "Essential AI Tools for Web Developers in 2027: A Practical Guide",
       "status": "rejected",
       "reason": "SEO checklist below 99"
     }
