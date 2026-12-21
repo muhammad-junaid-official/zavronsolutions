@@ -11,7 +11,7 @@
     "target": 20,
     "done": 3
   },
-  "updated": "2026-12-21T20:30:46.957Z",
+  "updated": "2026-12-21T20:31:08.168Z",
   "lastSlot": "2026-12-21T09:30",
   "rejectedTopics": [
     {
@@ -48,6 +48,13 @@
       "title": "Essential AI Tools for Web Developers in 2027: A Practical Guide",
       "status": "rejected",
       "reason": "SEO checklist below 99"
+    },
+    {
+      "keyword": "Web development trends for US businesses in 2027",
+      "slug": "web-development-trends-for-us-businesses-in-2027",
+      "title": "Web development trends for US businesses in 2027: Future-Proofing",
+      "status": "rejected",
+      "reason": "Factual review required"
     }
   ]
 }
