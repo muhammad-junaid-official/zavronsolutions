@@ -29,6 +29,8 @@ const STATUS_LABELS = { new: 'New Lead', in_progress: 'In Progress', replied: 'R
 
 const $ = (id) => document.getElementById(id);
 const esc = (v) => String(v ?? '').replace(/[&<>'"]/g, (m) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;' }[m]));
+const visitorLocation = (v = {}) => [v.city, v.region, v.country].filter(Boolean).join(', ') || 'Unknown location';
+const visitorCell = (v = {}) => `<div style="font-size:.8rem;overflow-wrap:anywhere;">${esc(v.ip || 'Unknown IP')}<br><span style="color:var(--adm-text-muted);">${esc(visitorLocation(v))}</span></div>`;
 const scoreClass = (n) => (n >= 90 ? 'score-excellent' : n >= 70 ? 'score-good' : 'score-poor');
 const fmtDate = (d) => { const dt = new Date(d); return isNaN(dt) ? '—' : `${dt.toLocaleDateString()} ${dt.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}`; };
 const fmtTime = (d) => { const dt = new Date(d); return isNaN(dt) ? '' : dt.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }); };
@@ -230,6 +232,9 @@ class ZavronAdminApp {
     $('btnSmtpTest').addEventListener('click', () => this.smtpTest());
 
     // Live chat
+    $('chatSearch').addEventListener('input', () => this.renderLiveSessions());
+    $('chatFilter').addEventListener('change', () => this.renderLiveSessions());
+    $('chatLoadOlder').addEventListener('click', () => this.loadChats(true));
     $('btnJoinChat').addEventListener('click', () => this.joinLiveChat());
     $('btnEndChat').addEventListener('click', () => this.endLiveChat());
     $('btnSendChatReply').addEventListener('click', () => this.sendLiveChatReply());
@@ -267,7 +272,7 @@ class ZavronAdminApp {
         const prev = this.versions;
         const p = await api('pulse', { query: prev ? { chatsVer: prev.chats } : {} });
         this.versions = p.versions;
-        if (p.chats) { this.chats = p.chats; this.renderLiveSessions(); }
+        if (p.chats) { this.chats = [...new Map([...this.chats, ...p.chats].map(c => [c.id,c])).values()]; this.renderLiveSessions(); }
         else if (this.activeTab === 'livechat') this.refreshSessionTimes();
         if (prev) {
           if (p.versions.leads !== prev.leads) await this.loadLeads();
@@ -295,7 +300,7 @@ class ZavronAdminApp {
     const scored = posts.filter((p) => p.seoScore);
     $('metricAvgSEO').textContent = scored.length ? `${Math.round(scored.reduce((s, p) => s + p.seoScore, 0) / scored.length)}%` : '--';
     $('metricChatLeads').textContent = this.leads.length;
-    const active = this.chats.filter((c) => !c.closed);
+    const active = this.chats.filter((c) => !c.closed && Date.now()-c.lastActivity < 30*60*1000);
     $('metricLiveSessions').textContent = active.length;
     if (this.audit) {
       $('metricIndexRoutes').textContent = this.audit.pages.filter((p) => p.indexable).length;
@@ -305,10 +310,10 @@ class ZavronAdminApp {
     const lb = $('leadsNavBadge');
     lb.textContent = newLeads;
     lb.style.display = newLeads ? 'inline-block' : 'none';
-    const unread = active.reduce((s, c) => s + (c.unread || 0), 0);
+    const unread = this.chats.reduce((s, c) => s + (c.unread || 0), 0);
     const cb = $('liveChatBadge');
     cb.textContent = unread || active.length;
-    cb.style.display = active.length ? 'inline-block' : 'none';
+    cb.style.display = unread || active.length ? 'inline-block' : 'none';
     document.title = `${unread + newLeads ? `(${unread + newLeads}) ` : ''}Admin Dashboard | Zavron Solutions`;
   }
 
@@ -692,10 +697,10 @@ class ZavronAdminApp {
     const tbody = $('chatbotLeadsTableBody');
     const q = $('leadSearchInput').value.trim().toLowerCase();
     const st = $('leadStatusFilter').value;
-    const rows = this.leads.filter((l) => (st === 'all' || l.status === st) && (!q || [l.name, l.email, l.phone, l.company, l.service, l.source, l.details].some((v) => String(v || '').toLowerCase().includes(q))));
+    const rows = this.leads.filter((l) => (st === 'all' || l.status === st) && (!q || [l.name, l.email, l.phone, l.company, l.service, l.source, l.details, l.visitor?.ip, visitorLocation(l.visitor)].some((v) => String(v || '').toLowerCase().includes(q))));
     $('leadsCountLabel').textContent = `(${this.leads.length})`;
     if (!rows.length) {
-      tbody.innerHTML = `<tr><td colspan="8" style="text-align:center;padding:24px;">${this.leads.length ? 'No leads match the filter.' : 'No leads yet — new contact, quote and chatbot inquiries will appear here instantly.'}</td></tr>`;
+      tbody.innerHTML = `<tr><td colspan="9" style="text-align:center;padding:24px;">${this.leads.length ? 'No leads match the filter.' : 'No leads yet — new contact, quote and chatbot inquiries will appear here instantly.'}</td></tr>`;
       return;
     }
     tbody.innerHTML = rows.map((lead) => {
@@ -704,6 +709,7 @@ class ZavronAdminApp {
         <td style="white-space:nowrap;">${fmtDate(lead.date)}</td>
         <td><strong>${esc(lead.name)}</strong>${lead.company ? `<br><span style="font-size:0.75rem;color:var(--adm-text-muted);">${esc(lead.company)}</span>` : ''}</td>
         <td><a href="mailto:${esc(lead.email)}" style="color:var(--adm-cyan);">${esc(lead.email)}</a>${lead.phone ? `<br><span style="font-size:0.75rem;">${esc(lead.phone)}</span>` : ''}</td>
+        <td>${visitorCell(lead.visitor)}</td>
         <td>${esc(lead.service)}<br><span style="font-size:0.72rem;color:var(--adm-text-muted);">${esc(lead.source)}${lead.budget ? ` • ${esc(lead.budget)}` : ''}</span></td>
         <td style="max-width:220px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;" title="${esc(lead.details)}">${esc(lead.details)}</td>
         <td>${this.deliveryCell(lead)}</td>
@@ -755,7 +761,7 @@ class ZavronAdminApp {
     $('replyMessageBody').value = `Hi ${lead.name ? lead.name.split(' ')[0] : 'there'},\n\nThank you for reaching out to Zavron Solutions about ${lead.service || 'your project'}.\n\n\n\n${this.user.signature || ''}`;
     $('aiCustomPrompt').value = '';
     const history = (lead.replies || []).map((r) => `\n— Sent ${fmtDate(r.at)}: ${r.subject || ''}\n${String(r.message || '').slice(0, 400)}`).join('\n');
-    $('replyLeadSummary').innerHTML = `<strong>${esc(lead.name)}</strong> • ${esc(lead.email)}${lead.phone ? ` • ${esc(lead.phone)}` : ''}\n<strong>Source:</strong> ${esc(lead.source)} • <strong>Received:</strong> ${fmtDate(lead.date)}${lead.budget ? `\n<strong>Budget:</strong> ${esc(lead.budget)}` : ''}${lead.timeline ? ` • <strong>Timeline:</strong> ${esc(lead.timeline)}` : ''}\n<strong>Message:</strong>\n${esc(lead.details || '—')}${history ? `\n\n<strong>Previous replies:</strong>${esc(history)}` : ''}`;
+    $('replyLeadSummary').innerHTML = `<strong>${esc(lead.name)}</strong> • ${esc(lead.email)}${lead.phone ? ` • ${esc(lead.phone)}` : ''}\n<strong>Source:</strong> ${esc(lead.source)} • <strong>Received:</strong> ${fmtDate(lead.date)}<br><strong>IP / Approx. Location:</strong> ${esc(lead.visitor?.ip || 'Unknown')} • ${esc(visitorLocation(lead.visitor))}${lead.budget ? `\n<strong>Budget:</strong> ${esc(lead.budget)}` : ''}${lead.timeline ? ` • <strong>Timeline:</strong> ${esc(lead.timeline)}` : ''}\n<strong>Message:</strong>\n${esc(lead.details || '—')}${history ? `\n\n<strong>Previous replies:</strong>${esc(history)}` : ''}`;
     this.updateMailtoLink();
     $('replyModal').style.display = 'flex';
     if (lead.status === 'new') this.updateLeadStatus(lead.id, 'in_progress');
@@ -817,36 +823,44 @@ class ZavronAdminApp {
   }
 
   /* =========================================================== LIVE CHAT */
-  async loadChats() {
-    try { const d = await api('chats'); this.chats = d.chats || []; } catch { /* pulse will retry */ }
+  async loadChats(older = false) {
+    try {
+      const d = await api('chats', { query: { offset: older ? (this.chatOffset || 100) : 0 } });
+      this.chats = [...new Map([...(older ? this.chats : []), ...(d.chats || [])].map(c => [c.id,c])).values()];
+      this.chatOffset = d.nextOffset;
+      $('chatLoadOlder').hidden = !d.hasMore;
+    } catch (e) { if (e.status !== 401) this.toast('Could not load chat history: '+e.message, 'error'); }
     this.renderLiveSessions();
   }
 
   renderLiveSessions() {
     const list = $('chatSessionsList');
-    const recent = [...this.chats].sort((a, b) => b.lastActivity - a.lastActivity);
+    const all = [...this.chats].sort((a, b) => b.lastActivity - a.lastActivity);
+    const q = $('chatSearch').value.trim().toLowerCase();
+    const filter = $('chatFilter').value;
+    const recent = all.filter(s => (filter === 'all' || (filter === 'unread' && s.unread) || (filter === 'active' && !s.closed && Date.now()-s.lastActivity < 1800000) || (filter === 'closed' && s.closed)) && (!q || [s.userInfo?.name,s.userInfo?.email,s.lastMessage,s.page,s.visitor?.ip,visitorLocation(s.visitor)].some(v=>String(v || '').toLowerCase().includes(q))));
     $('chatSessionsCount').textContent = recent.length ? `(${recent.length})` : '';
     if (!recent.length) {
-      list.innerHTML = '<div style="padding:20px;text-align:center;color:var(--adm-text-muted);font-size:0.85rem;">No active chats in the last 30 minutes. New visitor chats appear here instantly.</div>';
+      list.innerHTML = '<div style="padding:20px;text-align:center;color:var(--adm-text-muted);font-size:0.85rem;">No matching conversations. New chats appear here as soon as a visitor sends a message.</div>';
     } else {
       list.innerHTML = recent.map((s) => {
         const name = (s.userInfo && s.userInfo.name) || `Visitor ${s.id.slice(-4)}`;
-        const badge = s.adminJoined ? '<span class="session-badge human">You</span>' : '<span class="session-badge">Bot</span>';
+        const badge = s.closed ? '<span class="session-badge">Closed</span>' : s.adminJoined ? '<span class="session-badge human">You</span>' : '<span class="session-badge">Bot</span>';
         return `<div class="chat-session-item ${this.activeChatId === s.id ? 'active' : ''} ${s.unread ? 'new-msg' : ''}" data-id="${esc(s.id)}">
           <div class="session-name">${esc(name)}${s.unread ? `<span class="session-unread">${s.unread}</span>` : ''} ${badge}</div>
           <div class="session-preview">${esc(s.lastMessage || 'Session started')}</div>
-          <div class="session-time">${ago(s.lastActivity)}${s.page ? ` • ${esc(s.page)}` : ''}</div></div>`;
+          <div class="session-time">${ago(s.lastActivity)} • ${esc(visitorLocation(s.visitor))}${s.page ? ` • ${esc(s.page)}` : ''}</div></div>`;
       }).join('');
       list.querySelectorAll('.chat-session-item').forEach((item) => item.addEventListener('click', () => this.openChatSession(item.getAttribute('data-id'))));
     }
     // notify about new visitor messages while not looking at that chat
-    recent.forEach((s) => {
-      const prev = (this._chatSeen || {})[s.id];
-      if (prev !== undefined && s.unread > prev && s.id !== this.activeChatId) {
+    all.forEach((s) => {
+      const prev = (this._chatSeen || {})[s.id] || 0;
+      if (this._chatSeen && s.unread > prev && (this.activeTab !== 'livechat' || s.id !== this.activeChatId)) {
         this.toast(`💬 ${(s.userInfo && s.userInfo.name) || 'A visitor'}: ${s.lastMessage}`, 'info', () => { this.switchTab('livechat'); this.openChatSession(s.id); });
       }
     });
-    this._chatSeen = Object.fromEntries(recent.map((s) => [s.id, s.unread || 0]));
+    this._chatSeen = Object.fromEntries(all.map((s) => [s.id, s.unread || 0]));
     this.updateOverviewMetrics();
   }
 
@@ -854,7 +868,7 @@ class ZavronAdminApp {
     document.querySelectorAll('.chat-session-item').forEach((el) => {
       const c = this.chats.find((x) => x.id === el.getAttribute('data-id'));
       const t = el.querySelector('.session-time');
-      if (c && t) t.textContent = `${ago(c.lastActivity)}${c.page ? ` • ${c.page}` : ''}`;
+      if (c && t) t.textContent = `${ago(c.lastActivity)} • ${visitorLocation(c.visitor)}${c.page ? ` • ${c.page}` : ''}`;
     });
   }
 
@@ -902,7 +916,7 @@ class ZavronAdminApp {
     if (!s) return;
     const name = (s.userInfo && s.userInfo.name) || `Visitor ${s.id.slice(-4)}`;
     $('chatWindowName').textContent = name;
-    $('chatWindowInfo').textContent = [s.userInfo && s.userInfo.email, s.page, `started ${fmtDate(s.startTime)}`].filter(Boolean).join(' • ');
+    $('chatWindowInfo').textContent = [s.userInfo && s.userInfo.email, s.visitor?.ip, visitorLocation(s.visitor), s.page, `started ${fmtDate(s.startTime)}`].filter(Boolean).join(' • ');
     $('chatAdminBadge').style.display = s.adminJoined ? 'inline-block' : 'none';
     $('btnJoinChat').style.display = s.adminJoined ? 'none' : 'inline-block';
     $('btnEndChat').style.display = s.adminJoined ? 'inline-block' : 'none';
@@ -911,7 +925,7 @@ class ZavronAdminApp {
     const atBottom = area.scrollHeight - area.scrollTop - area.clientHeight < 60;
     area.innerHTML = this.chatMessages.map((m) => {
       const who = m.from === 'user' ? name : m.from === 'admin' ? `${this.user.name} (you)` : m.from === 'bot' ? 'AI Assistant' : '';
-      return `<div class="chat-msg from-${esc(m.from)}"><div class="chat-bubble">${esc(m.text)}</div>${m.from !== 'system' ? `<div class="chat-msg-time">${esc(who)} • ${fmtTime(m.time)}</div>` : ''}</div>`;
+      return `<div class="chat-msg from-${esc(m.from)}"><div class="chat-bubble">${esc(m.text)}</div>${m.from !== 'system' ? `<div class="chat-msg-time">${esc(who)} • ${fmtDate(m.time)}</div>` : ''}</div>`;
     }).join('') || '<div style="text-align:center;color:var(--adm-text-muted);padding:20px;">No messages yet.</div>';
     if (scroll || atBottom) area.scrollTop = area.scrollHeight;
   }

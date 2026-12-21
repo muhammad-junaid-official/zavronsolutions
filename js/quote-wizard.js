@@ -367,38 +367,13 @@ function initQuoteWizard() {
 
         if (apiRes.ok) {
           const apiJson = await apiRes.json().catch(() => ({}));
-          if (apiJson && (apiJson.success || apiJson.accepted)) {
+          if (apiJson && apiJson.leadId && (apiJson.success || apiJson.accepted)) {
             serverAccepted = true;
             primaryDeliverySuccess = !!(apiJson.delivery && apiJson.delivery.adminSent);
           }
         }
       } catch (apiErr) {
         console.warn('Primary dispatch notice:', apiErr.name === 'AbortError' ? 'Timeout' : apiErr.message);
-      }
-
-      // 2. Attempt fallback dispatcher if primary endpoint was not accepted
-      if (!serverAccepted) {
-        try {
-          const fbController = new AbortController();
-          const fbTimeout = setTimeout(() => fbController.abort(), 15000);
-
-          const fbRes = await fetch('https://formsubmit.co/ajax/info@zavronsolutions.com', {
-            method: 'POST',
-            body: formData,
-            headers: { 'Accept': 'application/json' },
-            signal: fbController.signal
-          });
-          clearTimeout(fbTimeout);
-
-          if (fbRes.ok) {
-            const fbJson = await fbRes.json().catch(() => ({}));
-            if (fbJson && (fbJson.success === 'true' || fbJson.success === true || fbRes.status === 200)) {
-              serverAccepted = true;
-            }
-          }
-        } catch (fbErr) {
-          console.warn('Fallback dispatch notice:', fbErr.name === 'AbortError' ? 'Timeout' : fbErr.message);
-        }
       }
 
       // 3. Handle Result

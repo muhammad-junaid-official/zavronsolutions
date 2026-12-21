@@ -761,6 +761,12 @@ class ZavronLiveChat {
     this.lastServerTs = Number(sessionStorage.getItem('zv_last_ts')) || 0;
     this.serverSession = sessionStorage.getItem('zv_server_session') === '1';
     this.pollTimer = null;
+    this.pendingLogs = [];
+    try { this.pendingLogs = JSON.parse(sessionStorage.getItem('zv_pending_logs') || '[]'); } catch {}
+    this.logTimer = null;
+    this.flushingLogs = false;
+    window.addEventListener('online', () => this.flushLogs());
+    if (this.pendingLogs.length) setTimeout(() => this.flushLogs(), 1000);
 
     this.injectStyles();
     this.render();
@@ -837,14 +843,43 @@ class ZavronLiveChat {
     if (status) status.innerHTML = agentName ? '<b></b> Live human agent · Zavron Solutions' : '<b></b> Online · Instant Answers &amp; Audits';
   }
 
-  logBotReply(text) {
-    if (!this.serverSession || !text) return;
-    fetch('/api/chat', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ sessionId: this.sessionId, action: 'bot', text: String(text).slice(0, 4000) })
-    }).catch(() => {});
+  newMessageId() { return ZavronLiveChat.newSessionId().replace('sess_', 'msg_'); }
+
+  queueLog(role, text, clientId = this.newMessageId(), userLang = this.lastLang || '') {
+    this.pendingLogs.push({ action: 'log', role, text: String(text).slice(0, 4000), clientId, userLang, page: location.pathname, sessionId: this.sessionId });
+    this.savePendingLogs();
+    this.flushLogs();
   }
+
+  savePendingLogs() {
+    try { sessionStorage.setItem('zv_pending_logs', JSON.stringify(this.pendingLogs)); } catch {}
+    const status = document.getElementById('zv-sync-status');
+    if (status) status.textContent = this.pendingLogs.length ? 'Messages waiting to sync…' : '';
+  }
+
+  async flushLogs() {
+    if (this.flushingLogs || !this.pendingLogs.length) return;
+    this.flushingLogs = true;
+    clearTimeout(this.logTimer);
+    try {
+      while (this.pendingLogs.length) {
+        const response = await fetch('/api/chat', {
+          method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(this.pendingLogs[0]), keepalive: true
+        });
+        if (!response.ok) throw Error('Chat sync pending');
+        this.pendingLogs.shift();
+        this.savePendingLogs();
+        this.serverSession = true;
+        sessionStorage.setItem('zv_server_session', '1');
+      }
+      this.schedulePoll(500);
+    } catch {
+      this.logTimer = setTimeout(() => this.flushLogs(), 15000);
+    } finally { this.flushingLogs = false; }
+  }
+
+  logBotReply(text) { if (text) this.queueLog('bot', text); }
 
   injectStyles() {
     if (document.getElementById('zv-styles')) return;
@@ -905,7 +940,7 @@ class ZavronLiveChat {
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
             </button>
           </form>
-          <div id="zv-footer-brand">Powered by <a href="https://www.zavronsolutions.com/" target="_blank">Zavron Solutions</a> &bull; US Digital Agency</div>
+          <div id="zv-sync-status" role="status" style="font-size:11px;color:#64748b;text-align:center;"></div><div style="font-size:10px;text-align:center;color:#64748b;margin:4px 0;">Messages and network location are saved for support. <a href="/privacy-policy/" target="_blank" rel="noopener">Privacy policy</a></div><div id="zv-footer-brand">Powered by <a href="https://www.zavronsolutions.com/" target="_blank">Zavron Solutions</a> &bull; US Digital Agency</div>
         </div>
       </div>
     `;
@@ -970,6 +1005,7 @@ class ZavronLiveChat {
   }
 
   async handleUser(text) {
+    const clientId = this.newMessageId();
     this.addUser(text);
     this.showTyping();
     
@@ -982,7 +1018,7 @@ class ZavronLiveChat {
       const resp = await fetch('/api/chat', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ message: text, sessionId: this.sessionId, userLang, page: location.pathname })
+        body: JSON.stringify({ message: text, sessionId: this.sessionId, userLang, page: location.pathname, clientId })
       });
       if (resp.ok) {
         const data = await resp.json();
@@ -1004,7 +1040,8 @@ class ZavronLiveChat {
           return;
         }
       }
-    } catch(e) {}
+      else this.queueLog('user', text, clientId, userLang);
+    } catch(e) { this.queueLog('user', text, clientId, userLang); }
 
     // Multilingual native conversational intelligence
     setTimeout(() => {
@@ -1283,15 +1320,24 @@ class ZavronLiveChat {
         container.appendChild(leadDiv);
 
         const leadForm = leadDiv.querySelector('.zv-lead-form');
-        leadForm.addEventListener('submit', e => {
+        leadForm.addEventListener('submit', async e => {
           e.preventDefault();
           const inputs = leadForm.querySelectorAll('.zv-lead-input');
           const name = inputs[0].value;
           const email = inputs[1].value;
           const phone = inputs[2].value;
           const details = inputs[3].value;
-          leadDiv.innerHTML = `<div style="padding-left:34px;"><div class="zv-lead-card"><p style="color:#065F46;font-weight:700;margin:0;">✅ Thank you, ${this.esc(name)}! Your strategy brief has been routed to Muhammad Junaid. Confirmation email dispatched to ${this.esc(email)}.</p></div></div>`;
-          this.submitLead({ name, email, phone, details });
+          const button = leadForm.querySelector('button[type="submit"]');
+          button.disabled = true;
+          try {
+            await this.submitLead({ name, email, phone, details });
+            leadDiv.innerHTML = `<div style="padding-left:34px;"><div class="zv-lead-card"><p style="color:#065F46;font-weight:700;margin:0;">Thank you, ${this.esc(name)}! Your inquiry was received.</p></div></div>`;
+          } catch {
+            button.disabled = false;
+            let notice = leadForm.querySelector('[role="alert"]');
+            if (!notice) { notice = document.createElement('p'); notice.setAttribute('role','alert'); leadForm.appendChild(notice); }
+            notice.textContent = 'Could not save your inquiry. Please retry; your details are still here.';
+          }
         });
 
         this.scrollBottom();
@@ -1359,9 +1405,8 @@ class ZavronLiveChat {
     if (t) t.remove();
   }
 
-  submitLead(lead) {
-    // Dispatch email via API
-    fetch('/api/send-email', {
+  async submitLead(lead) {
+    const response = await fetch('/api/send-email', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
@@ -1371,9 +1416,12 @@ class ZavronLiveChat {
         service: 'Live Chatbot Inquiry',
         message: lead.details || 'Chatbot strategy brief',
         source: 'AI Live Chat Widget',
-        sessionId: this.serverSession ? this.sessionId : undefined
+        sessionId: this.sessionId
       })
-    }).catch(() => {});
+    });
+    const result = await response.json().catch(() => ({}));
+    if (!response.ok || !result.leadId) throw Error("Inquiry not saved");
+    return result;
   }
 
   scrollBottom() {

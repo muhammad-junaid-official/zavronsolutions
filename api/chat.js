@@ -7,7 +7,7 @@
  * GET  ?sessionId=…&since=<ts>                      poll for agent messages (real-time human takeover)
  */
 import { sendInquiryEmails } from '../scripts/emailService.js';
-import { rateLimit, clientIp } from '../lib/db.js';
+import { rateLimit, clientIp, visitorMetadata, isPersistent } from '../lib/db.js';
 import { ensureChat, getChat, addChatMessage, chatMessages, createLead, updateChat } from '../lib/store.js';
 
 const SESSION_RE = /^sess_[A-Za-z0-9-]{16,64}$/;
@@ -74,7 +74,7 @@ export default async function handler(req, res) {
       if (!SESSION_RE.test(sid)) return res.status(400).json({ success: false, error: 'Invalid session' });
       const chat = await getChat(sid);
       if (!chat) return res.status(200).json({ success: true, adminJoined: false, closed: false, messages: [] });
-      const since = Number(req.query.since) || 0;
+      const since = Math.max(0, (Number(req.query.since) || 0) - 1);
       const msgs = (await chatMessages(sid, since)).filter((m) => m.from === 'admin' || m.from === 'system');
       return res.status(200).json({
         success: true,
@@ -88,6 +88,7 @@ export default async function handler(req, res) {
 
     if (req.method !== 'POST') return res.status(405).json({ success: false, error: 'Method Not Allowed' });
 
+    if (process.env.NODE_ENV === 'production' && !isPersistent) return res.status(503).json({ success: false, error: 'Chat storage temporarily unavailable' });
     const data = body(req);
     const sid = String(data.sessionId || '');
     if (!SESSION_RE.test(sid)) return res.status(400).json({ success: false, error: 'Invalid session' });
@@ -95,19 +96,28 @@ export default async function handler(req, res) {
       return res.status(429).json({ success: false, error: 'Too many messages. Please slow down.' });
     }
 
+    const meta = { page: data.page, lang: data.userLang, visitor: visitorMetadata(req), clientId: data.clientId };
+    // Durable replay of a visitor message or a local assistant reply after a network error.
+    if (data.action === 'log') {
+      const role = data.role === 'user' ? 'user' : data.role === 'bot' ? 'bot' : '';
+      const text = String(data.text || '').trim().slice(0, 4000);
+      if (!role || !text || !data.clientId) return res.status(400).json({ success: false, error: 'Invalid transcript entry' });
+      const saved = await addChatMessage(sid, role, text, meta);
+      return res.status(200).json({ success: true, id: saved.msg.id });
+    }
     /* ---------------------------------------- bot reply logging */
     if (data.action === 'bot') {
       const chat = await getChat(sid);
-      if (chat && !chat.adminJoined && data.text) await addChatMessage(sid, 'bot', String(data.text).slice(0, 4000));
+      if (chat && !chat.adminJoined && data.text) await addChatMessage(sid, 'bot', String(data.text).slice(0, 4000), meta);
       return res.status(200).json({ success: true });
     }
 
     /* ---------------------------------------- legacy lead capture */
     if (data.lead && data.lead.email) {
       const lead = data.lead;
-      await ensureChat(sid, { page: data.page });
+      await ensureChat(sid, meta);
       await updateChat(sid, { userInfo: { name: lead.name || '', email: lead.email, phone: lead.phone || '' } });
-      await createLead({ name: lead.name, email: lead.email, phone: lead.phone, service: lead.service || 'Live Chatbot Inquiry', message: lead.details || data.message || 'Live chat session', source: 'Live Chatbot', sessionId: sid });
+      await createLead({ name: lead.name, email: lead.email, phone: lead.phone, service: lead.service || 'Live Chatbot Inquiry', message: lead.details || data.message || 'Live chat session', source: 'Live Chatbot', sessionId: sid, visitor: meta.visitor });
       try {
         await sendInquiryEmails({ name: lead.name || 'Chatbot Prospect', email: lead.email, phone: lead.phone || 'N/A', service: lead.service || 'Live Chatbot Inquiry', message: lead.details || data.message || 'Live chat session', source: 'Live Chatbot' });
       } catch (err) { console.error('Chat lead email error:', err.message); }
@@ -117,7 +127,8 @@ export default async function handler(req, res) {
     /* ---------------------------------------- visitor message */
     const message = String(data.message || '').trim().slice(0, 4000);
     if (!message) return res.status(400).json({ success: false, error: 'Empty message' });
-    const { chat } = await addChatMessage(sid, 'user', message, { page: data.page, lang: data.userLang });
+    const { chat, duplicate } = await addChatMessage(sid, 'user', message, meta);
+    if (duplicate) return res.status(200).json({ success: true, sessionId: sid, adminJoined: Boolean(chat.adminJoined), reply: null, aiGenerated: false });
 
     // A human agent is handling this conversation: the bot stays silent
     if (chat.adminJoined) {
