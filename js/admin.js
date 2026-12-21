@@ -341,7 +341,7 @@ class ZavronAdminApp {
     return `<tr>
       <td><strong>${esc(post.title)}</strong>${badge}<br><span style="font-size:0.75rem;color:var(--adm-text-muted);">/blog/${esc(post.slug)}/</span></td>
       <td><span style="font-size:0.8rem;background:rgba(255,255,255,0.05);padding:4px 8px;border-radius:4px;">${esc(cat)}</span></td>
-      ${compact ? '' : `<td><span style="color:var(--adm-cyan);font-size:0.85rem;">${esc(post.focusKeyword || '—')}</span>${seoRelatedTags.length ? '<br><small>' + esc(seoRelatedTags.join(', ')) + '</small>' : ''}</td>`}
+      
       ${compact ? '' : `<td>${post.wordCount || 0}</td>`}
       ${compact ? `<td><span style="color:var(--adm-cyan);font-size:0.85rem;">${esc(post.focusKeyword || '—')}</span></td>` : ''}
       <td><span class="seo-score-pill ${scoreClass(post.seoScore || 0)}">${post.seoScore || 0}</span></td>
@@ -373,7 +373,7 @@ class ZavronAdminApp {
       return [p.title, p.slug, p.focusKeyword, p.category, p.categoryLabel].some((v) => String(v || '').toLowerCase().includes(q));
     });
     const tbody = $('allPostsTableBody');
-    tbody.innerHTML = rows.length ? rows.map((p) => this.postRow(p)).join('') : '<tr><td colspan="8" style="text-align:center;padding:24px;">No articles match your search.</td></tr>';
+    tbody.innerHTML = rows.length ? rows.map((p) => this.postRow(p)).join('') : '<tr><td colspan="7" style="text-align:center;padding:24px;">No articles match your search.</td></tr>';
     this.bindPostActions(tbody);
   }
 
