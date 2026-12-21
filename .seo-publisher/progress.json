@@ -11,7 +11,7 @@
     "target": 20,
     "done": 7
   },
-  "updated": "2026-12-21T22:12:45.791Z",
+  "updated": "2026-12-21T22:13:43.681Z",
   "lastSlot": "2026-12-21T09:30",
   "rejectedTopics": [
     {
@@ -88,6 +88,13 @@
       "keyword": "website lifecycle management",
       "slug": "website-lifecycle-management-guide",
       "title": "Modern Website Lifecycle Management: A Strategic 2026 Guide",
+      "status": "rejected",
+      "reason": "Factual review required"
+    },
+    {
+      "keyword": "iterative website strategy",
+      "slug": "iterative-website-strategy-digital-transformation",
+      "title": "Iterative Website Strategy: A Guide to Digital Transformation",
       "status": "rejected",
       "reason": "Factual review required"
     }
