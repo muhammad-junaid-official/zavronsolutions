@@ -144,37 +144,12 @@ function initContactForms() {
 
         if (apiRes.ok) {
           const apiJson = await apiRes.json().catch(() => ({}));
-          if (apiJson && (apiJson.success || apiJson.accepted)) {
+          if (apiJson && apiJson.leadId && (apiJson.success || apiJson.accepted)) {
             serverAccepted = true;
           }
         }
       } catch (apiErr) {
         console.warn('Primary contact API notice:', apiErr.name === 'AbortError' ? 'Timeout' : apiErr.message);
-      }
-
-      // 2. Try fallback endpoint if primary was not accepted
-      if (!serverAccepted) {
-        try {
-          const fbController = new AbortController();
-          const fbTimeout = setTimeout(() => fbController.abort(), 15000);
-
-          const fbRes = await fetch('https://formsubmit.co/ajax/info@zavronsolutions.com', {
-            method: 'POST',
-            body: formData,
-            headers: { 'Accept': 'application/json' },
-            signal: fbController.signal
-          });
-          clearTimeout(fbTimeout);
-
-          if (fbRes.ok) {
-            const fbJson = await fbRes.json().catch(() => ({}));
-            if (fbJson && (fbJson.success === 'true' || fbJson.success === true || fbRes.status === 200)) {
-              serverAccepted = true;
-            }
-          }
-        } catch (fbErr) {
-          console.warn('Fallback contact notice:', fbErr.name === 'AbortError' ? 'Timeout' : fbErr.message);
-        }
       }
 
       // 3. Handle outcome
@@ -259,13 +234,13 @@ function initNewsletterForms() {
       formData.append('_template', 'table');
 
       try {
-        const fbRes = await fetch('https://formsubmit.co/ajax/info@zavronsolutions.com', {
-          method: 'POST',
-          body: formData,
-          headers: { 'Accept': 'application/json' }
+        const fbRes = await fetch('/api/send-email', {
+          method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ name: 'Newsletter subscriber', email, service: 'Newsletter subscription', message: 'Requested technical insights newsletter', source: location.pathname })
         });
+        const saved = await fbRes.json().catch(() => ({}));
 
-        if (fbRes.ok) {
+        if (fbRes.ok && saved.leadId) {
           form.reset();
           showToast(`Thank you! You are now subscribed to Zavron Solutions quarterly technical insights.`, 'success');
         } else {
