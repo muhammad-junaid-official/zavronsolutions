@@ -11,7 +11,7 @@
     "target": 20,
     "done": 7
   },
-  "updated": "2026-12-21T22:11:41.088Z",
+  "updated": "2026-12-21T22:12:45.791Z",
   "lastSlot": "2026-12-21T09:30",
   "rejectedTopics": [
     {
@@ -81,6 +81,13 @@
       "keyword": "continuous website evolution",
       "slug": "continuous-website-evolution-growth-strategy",
       "title": "Continuous Website Evolution: A Strategy for Sustainable Growth",
+      "status": "rejected",
+      "reason": "Factual review required"
+    },
+    {
+      "keyword": "website lifecycle management",
+      "slug": "website-lifecycle-management-guide",
+      "title": "Modern Website Lifecycle Management: A Strategic 2026 Guide",
       "status": "rejected",
       "reason": "Factual review required"
     }
