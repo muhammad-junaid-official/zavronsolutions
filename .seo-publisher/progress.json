@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 25,
-  "published": 25,
+  "processed": 26,
+  "published": 26,
   "drafts": 0,
-  "pending": {
-    "slug": "seo-content-briefs-strategic-guide",
-    "title": "SEO Content Briefs: A Strategic Guide for Digital Success",
-    "keyword": "SEO content briefs",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "3343161b-05e9-4516-aa40-4ac035d482c5",
     "slot": "2026-12-22T09:30",
     "target": 20,
-    "done": 5
+    "done": 6
   },
-  "updated": "2026-12-22T20:30:45.322Z",
+  "updated": "2026-12-22T20:30:49.478Z",
   "lastSlot": "2026-12-22T09:30",
   "rejectedTopics": [
     {
