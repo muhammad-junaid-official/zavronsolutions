@@ -4,14 +4,19 @@
   "processed": 30,
   "published": 30,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "business-directory-consistency-guide",
+    "title": "Business Directory Consistency: A Guide for US Search Rankings",
+    "keyword": "Business directory consistency",
+    "status": "published"
+  },
   "activeRun": {
     "id": "3343161b-05e9-4516-aa40-4ac035d482c5",
     "slot": "2026-12-22T09:30",
     "target": 20,
     "done": 10
   },
-  "updated": "2026-12-22T20:31:53.647Z",
+  "updated": "2026-12-22T20:32:41.299Z",
   "lastSlot": "2026-12-22T09:30",
   "rejectedTopics": [
     {
