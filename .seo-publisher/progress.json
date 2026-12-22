@@ -4,14 +4,19 @@
   "processed": 25,
   "published": 25,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "seo-content-briefs-strategic-guide",
+    "title": "SEO Content Briefs: A Strategic Guide for Digital Success",
+    "keyword": "SEO content briefs",
+    "status": "published"
+  },
   "activeRun": {
     "id": "3343161b-05e9-4516-aa40-4ac035d482c5",
     "slot": "2026-12-22T09:30",
     "target": 20,
     "done": 5
   },
-  "updated": "2026-12-22T20:30:28.263Z",
+  "updated": "2026-12-22T20:30:45.322Z",
   "lastSlot": "2026-12-22T09:30",
   "rejectedTopics": [
     {
