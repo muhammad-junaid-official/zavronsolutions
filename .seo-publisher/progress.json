@@ -4,14 +4,19 @@
   "processed": 16,
   "published": 16,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "service-page-wireframes-for-zavron",
+    "title": "Service page wireframes for Zavron: A Strategic Design Guide",
+    "keyword": "Service page wireframes",
+    "status": "published"
+  },
   "activeRun": {
     "id": "f0b8c388-14d3-4525-9c26-2f6efbe704a2",
     "slot": "2026-12-21T09:30",
     "target": 20,
     "done": 16
   },
-  "updated": "2026-12-22T09:37:06.932Z",
+  "updated": "2026-12-22T09:37:17.979Z",
   "lastSlot": "2026-12-21T09:30",
   "rejectedTopics": [
     {
