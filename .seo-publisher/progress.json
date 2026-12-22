@@ -4,14 +4,19 @@
   "processed": 34,
   "published": 34,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "user-journey-mapping-guide-for-us-brands",
+    "title": "User Journey Mapping: A Strategic Guide for US Brands",
+    "keyword": "User journey mapping",
+    "status": "published"
+  },
   "activeRun": {
     "id": "3343161b-05e9-4516-aa40-4ac035d482c5",
     "slot": "2026-12-22T09:30",
     "target": 20,
     "done": 14
   },
-  "updated": "2026-12-22T20:34:38.368Z",
+  "updated": "2026-12-22T20:34:52.120Z",
   "lastSlot": "2026-12-22T09:30",
   "rejectedTopics": [
     {
