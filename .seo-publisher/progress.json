@@ -11,7 +11,7 @@
     "target": 20,
     "done": 14
   },
-  "updated": "2026-12-22T20:34:05.136Z",
+  "updated": "2026-12-22T20:34:23.468Z",
   "lastSlot": "2026-12-22T09:30",
   "rejectedTopics": [
     {
@@ -158,6 +158,13 @@
       "keyword": "Google Business Profile photos",
       "slug": "google-business-profile-photos-local-seo",
       "title": "Google Business Profile photos: A Guide for Local SEO Authority",
+      "status": "rejected",
+      "reason": "SEO checklist below 99"
+    },
+    {
+      "keyword": "Analytics event naming",
+      "slug": "analytics-event-naming-for-zavron-admin",
+      "title": "Mastering Analytics Event Naming for Zavron Admin Success",
       "status": "rejected",
       "reason": "SEO checklist below 99"
     }
