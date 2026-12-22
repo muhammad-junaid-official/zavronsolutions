@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 7,
-  "published": 7,
+  "processed": 8,
+  "published": 8,
   "drafts": 0,
-  "pending": {
-    "slug": "website-microcopy-optimization-guide",
-    "title": "Optimizing Website Microcopy: A Guide to User Experience",
-    "keyword": "Website microcopy",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "f0b8c388-14d3-4525-9c26-2f6efbe704a2",
     "slot": "2026-12-21T09:30",
     "target": 20,
-    "done": 7
+    "done": 8
   },
-  "updated": "2026-12-22T09:32:09.483Z",
+  "updated": "2026-12-22T09:32:14.034Z",
   "lastSlot": "2026-12-21T09:30",
   "rejectedTopics": [
     {
@@ -131,5 +126,6 @@
       "status": "rejected",
       "reason": "SEO checklist below 99"
     }
-  ]
+  ],
+  "lastDeferred": null
 }
