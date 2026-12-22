@@ -1,11 +1,191 @@
 {
   "owner": "github-seo-auto-publisher-v1",
-  "checkedAt": "2026-12-21T18:21:39.197Z",
-  "eligible": 77,
+  "checkedAt": "2026-12-22T00:46:24.414Z",
+  "eligible": 88,
   "processed": 10,
   "pending": 9,
   "missingSecrets": 0,
   "rows": [
+    {
+      "slug": "how-to-choose-a-digital-marketing-agency",
+      "title": "How to Choose a Digital Marketing Agency: A Strategic US Guide",
+      "date": "2026-12-21T20:22:12.018Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/how-to-choose-a-digital-marketing-agency.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139763377461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhOzDJFlYwS/",
+          "note": "Instagram confirmed media ID 17949152772088904."
+        }
+      },
+      "updatedAt": "2026-12-22T00:46:21.667Z"
+    },
+    {
+      "slug": "digital-asset-governance-enterprise-lifecycle-management",
+      "title": "Digital Asset Governance for Enterprise: Lifecycle Strategy Guide",
+      "date": "2026-12-21T20:14:41.270Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/digital-asset-governance-enterprise-lifecycle-management.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139763113461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhOy_9sm3yq/",
+          "note": "Instagram confirmed media ID 18085179674751321."
+        }
+      },
+      "updatedAt": "2026-12-22T00:45:50.578Z"
+    },
+    {
+      "slug": "optimizing-content-repurposing-workflows",
+      "title": "Optimizing Content Repurposing Workflows for US Digital Growth",
+      "date": "2026-12-21T20:11:24.195Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/optimizing-content-repurposing-workflows.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139762909461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhOy86sl6lK/",
+          "note": "Instagram confirmed media ID 18121186784604194."
+        }
+      },
+      "updatedAt": "2026-12-22T00:45:24.305Z"
+    },
+    {
+      "slug": "automated-website-monitoring-strategy-guide",
+      "title": "Automated Website Monitoring: A Strategic Guide for US Brands",
+      "date": "2026-12-21T19:54:09.974Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/automated-website-monitoring-strategy-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139762705461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 400; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-22T00:44:57.367Z"
+    },
+    {
+      "slug": "selecting-a-strategic-digital-agency",
+      "title": "Selecting a Strategic Digital Agency: A Complete Guide",
+      "date": "2026-12-21T19:53:16.744Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/selecting-a-strategic-digital-agency.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139762465461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhOy14qkWHS/",
+          "note": "Instagram confirmed media ID 17880477231584622."
+        }
+      },
+      "updatedAt": "2026-12-22T00:44:33.138Z"
+    },
+    {
+      "slug": "website-project-scoping-strategic-guide",
+      "title": "Website Project Scoping: A Strategic Guide for US Projects",
+      "date": "2026-12-21T17:30:16.204Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/website-project-scoping-strategic-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139762099461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhOyxzvET4N/",
+          "note": "Instagram confirmed media ID 18000766755052437."
+        }
+      },
+      "updatedAt": "2026-12-22T00:43:59.707Z"
+    },
+    {
+      "slug": "design-system-documentation-guide",
+      "title": "Design System Documentation: A Guide for Scalable Projects",
+      "date": "2026-12-21T17:29:43.427Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/design-system-documentation-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139761949461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhOytltkVej/",
+          "note": "Instagram confirmed media ID 18124441022089649."
+        }
+      },
+      "updatedAt": "2026-12-22T00:43:25.773Z"
+    },
+    {
+      "slug": "mobile-usability-testing-strategic-guide",
+      "title": "Mobile usability testing: A 2026 Strategic Guide for US Sites",
+      "date": "2026-12-21T17:28:05.908Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/mobile-usability-testing-strategic-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139761787461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhOyphlkTL0/",
+          "note": "Instagram confirmed media ID 18028890704719960."
+        }
+      },
+      "updatedAt": "2026-12-22T00:42:52.011Z"
+    },
+    {
+      "slug": "website-content-audits-strategic-guide",
+      "title": "Website content audits: A Strategic Guide for US Businesses",
+      "date": "2026-12-21T17:24:47.420Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/website-content-audits-strategic-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139761595461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhOyl9bj6ZG/",
+          "note": "Instagram confirmed media ID 18002980629058803."
+        }
+      },
+      "updatedAt": "2026-12-22T00:42:17.746Z"
+    },
+    {
+      "slug": "blog-content-architecture-strategy",
+      "title": "Blog Content Architecture: A Blueprint for SEO and Engagement",
+      "date": "2026-12-21T17:24:24.096Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/blog-content-architecture-strategy.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139761307461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhOyiQ_DItH/",
+          "note": "Instagram confirmed media ID 18122309689817150."
+        }
+      },
+      "updatedAt": "2026-12-22T00:41:47.006Z"
+    },
     {
       "slug": "responsive-image-design-guide",
       "title": "Responsive Image Design: A Complete Guide for US Websites",
@@ -545,186 +725,6 @@
         }
       },
       "updatedAt": "2026-12-20T19:41:56.016Z"
-    },
-    {
-      "slug": "how-to-improve-landing-page-conversions",
-      "title": "How to Improve Landing Page Conversions: A Strategic 2026 Guide",
-      "date": "2026-12-20T18:13:14.563Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/how-to-improve-landing-page-conversions.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139477687461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhLrWdcDpFV/",
-          "note": "Instagram confirmed media ID 18031315115930128."
-        }
-      },
-      "updatedAt": "2026-12-20T19:41:23.799Z"
-    },
-    {
-      "slug": "website-navigation-best-practices",
-      "title": "Website Navigation Best Practices: A Guide for US Growth",
-      "date": "2026-12-20T18:12:51.476Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/website-navigation-best-practices.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139477357461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhLrS3QDolA/",
-          "note": "Instagram confirmed media ID 18130205726310927."
-        }
-      },
-      "updatedAt": "2026-12-20T19:40:48.732Z"
-    },
-    {
-      "slug": "ui-ux-design-principles-for-business-websites",
-      "title": "Essential UI UX Design Principles for Business Websites: 2026",
-      "date": "2026-12-20T18:12:12.045Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/ui-ux-design-principles-for-business-websites.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139477165461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhLrOvunL2M/",
-          "note": "Instagram confirmed media ID 17917922340482817."
-        }
-      },
-      "updatedAt": "2026-12-20T19:40:18.432Z"
-    },
-    {
-      "slug": "how-to-improve-website-visibility-in-ai-search",
-      "title": "How to improve website visibility in AI search: A 2026 Guide",
-      "date": "2026-12-20T18:07:18.514Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/how-to-improve-website-visibility-in-ai-search.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139476877461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhLrLIbH8dX/",
-          "note": "Instagram confirmed media ID 18159999397527349."
-        }
-      },
-      "updatedAt": "2026-12-20T19:39:46.272Z"
-    },
-    {
-      "slug": "how-ai-search-engines-discover-business-websites",
-      "title": "How AI Search Engines Discover Business Websites in 2026",
-      "date": "2026-12-20T18:06:38.648Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/how-ai-search-engines-discover-business-websites.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139476631461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhLrHnynBaT/",
-          "note": "Instagram confirmed media ID 18112970288461305."
-        }
-      },
-      "updatedAt": "2026-12-20T19:39:15.259Z"
-    },
-    {
-      "slug": "answer-engine-optimization-best-practices",
-      "title": "Answer Engine Optimization Best Practices for US Websites (2026)",
-      "date": "2026-12-20T18:06:19.142Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/answer-engine-optimization-best-practices.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139476409461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhLrDFyDkhf/",
-          "note": "Instagram confirmed media ID 17999563503114032."
-        }
-      },
-      "updatedAt": "2026-12-20T19:38:45.390Z"
-    },
-    {
-      "slug": "generative-engine-optimization-strategies",
-      "title": "Generative Engine Optimization Strategies: A Guide for 2026",
-      "date": "2026-12-20T18:06:02.590Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/generative-engine-optimization-strategies.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139476307461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhLq_6qHAHK/",
-          "note": "Instagram confirmed media ID 18046744094841961."
-        }
-      },
-      "updatedAt": "2026-12-20T19:38:11.371Z"
-    },
-    {
-      "slug": "how-to-optimize-your-website-for-chatgpt-search",
-      "title": "How to optimize your website for ChatGPT search: A 2026 Guide",
-      "date": "2026-12-20T17:28:21.978Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/how-to-optimize-your-website-for-chatgpt-search.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139458409461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhLdKWgGOpi/",
-          "note": "Instagram confirmed media ID 17903112033405138."
-        }
-      },
-      "updatedAt": "2026-12-20T17:37:23.851Z"
-    },
-    {
-      "slug": "how-to-improve-organic-website-traffic",
-      "title": "Proven Strategies: How to Improve Organic Website Traffic in 2026",
-      "date": "2026-12-20T17:27:41.040Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/how-to-improve-organic-website-traffic.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139458055461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhLc8Vvjv7I/",
-          "note": "Instagram confirmed media ID 18006910155043038."
-        }
-      },
-      "updatedAt": "2026-12-20T17:35:23.095Z"
-    },
-    {
-      "slug": "technical-seo-checklist-for-business-websites",
-      "title": "Technical SEO Checklist for Business Websites: A 2026 Guide",
-      "date": "2026-12-20T17:13:30.292Z",
-      "image": "https://www.zavronsolutions.com/assets/images/seo.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139457833461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhLc32CDoz-/",
-          "note": "Instagram confirmed media ID 17920968570517579."
-        }
-      },
-      "updatedAt": "2026-12-20T17:34:47.052Z"
     }
   ]
 }
