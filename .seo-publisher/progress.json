@@ -11,7 +11,7 @@
     "target": 20,
     "done": 4
   },
-  "updated": "2026-12-22T20:30:03.764Z",
+  "updated": "2026-12-22T20:30:14.195Z",
   "lastSlot": "2026-12-22T09:30",
   "rejectedTopics": [
     {
@@ -144,6 +144,13 @@
       "keyword": "Blog editorial calendars",
       "slug": "blog-editorial-calendars-strategy-guide",
       "title": "Blog Editorial Calendars for Content Success and SEO",
+      "status": "rejected",
+      "reason": "Factual review required"
+    },
+    {
+      "keyword": "Website crawl diagnostics",
+      "slug": "website-crawl-diagnostics-strategic-guide",
+      "title": "Website Crawl Diagnostics: A Strategic Guide for US Brands",
       "status": "rejected",
       "reason": "Factual review required"
     }
