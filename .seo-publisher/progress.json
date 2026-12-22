@@ -4,14 +4,19 @@
   "processed": 22,
   "published": 22,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "website-content-refresh-strategic-guide",
+    "title": "Website Content Refresh: A Strategic Guide for US Brands",
+    "keyword": "Website content refresh",
+    "status": "published"
+  },
   "activeRun": {
     "id": "3343161b-05e9-4516-aa40-4ac035d482c5",
     "slot": "2026-12-22T09:30",
     "target": 20,
     "done": 2
   },
-  "updated": "2026-12-22T20:29:35.207Z",
+  "updated": "2026-12-22T20:29:45.428Z",
   "lastSlot": "2026-12-22T09:30",
   "rejectedTopics": [
     {
