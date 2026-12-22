@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 20,
-  "published": 20,
+  "processed": 21,
+  "published": 21,
   "drafts": 0,
-  "pending": {
-    "slug": "website-redirect-mapping-strategic-guide",
-    "title": "Website Redirect Mapping: A Strategic Guide for US Brands",
-    "keyword": "Website redirect mapping",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "3343161b-05e9-4516-aa40-4ac035d482c5",
     "slot": "2026-12-22T09:30",
     "target": 20,
-    "done": 0
+    "done": 1
   },
-  "updated": "2026-12-22T20:28:48.742Z",
+  "updated": "2026-12-22T20:28:52.070Z",
   "lastSlot": "2026-12-22T09:30",
   "rejectedTopics": [
     {
