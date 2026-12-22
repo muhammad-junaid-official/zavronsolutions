@@ -11,7 +11,7 @@
     "target": 20,
     "done": 14
   },
-  "updated": "2026-12-22T20:34:23.468Z",
+  "updated": "2026-12-22T20:34:38.368Z",
   "lastSlot": "2026-12-22T09:30",
   "rejectedTopics": [
     {
@@ -167,6 +167,13 @@
       "title": "Mastering Analytics Event Naming for Zavron Admin Success",
       "status": "rejected",
       "reason": "SEO checklist below 99"
+    },
+    {
+      "keyword": "Campaign landing pages",
+      "slug": "campaign-landing-pages-strategy-guide",
+      "title": "Campaign Landing Pages: A Guide for High-Converting Strategies",
+      "status": "rejected",
+      "reason": "Factual review required"
     }
   ],
   "lastDeferred": null
