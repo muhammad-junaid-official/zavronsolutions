@@ -5,8 +5,9 @@
  *   /blog-sitemap.xml     → ?sitemap=1  XML sitemap of published dashboard posts
  *   /api/blog?list=1                    JSON list for the /blog/ index page
  */
-import { listPosts, getPostBySlug } from '../lib/store.js';
+import { listPosts, getPostBySlug, listSitemapPosts } from '../lib/store.js';
 import { renderPostPage, CATEGORY_LABELS, SITE, esc, readingMinutes } from '../lib/blogRender.js';
+import { isPersistent } from '../lib/db.js';
 import { requireAdmin } from '../lib/auth.js';
 
 let templateCache = null;
@@ -35,8 +36,46 @@ async function notFound(req, res) {
   }
 }
 
+// The static file is generated from the actual Vite build, not a stale hand-written URL list.
+function sitemapOrigin(req) {
+  const canonical=new URL(SITE);
+  const host=String(req.headers.host||'').toLowerCase();
+  const trusted=[canonical.host, process.env.VERCEL_URL, process.env.VERCEL_PROJECT_PRODUCTION_URL].filter(Boolean).map(x=>x.toLowerCase());
+  if (trusted.includes(host)) return 'https://'+host;
+  if (!process.env.VERCEL && /^(localhost|127\.0\.0\.1)(:\d+)?$/.test(host)) return 'http://'+host;
+  return canonical.origin;
+}
+function xmlEscape(v) {return String(v).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;');}
+async function sitemapResponse(req,res) {
+  if(process.env.VERCEL&&!isPersistent)throw Error('Persistent database unavailable');
+  const all=req.query.sitemap==='all';
+  const rows=new Map();
+  if(all){
+    const response=await fetch(sitemapOrigin(req)+'/static-sitemap.xml',{signal:AbortSignal.timeout(10000)});
+    if(!response.ok)throw Error('Static sitemap unavailable');
+    const xml=await response.text();
+    for(const match of xml.matchAll(/<loc>([^<]+)<\/loc>/g)){
+      const loc=match[1];
+      if(loc.startsWith(SITE+'/')&&!/^\/(?:admin|api|_data|_tpl)(?:\/|$)/i.test(new URL(loc).pathname))rows.set(loc,'');
+    }
+    if(rows.size<100)throw Error('Static sitemap unexpectedly incomplete');
+  }
+  const posts=await listSitemapPosts();
+  for (const post of posts){
+    const loc=SITE+'/blog/'+post.slug+'/';
+    const date=String(post.updatedAt||post.publishedAt||'').slice(0,10);
+    rows.set(loc,/^\d{4}-\d{2}-\d{2}$/.test(date)?date:'');
+  }
+  if(rows.size>50000)throw Error('Sitemap exceeds 50,000 URLs; partition required');
+  const urls=[...rows].sort(([a],[b])=>a.localeCompare(b)).map(([loc,date])=>'  <url><loc>'+xmlEscape(loc)+'</loc>'+(date?'<lastmod>'+date+'</lastmod>':'')+'</url>');
+  res.setHeader('Content-Type','application/xml; charset=utf-8');
+  res.setHeader('Cache-Control','public, s-maxage=60, stale-while-revalidate=60');
+  return res.status(200).send('<?xml version="1.0" encoding="UTF-8"?>\n<?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+urls.join('\n')+'\n</urlset>\n');
+}
+
 export default async function handler(req, res) {
   try {
+    if(req.query.sitemap)return await sitemapResponse(req,res);
     const published = (await listPosts()).filter((p) => p.status === 'published');
 
     if (req.query.list) {
@@ -51,13 +90,6 @@ export default async function handler(req, res) {
         minutes: readingMinutes(p.wordCount),
         publishedAt: p.publishedAt,
       })));
-    }
-
-    if (req.query.sitemap) {
-      const urls = published.map((p) => `  <url>\n    <loc>${SITE}/blog/${esc(p.slug)}/</loc>\n    <lastmod>${(p.updatedAt || p.publishedAt || '').slice(0, 10)}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.70</priority>\n  </url>`);
-      res.setHeader('Content-Type', 'application/xml; charset=utf-8');
-      res.setHeader('Cache-Control', 'public, s-maxage=300, stale-while-revalidate=3600');
-      return res.status(200).send(`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`);
     }
 
     const slug = String(req.query.slug || '').toLowerCase().replace(/[^a-z0-9-]/g, '');
@@ -77,6 +109,7 @@ export default async function handler(req, res) {
     return res.status(200).send(html);
   } catch (err) {
     console.error('api/blog error:', err);
+    if(req.query.sitemap){res.setHeader('Cache-Control','no-store');return res.status(503).send('Sitemap temporarily unavailable.');}
     return res.status(500).send('Blog service error');
   }
 }
