@@ -4,14 +4,19 @@
   "processed": 26,
   "published": 26,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "faq-content-design-strategies",
+    "title": "FAQ Content Design: Strategies for Higher User Engagement",
+    "keyword": "FAQ content design",
+    "status": "published"
+  },
   "activeRun": {
     "id": "3343161b-05e9-4516-aa40-4ac035d482c5",
     "slot": "2026-12-22T09:30",
     "target": 20,
     "done": 6
   },
-  "updated": "2026-12-22T20:30:49.478Z",
+  "updated": "2026-12-22T20:31:01.999Z",
   "lastSlot": "2026-12-22T09:30",
   "rejectedTopics": [
     {
