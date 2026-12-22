@@ -11,7 +11,7 @@
     "target": 20,
     "done": 2
   },
-  "updated": "2026-12-22T20:29:21.751Z",
+  "updated": "2026-12-22T20:29:35.207Z",
   "lastSlot": "2026-12-22T09:30",
   "rejectedTopics": [
     {
@@ -137,6 +137,13 @@
       "keyword": "Blog taxonomy planning",
       "slug": "blog-taxonomy-planning-guide",
       "title": "Blog Taxonomy Planning: A Guide to US Website Organization",
+      "status": "rejected",
+      "reason": "Factual review required"
+    },
+    {
+      "keyword": "Blog editorial calendars",
+      "slug": "blog-editorial-calendars-strategy-guide",
+      "title": "Blog Editorial Calendars for Content Success and SEO",
       "status": "rejected",
       "reason": "Factual review required"
     }
