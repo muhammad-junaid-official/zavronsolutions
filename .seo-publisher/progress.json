@@ -11,7 +11,7 @@
     "target": 20,
     "done": 13
   },
-  "updated": "2026-12-22T09:36:05.152Z",
+  "updated": "2026-12-22T09:36:19.726Z",
   "lastSlot": "2026-12-21T09:30",
   "rejectedTopics": [
     {
@@ -125,6 +125,13 @@
       "title": "Service Page Navigation for Zavron: Scaling User Experience",
       "status": "rejected",
       "reason": "SEO checklist below 99"
+    },
+    {
+      "keyword": "Homepage hero design",
+      "slug": "homepage-hero-design-strategy-guide",
+      "title": "Homepage hero design: Crafting High-Impact First Impressions",
+      "status": "rejected",
+      "reason": "Factual review required"
     }
   ],
   "lastDeferred": null
