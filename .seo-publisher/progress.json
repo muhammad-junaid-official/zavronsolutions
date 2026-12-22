@@ -4,14 +4,19 @@
   "processed": 38,
   "published": 38,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "product-variant-selectors-ecommerce-ux",
+    "title": "Product variant selectors: Best Practices for US E-Commerce",
+    "keyword": "Product variant selectors",
+    "status": "published"
+  },
   "activeRun": {
     "id": "3343161b-05e9-4516-aa40-4ac035d482c5",
     "slot": "2026-12-22T09:30",
     "target": 20,
     "done": 18
   },
-  "updated": "2026-12-22T20:36:09.019Z",
+  "updated": "2026-12-22T20:36:25.619Z",
   "lastSlot": "2026-12-22T09:30",
   "rejectedTopics": [
     {
