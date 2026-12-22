@@ -4,14 +4,19 @@
   "processed": 21,
   "published": 21,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "search-snippet-writing-guide",
+    "title": "Search snippet writing: A Strategic Guide for US Businesses",
+    "keyword": "Search snippet writing",
+    "status": "published"
+  },
   "activeRun": {
     "id": "3343161b-05e9-4516-aa40-4ac035d482c5",
     "slot": "2026-12-22T09:30",
     "target": 20,
     "done": 1
   },
-  "updated": "2026-12-22T20:28:52.070Z",
+  "updated": "2026-12-22T20:29:03.096Z",
   "lastSlot": "2026-12-22T09:30",
   "rejectedTopics": [
     {
