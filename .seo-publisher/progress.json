@@ -4,14 +4,19 @@
   "processed": 39,
   "published": 39,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "product-search-navigation-ecommerce-ux",
+    "title": "Optimizing Product Search Navigation for Better UX and Conversion",
+    "keyword": "Product search navigation",
+    "status": "published"
+  },
   "activeRun": {
     "id": "3343161b-05e9-4516-aa40-4ac035d482c5",
     "slot": "2026-12-22T09:30",
     "target": 20,
     "done": 19
   },
-  "updated": "2026-12-22T20:36:29.944Z",
+  "updated": "2026-12-22T20:36:46.650Z",
   "lastSlot": "2026-12-22T09:30",
   "rejectedTopics": [
     {
