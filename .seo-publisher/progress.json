@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 16,
-  "published": 16,
+  "processed": 17,
+  "published": 17,
   "drafts": 0,
-  "pending": {
-    "slug": "service-page-wireframes-for-zavron",
-    "title": "Service page wireframes for Zavron: A Strategic Design Guide",
-    "keyword": "Service page wireframes",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "f0b8c388-14d3-4525-9c26-2f6efbe704a2",
     "slot": "2026-12-21T09:30",
     "target": 20,
-    "done": 16
+    "done": 17
   },
-  "updated": "2026-12-22T09:37:17.979Z",
+  "updated": "2026-12-22T09:37:22.459Z",
   "lastSlot": "2026-12-21T09:30",
   "rejectedTopics": [
     {
