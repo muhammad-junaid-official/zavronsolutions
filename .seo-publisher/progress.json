@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 8,
-  "published": 8,
+  "processed": 9,
+  "published": 9,
   "drafts": 0,
-  "pending": {
-    "slug": "form-error-messages-optimization-guide",
-    "title": "Optimizing Form Error Messages for Better UX and Conversion",
-    "keyword": "Form error messages",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "f0b8c388-14d3-4525-9c26-2f6efbe704a2",
     "slot": "2026-12-21T09:30",
     "target": 20,
-    "done": 8
+    "done": 9
   },
-  "updated": "2026-12-22T09:34:08.714Z",
+  "updated": "2026-12-22T09:34:13.871Z",
   "lastSlot": "2026-12-21T09:30",
   "rejectedTopics": [
     {
