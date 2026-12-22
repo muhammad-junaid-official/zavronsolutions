@@ -4,14 +4,19 @@
   "processed": 7,
   "published": 7,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "website-microcopy-optimization-guide",
+    "title": "Optimizing Website Microcopy: A Guide to User Experience",
+    "keyword": "Website microcopy",
+    "status": "published"
+  },
   "activeRun": {
     "id": "f0b8c388-14d3-4525-9c26-2f6efbe704a2",
     "slot": "2026-12-21T09:30",
     "target": 20,
     "done": 7
   },
-  "updated": "2026-12-22T04:50:39.153Z",
+  "updated": "2026-12-22T09:32:09.483Z",
   "lastSlot": "2026-12-21T09:30",
   "rejectedTopics": [
     {
