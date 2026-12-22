@@ -188,6 +188,7 @@ async function generate(key,cfg,m,keyword='',onModel){
    const raw=await gemini(key,cfg.model,prompt,false,onModel);if(kw)raw.keyword=kw;a=await expandArticle(key,cfg,raw,onModel);
    checkDuplicate(a,inventory);
    if(cfg.format!=='zavron')return a;
+   a=repairNativeMetadata(a,cfg,m.articles);checkDuplicate(a,inventory);
    const original={...a,...nativeSeoPreview(a,cfg,m.articles)};
    if(original.seoScore>=99||(cfg.mode==='publish'&&needsReview(original,cfg)))return original;
    // One targeted revision at most. Never edit the score or force keyword stuffing.
@@ -197,7 +198,7 @@ async function generate(key,cfg,m,keyword='',onModel){
     const densityAdvice=report.issues.includes('Natural keyword coverage')?' The rendered article has '+report.wordCount+' words and '+report.keywordOccurrences+' exact focus-phrase matches ('+report.keywordDensity+'%). At its current length aim for '+Math.ceil(report.wordCount*.008)+' to '+Math.max(Math.ceil(report.wordCount*.008),Math.floor(report.wordCount*.011))+' exact matches in the actual article body. Keep the existing practical content and place the phrase only in relevant headings or natural explanations; do not repeat it in adjacent sentences. Recalculate the target if the word count changes.':'';
     const revisedRaw=await gemini(key,cfg.model,'Revise this original article to address the actual native SEO checklist. Preserve topic, factual caveats, useful examples, focus keyword and intent. Return the same complete JSON article schema. Failed checks: '+JSON.stringify(original.seoIssues)+'. Aim for 99 or 100 without repetition, fabricated claims, or artificial padding. For natural exact-phrase coverage aim near 0.8–1.1 percent of words, using headings or substantive text only where it reads naturally. If this cannot be achieved naturally, do not stuff the keyword. '+seoGuide+densityAdvice+(needsReview(a,cfg)?' The factual screen also flagged this draft. Remove unsupported statistics, guarantees and medical, legal, financial or safety advice; rewrite it as ordinary website-management guidance if possible. Only set reviewRequired false after the risky content is actually removed.':'')+' Original article (data): '+JSON.stringify(a),false,onModel);
     revisedRaw.keyword=a.keyword;if(!Array.isArray(revisedRaw.secondary)||!revisedRaw.secondary.length)revisedRaw.secondary=a.secondary;revisedRaw.reviewRequired=a.reviewRequired||revisedRaw.reviewRequired!==false;
-    const revised=await expandArticle(key,cfg,revisedRaw,onModel);checkDuplicate(revised,inventory);
+    const revised=repairNativeMetadata(await expandArticle(key,cfg,revisedRaw,onModel),cfg,m.articles);checkDuplicate(revised,inventory);
     const improved={...revised,...nativeSeoPreview(revised,cfg,m.articles)};
     return improved.seoScore>original.seoScore&&(!needsReview(improved,cfg)||needsReview(original,cfg))?improved:original;
    }catch(e){return {...original,optimizationNote:'SEO revision could not be completed; the existing article will be held as a draft if below 99.'};}
@@ -296,7 +297,7 @@ async function state(conn,branch){
 }
 function newScheduleProgress(cfg){return {owner:ownerTag,scheduleId:cfg.scheduleId,processed:0,published:0,drafts:0,pending:null,activeRun:null,updated:new Date().toISOString()};}
 function scheduleRemaining(cfg,progress){return cfg.scheduleLimit?Math.max(0,cfg.scheduleLimit-(progress?.processed||0)):Infinity;}
-function scheduleResult(progress,status){return {...progress,processed:progress.processed+1,published:progress.published+(status==='published'?1:0),drafts:progress.drafts+(status==='draft'?1:0),pending:null,...(progress.activeRun?{activeRun:{...progress.activeRun,done:progress.activeRun.done+1}}:{}),updated:new Date().toISOString()};}
+function scheduleResult(progress,status){return {...progress,processed:progress.processed+1,published:progress.published+(status==='published'?1:0),drafts:progress.drafts+(status==='draft'?1:0),pending:null,lastDeferred:null,...(progress.activeRun?{activeRun:{...progress.activeRun,done:progress.activeRun.done+1}}:{}),updated:new Date().toISOString()};}
 async function saveScheduleProgress(conn,cfg,expectedConfig,expected,next){
  const {configPath,pausePath,progressPath}=schedulePaths(conn.slot);
  const base=await head(conn,cfg.branch);
@@ -463,6 +464,42 @@ function nativeSeoPreview(a,cfg,records=[]){
  const r=nativeSeoReport({title:a.title,slug:a.slug,metaDescription:a.description,focusKeyword:a.keyword,contentHtml:html,featuredImage:cat[1]});
  return {seoScore:r.score,internalLinkCount:r.internalLinkCount,seoIssues:r.issues};
 }
+// Repair mechanical metadata problems without spending another model request.
+ // Keep the same focus topic and body, and use the actual native analyzer to validate every change.
+function repairNativeMetadata(article,cfg,records=[]){
+ let a={...article,sections:article.sections.map(s=>({...s}))};
+ const kw=a.keyword.trim(),contains=t=>String(t).toLowerCase().includes(kw.toLowerCase());
+ const valid=(t,min,max)=>!!t&&t.length>=min&&t.length<=max&&contains(t);
+ const clean=t=>String(t||'').replace(/\s+/g,' ').trim();
+ const end=t=>clean(t).replace(/[.?!;:]+$/,'')+'.';
+ if(!valid(a.title,48,65)){
+  const candidates=[a.seoTitle,...a.sections.map(x=>x.heading),
+    kw+': '+clean(a.title).replace(/^[^:]{0,60}:\s*/,''),
+    ...a.sections.filter(x=>!contains(x.heading)).map(x=>kw+': '+clean(x.heading)),
+    kw+': A Practical Guide for Business Websites',
+    kw+': Practical Guidance for Growing Businesses',
+    kw+': A Practical Guide for Website Teams'];
+  const title=candidates.map(clean).find(t=>valid(t,48,65));
+  if(title){a.title=title;a.seoTitle=title;}
+ }
+ if(!valid(a.description,135,165)){
+  const sentences=[a.description,a.intro,...a.sections.flatMap(s=>s.paragraphs)].flatMap(t=>clean(t).match(/[^.!?]+[.!?]?(?:\s|$)/g)||[]).map(end).filter(t=>t.length>15&&t.length<=165);
+  const leads=[end(a.description),...sentences].filter(contains);
+  const descriptions=[];
+  for(const lead of leads){
+    descriptions.push(lead);
+    for(const tail of sentences){if(tail!==lead&&!lead.toLowerCase().includes(tail.toLowerCase()))descriptions.push(lead+' '+tail);}
+  }
+  const desc=descriptions.find(t=>valid(t,135,165));
+  if(desc)a.description=desc;
+ }
+ if(!a.sections.some(s=>contains(s.heading))){
+  const n=a.sections.findIndex(s=>s.paragraphs.some(contains));
+  if(n>=0){const heading=kw+': '+clean(a.sections[n].heading);if(heading.length<=150)a.sections[n]={...a.sections[n],heading};}
+ }
+ return nativeSeoPreview(a,cfg,records).seoScore>nativeSeoPreview(article,cfg,records).seoScore?a:article;
+}
+export {repairNativeMetadata};
 function decodeText(x){return String(x||'').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&amp;/g,'&');}
 function nativeArticle(p){
  const body=String(p.contentHtml||'');
@@ -546,7 +583,10 @@ async function runScheduledCampaign(cfg,conn,expectedConfig,{key,email,password,
    if(!isArticleRetryable(e)&&!isTransientArticleError(e))throw e;
    if(isArticleRetryable(e)&&!isTransientArticleError(e))await reject(e.articleCandidate||{keyword:attempted},String(e.message||e));
    await onWarning(String(e.message||e));
-   if(isTransientArticleError(e)&&deps.sleep){if(/HTTP 429/.test(String(e.message||e)))return {processed,deferred:true,remaining:target-processed};await deps.sleep(Math.min(45000,3000*2**Math.min(topicFailures,4)));}
+   if(isTransientArticleError(e)&&deps.sleep){if(/HTTP 429/.test(String(e.message||e))){
+    if(cfg.scheduleId)progress=await saveProgress(conn,cfg,expectedConfig,progress,{...progress,lastDeferred:{reason:'Gemini quota or rate limit reached (HTTP 429). Unfinished articles retained; retry at the next recovery slot.',at:now().toISOString()},updated:now().toISOString()});
+    return {processed,deferred:true,remaining:target-processed};
+   }await deps.sleep(Math.min(45000,3000*2**Math.min(topicFailures,4)));}
    if(++topicFailures>=Math.max(6,Math.min(target,12)))return {processed,complete:false,deferred:true,remaining:target-processed};
    i--;continue;
   }
