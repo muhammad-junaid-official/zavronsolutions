@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 28,
-  "published": 28,
+  "processed": 29,
+  "published": 29,
   "drafts": 0,
-  "pending": {
-    "slug": "meta-description-audits-improving-search-ctr",
-    "title": "Meta description audits: Improving Your Search CTR in 2026",
-    "keyword": "Meta description audits",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "3343161b-05e9-4516-aa40-4ac035d482c5",
     "slot": "2026-12-22T09:30",
     "target": 20,
-    "done": 8
+    "done": 9
   },
-  "updated": "2026-12-22T20:31:31.830Z",
+  "updated": "2026-12-22T20:31:35.928Z",
   "lastSlot": "2026-12-22T09:30",
   "rejectedTopics": [
     {
