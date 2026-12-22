@@ -11,7 +11,7 @@
     "target": 20,
     "done": 2
   },
-  "updated": "2026-12-22T20:29:07.262Z",
+  "updated": "2026-12-22T20:29:21.751Z",
   "lastSlot": "2026-12-22T09:30",
   "rejectedTopics": [
     {
@@ -130,6 +130,13 @@
       "keyword": "Homepage hero design",
       "slug": "homepage-hero-design-strategy-guide",
       "title": "Homepage hero design: Crafting High-Impact First Impressions",
+      "status": "rejected",
+      "reason": "Factual review required"
+    },
+    {
+      "keyword": "Blog taxonomy planning",
+      "slug": "blog-taxonomy-planning-guide",
+      "title": "Blog Taxonomy Planning: A Guide to US Website Organization",
       "status": "rejected",
       "reason": "Factual review required"
     }
