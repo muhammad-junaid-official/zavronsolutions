@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 38,
-  "published": 38,
+  "processed": 39,
+  "published": 39,
   "drafts": 0,
-  "pending": {
-    "slug": "product-variant-selectors-ecommerce-ux",
-    "title": "Product variant selectors: Best Practices for US E-Commerce",
-    "keyword": "Product variant selectors",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "3343161b-05e9-4516-aa40-4ac035d482c5",
     "slot": "2026-12-22T09:30",
     "target": 20,
-    "done": 18
+    "done": 19
   },
-  "updated": "2026-12-22T20:36:25.619Z",
+  "updated": "2026-12-22T20:36:29.944Z",
   "lastSlot": "2026-12-22T09:30",
   "rejectedTopics": [
     {
