@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 21,
-  "published": 21,
+  "processed": 22,
+  "published": 22,
   "drafts": 0,
-  "pending": {
-    "slug": "search-snippet-writing-guide",
-    "title": "Search snippet writing: A Strategic Guide for US Businesses",
-    "keyword": "Search snippet writing",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "3343161b-05e9-4516-aa40-4ac035d482c5",
     "slot": "2026-12-22T09:30",
     "target": 20,
-    "done": 1
+    "done": 2
   },
-  "updated": "2026-12-22T20:29:03.096Z",
+  "updated": "2026-12-22T20:29:07.262Z",
   "lastSlot": "2026-12-22T09:30",
   "rejectedTopics": [
     {
