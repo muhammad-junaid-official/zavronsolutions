@@ -1,11 +1,137 @@
 {
   "owner": "github-seo-auto-publisher-v1",
-  "checkedAt": "2026-12-22T00:46:24.414Z",
-  "eligible": 88,
-  "processed": 10,
+  "checkedAt": "2026-12-22T07:08:48.121Z",
+  "eligible": 89,
+  "processed": 7,
   "pending": 9,
   "missingSecrets": 0,
   "rows": [
+    {
+      "slug": "website-color-contrast-optimization-guide",
+      "title": "Optimizing Website Color Contrast for Better UX and Accessibility",
+      "date": "2026-12-22T05:20:19.388Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/website-color-contrast-optimization-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139838113461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhPe0vFjGM7/",
+          "note": "Instagram confirmed media ID 18131531404687412."
+        }
+      },
+      "updatedAt": "2026-12-22T07:08:45.243Z"
+    },
+    {
+      "slug": "iterative-website-optimization-strategy",
+      "title": "Iterative Website Optimization Strategy for Long-Term Growth",
+      "date": "2026-12-21T22:11:41.034Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/iterative-website-optimization-strategy.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139837927461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhPexazkWo8/",
+          "note": "Instagram confirmed media ID 18003043503014594."
+        }
+      },
+      "updatedAt": "2026-12-22T07:08:19.646Z"
+    },
+    {
+      "slug": "accessible-navigation-for-zavron-admin",
+      "title": "Accessible Navigation for Zavron Admin: A Strategic Guide",
+      "date": "2026-12-21T20:32:53.473Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/accessible-navigation-for-zavron-admin.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139837741461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhPet1SmHPW/",
+          "note": "Instagram confirmed media ID 17972356053226920."
+        }
+      },
+      "updatedAt": "2026-12-22T07:07:51.328Z"
+    },
+    {
+      "slug": "website-qa-testing-guide",
+      "title": "Website QA Testing: The Definitive Guide for US Business Growth",
+      "date": "2026-12-21T20:32:14.154Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/website-qa-testing-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139837513461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhPeqjmAPfr/",
+          "note": "Instagram confirmed media ID 18137636923767810."
+        }
+      },
+      "updatedAt": "2026-12-22T07:07:22.991Z"
+    },
+    {
+      "slug": "website-discovery-workshops",
+      "title": "Website Discovery Workshops: The Foundation of Digital Success",
+      "date": "2026-12-21T20:31:29.345Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/website-discovery-workshops.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139837357461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhPenKNEQEE/",
+          "note": "Instagram confirmed media ID 18227421664355770."
+        }
+      },
+      "updatedAt": "2026-12-22T07:06:55.181Z"
+    },
+    {
+      "slug": "how-to-hire-a-professional-web-developer",
+      "title": "How to Hire a Professional Web Developer: A Strategic Guide",
+      "date": "2026-12-21T20:28:53.373Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/how-to-hire-a-professional-web-developer.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139837117461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhPejv5liHJ/",
+          "note": "Instagram confirmed media ID 18122106415819691."
+        }
+      },
+      "updatedAt": "2026-12-22T07:06:28.022Z"
+    },
+    {
+      "slug": "dental-practice-website-features-guide",
+      "title": "Essential Dental Practice Website Features for 2026",
+      "date": "2026-12-21T20:22:52.392Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/dental-practice-website-features-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122139836985461835"
+        },
+        "instagram-direct": {
+          "status": "published",
+          "url": "https://www.instagram.com/p/DhPegT2l35Y/",
+          "note": "Instagram confirmed media ID 18024228809975294."
+        }
+      },
+      "updatedAt": "2026-12-22T07:05:59.631Z"
+    },
     {
       "slug": "how-to-choose-a-digital-marketing-agency",
       "title": "How to Choose a Digital Marketing Agency: A Strategic US Guide",
@@ -599,132 +725,6 @@
         }
       },
       "updatedAt": "2026-12-20T22:56:34.495Z"
-    },
-    {
-      "slug": "how-to-generate-qualified-business-leads-online",
-      "title": "How to Generate Qualified Business Leads Online for Growth",
-      "date": "2026-12-20T18:18:04.819Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/how-to-generate-qualified-business-leads-online.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139502953461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhMBnYWiTeb/",
-          "note": "Instagram confirmed media ID 17969812890210327."
-        }
-      },
-      "updatedAt": "2026-12-20T22:55:57.748Z"
-    },
-    {
-      "slug": "digital-marketing-strategies-for-startups",
-      "title": "Digital Marketing Strategies for Startups: A 2026 Growth Guide",
-      "date": "2026-12-20T18:17:45.441Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/digital-marketing-strategies-for-startups.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139502737461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhMBi8GCfJA/",
-          "note": "Instagram confirmed media ID 18577209589077635."
-        }
-      },
-      "updatedAt": "2026-12-20T22:55:18.617Z"
-    },
-    {
-      "slug": "how-promotional-videos-improve-conversions",
-      "title": "How Promotional Videos Improve Conversions: A 2026 Strategy",
-      "date": "2026-12-20T18:17:10.413Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/how-promotional-videos-improve-conversions.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139502569461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhMBeY6iai6/",
-          "note": "Instagram confirmed media ID 18117754958126242."
-        }
-      },
-      "updatedAt": "2026-12-20T22:54:41.999Z"
-    },
-    {
-      "slug": "video-marketing-strategies-for-small-businesses",
-      "title": "Video Marketing Strategies for Small Businesses: 2026 Guide",
-      "date": "2026-12-20T18:16:11.922Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/video-marketing-strategies-for-small-businesses.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139502389461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhMBZ86Cc3i/",
-          "note": "Instagram confirmed media ID 18119274566122586."
-        }
-      },
-      "updatedAt": "2026-12-20T22:54:05.862Z"
-    },
-    {
-      "slug": "why-brand-consistency-matters-for-businesses",
-      "title": "Why Brand Consistency Matters for Businesses: 2026 Strategy",
-      "date": "2026-12-20T18:15:52.681Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/why-brand-consistency-matters-for-businesses.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139478257461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhLriigDVHC/",
-          "note": "Instagram confirmed media ID 18025901501730656."
-        }
-      },
-      "updatedAt": "2026-12-20T19:43:02.201Z"
-    },
-    {
-      "slug": "graphic-design-trends-for-small-businesses",
-      "title": "Graphic Design Trends for Small Businesses in 2026 Strategy",
-      "date": "2026-12-20T18:14:32.396Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/graphic-design-trends-for-small-businesses.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139478029461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhLreqQjvk9/",
-          "note": "Instagram confirmed media ID 18082104323775245."
-        }
-      },
-      "updatedAt": "2026-12-20T19:42:28.029Z"
-    },
-    {
-      "slug": "website-forms-that-generate-more-leads",
-      "title": "Website Forms That Generate More Leads: A Guide for US Growth",
-      "date": "2026-12-20T18:13:56.291Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/website-forms-that-generate-more-leads.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139477867461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhLrapSHMQ8/",
-          "note": "Instagram confirmed media ID 17979016173150844."
-        }
-      },
-      "updatedAt": "2026-12-20T19:41:56.016Z"
     }
   ]
 }
