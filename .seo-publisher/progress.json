@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 36,
-  "published": 36,
+  "processed": 37,
+  "published": 37,
   "drafts": 0,
-  "pending": {
-    "slug": "product-comparison-tables-ecommerce-ux",
-    "title": "Optimizing Product Comparison Tables for E-Commerce Success",
-    "keyword": "Product comparison tables",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "3343161b-05e9-4516-aa40-4ac035d482c5",
     "slot": "2026-12-22T09:30",
     "target": 20,
-    "done": 16
+    "done": 17
   },
-  "updated": "2026-12-22T20:35:41.935Z",
+  "updated": "2026-12-22T20:35:47.189Z",
   "lastSlot": "2026-12-22T09:30",
   "rejectedTopics": [
     {
