@@ -4,14 +4,19 @@
   "processed": 51,
   "published": 51,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "brand-asset-libraries-strategic-guide",
+    "title": "Brand Asset Libraries: A Guide for Scalable US Brands",
+    "keyword": "Brand asset libraries",
+    "status": "published"
+  },
   "activeRun": {
     "id": "b933bec4-7bb0-4502-9ed9-7fbf5383a856",
     "slot": "2026-12-23T09:30",
     "target": 20,
     "done": 11
   },
-  "updated": "2026-12-23T20:52:11.528Z",
+  "updated": "2026-12-23T20:52:21.699Z",
   "lastSlot": "2026-12-23T09:30",
   "rejectedTopics": [
     {
