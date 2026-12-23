@@ -4,14 +4,19 @@
   "processed": 42,
   "published": 42,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "woocommerce-product-attributes-strategic-guide",
+    "title": "Mastering WooCommerce Product Attributes: A Strategic Guide",
+    "keyword": "WooCommerce product attributes",
+    "status": "published"
+  },
   "activeRun": {
     "id": "b933bec4-7bb0-4502-9ed9-7fbf5383a856",
     "slot": "2026-12-23T09:30",
     "target": 20,
     "done": 2
   },
-  "updated": "2026-12-23T20:11:45.926Z",
+  "updated": "2026-12-23T20:11:56.554Z",
   "lastSlot": "2026-12-23T09:30",
   "rejectedTopics": [
     {
