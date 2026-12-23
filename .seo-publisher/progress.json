@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 42,
-  "published": 42,
+  "processed": 43,
+  "published": 43,
   "drafts": 0,
-  "pending": {
-    "slug": "woocommerce-product-attributes-strategic-guide",
-    "title": "Mastering WooCommerce Product Attributes: A Strategic Guide",
-    "keyword": "WooCommerce product attributes",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "b933bec4-7bb0-4502-9ed9-7fbf5383a856",
     "slot": "2026-12-23T09:30",
     "target": 20,
-    "done": 2
+    "done": 3
   },
-  "updated": "2026-12-23T20:11:56.554Z",
+  "updated": "2026-12-23T20:11:59.649Z",
   "lastSlot": "2026-12-23T09:30",
   "rejectedTopics": [
     {
