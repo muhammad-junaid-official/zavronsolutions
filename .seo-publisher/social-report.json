@@ -1,11 +1,191 @@
 {
   "owner": "github-seo-auto-publisher-v1",
-  "checkedAt": "2026-12-23T06:41:06.226Z",
+  "checkedAt": "2026-12-23T14:21:35.990Z",
   "eligible": 142,
   "processed": 10,
   "pending": 9,
   "missingSecrets": 0,
   "rows": [
+    {
+      "slug": "tag-manager-organization-for-zavron-admin",
+      "title": "Tag manager organization: A Guide for Zavron Admin",
+      "date": "2026-12-22T20:34:05.074Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/tag-manager-organization-for-zavron-admin.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140136865461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-23T14:21:33.031Z"
+    },
+    {
+      "slug": "website-conversion-events-guide",
+      "title": "Website Conversion Events: A Strategic Guide for US Brands",
+      "date": "2026-12-22T20:33:49.199Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/website-conversion-events-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140136709461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-23T14:20:59.351Z"
+    },
+    {
+      "slug": "location-page-structure-guide",
+      "title": "Location page structure: Building Trust and Local Visibility",
+      "date": "2026-12-22T20:33:28.575Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/location-page-structure-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140136535461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-23T14:20:24.607Z"
+    },
+    {
+      "slug": "business-directory-consistency-guide",
+      "title": "Business Directory Consistency: A Guide for US Search Rankings",
+      "date": "2026-12-22T20:32:45.468Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/business-directory-consistency-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140136283461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-23T14:19:51.771Z"
+    },
+    {
+      "slug": "local-service-landing-pages-growth-guide",
+      "title": "Local Service Landing Pages: A Guide for US Growth",
+      "date": "2026-12-22T20:31:53.613Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/local-service-landing-pages-growth-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140136109461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-23T14:19:18.652Z"
+    },
+    {
+      "slug": "meta-description-audits-improving-search-ctr",
+      "title": "Meta description audits: Improving Your Search CTR in 2026",
+      "date": "2026-12-22T20:31:35.901Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/meta-description-audits-improving-search-ctr.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140135767461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-23T14:18:40.515Z"
+    },
+    {
+      "slug": "website-title-tag-audits-improving-search-ctr",
+      "title": "Website Title Tag Audits: Improving Your Search CTR in 2026",
+      "date": "2026-12-22T20:31:20.654Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/website-title-tag-audits-improving-search-ctr.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140135563461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-23T14:18:04.397Z"
+    },
+    {
+      "slug": "faq-content-design-strategies",
+      "title": "FAQ Content Design: Strategies for Higher User Engagement",
+      "date": "2026-12-22T20:31:05.754Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/faq-content-design-strategies.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140135353461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 400; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-23T14:17:30.499Z"
+    },
+    {
+      "slug": "seo-content-briefs-strategic-guide",
+      "title": "SEO Content Briefs: A Strategic Guide for Digital Success",
+      "date": "2026-12-22T20:30:49.455Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/seo-content-briefs-strategic-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140135221461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-23T14:16:59.685Z"
+    },
+    {
+      "slug": "website-page-rendering-strategic-guide",
+      "title": "Website Page Rendering: A Strategic Guide for US Performance",
+      "date": "2026-12-22T20:30:28.235Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/website-page-rendering-strategic-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140134777461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-23T14:16:23.078Z"
+    },
     {
       "slug": "internal-link-mapping-strategic-guide",
       "title": "Internal link mapping: A Strategic Guide for US Brands",
@@ -545,186 +725,6 @@
         }
       },
       "updatedAt": "2026-12-22T20:45:30.058Z"
-    },
-    {
-      "slug": "website-breadcrumb-navigation-guide",
-      "title": "Website Breadcrumb Navigation: A Strategic Guide for US Sites",
-      "date": "2026-12-22T09:36:35.067Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/website-breadcrumb-navigation-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139928305461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhQUp9sjD7-/",
-          "note": "Instagram confirmed media ID 17959783005036248."
-        }
-      },
-      "updatedAt": "2026-12-22T14:59:10.067Z"
-    },
-    {
-      "slug": "mobile-menu-design-for-zavron",
-      "title": "Mobile Menu Design for Zavron: Enhancing User Experience (2026)",
-      "date": "2026-12-22T09:36:05.095Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/mobile-menu-design-for-zavron.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139928041461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhQUlxHmo0f/",
-          "note": "Instagram confirmed media ID 18031070648874081."
-        }
-      },
-      "updatedAt": "2026-12-22T14:58:38.921Z"
-    },
-    {
-      "slug": "website-footer-navigation-optimization",
-      "title": "Optimizing Website Footer Navigation for Better UX and SEO",
-      "date": "2026-12-22T09:35:47.948Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/website-footer-navigation-optimization.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139927849461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhQUhsmDV7T/",
-          "note": "Instagram confirmed media ID 17954233494368872."
-        }
-      },
-      "updatedAt": "2026-12-22T14:58:03.860Z"
-    },
-    {
-      "slug": "website-search-usability-guide",
-      "title": "Website search usability: A Guide for US Business Growth",
-      "date": "2026-12-22T09:35:29.094Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/website-search-usability-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139927663461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhQUdsQoS1o/",
-          "note": "Instagram confirmed media ID 18090575444706204."
-        }
-      },
-      "updatedAt": "2026-12-22T14:57:30.467Z"
-    },
-    {
-      "slug": "progressive-form-disclosure-optimization-guide",
-      "title": "Progressive Form Disclosure: Strategies for Higher Conversions",
-      "date": "2026-12-22T09:34:48.711Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/progressive-form-disclosure-optimization-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139927429461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhQUZVZn-FQ/",
-          "note": "Instagram confirmed media ID 17918808663473647."
-        }
-      },
-      "updatedAt": "2026-12-22T14:56:57.672Z"
-    },
-    {
-      "slug": "form-error-messages-optimization-guide",
-      "title": "Optimizing Form Error Messages for Better UX and Conversion",
-      "date": "2026-12-22T09:34:13.816Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/form-error-messages-optimization-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139927135461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhQUVVvD2Q-/",
-          "note": "Instagram confirmed media ID 18084078656725107."
-        }
-      },
-      "updatedAt": "2026-12-22T14:56:22.397Z"
-    },
-    {
-      "slug": "website-microcopy-optimization-guide",
-      "title": "Optimizing Website Microcopy: A Guide to User Experience",
-      "date": "2026-12-22T09:32:13.982Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/website-microcopy-optimization-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139926979461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhQURc6GtwC/",
-          "note": "Instagram confirmed media ID 18257972506311233."
-        }
-      },
-      "updatedAt": "2026-12-22T14:55:50.206Z"
-    },
-    {
-      "slug": "website-color-contrast-optimization-guide",
-      "title": "Optimizing Website Color Contrast for Better UX and Accessibility",
-      "date": "2026-12-22T05:20:19.388Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/website-color-contrast-optimization-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139838113461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhPe0vFjGM7/",
-          "note": "Instagram confirmed media ID 18131531404687412."
-        }
-      },
-      "updatedAt": "2026-12-22T07:08:45.243Z"
-    },
-    {
-      "slug": "iterative-website-optimization-strategy",
-      "title": "Iterative Website Optimization Strategy for Long-Term Growth",
-      "date": "2026-12-21T22:11:41.034Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/iterative-website-optimization-strategy.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139837927461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhPexazkWo8/",
-          "note": "Instagram confirmed media ID 18003043503014594."
-        }
-      },
-      "updatedAt": "2026-12-22T07:08:19.646Z"
-    },
-    {
-      "slug": "accessible-navigation-for-zavron-admin",
-      "title": "Accessible Navigation for Zavron Admin: A Strategic Guide",
-      "date": "2026-12-21T20:32:53.473Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/accessible-navigation-for-zavron-admin.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139837741461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhPet1SmHPW/",
-          "note": "Instagram confirmed media ID 17972356053226920."
-        }
-      },
-      "updatedAt": "2026-12-22T07:07:51.328Z"
     }
   ]
 }
