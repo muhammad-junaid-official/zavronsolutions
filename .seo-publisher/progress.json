@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 51,
-  "published": 51,
+  "processed": 52,
+  "published": 52,
   "drafts": 0,
-  "pending": {
-    "slug": "brand-asset-libraries-strategic-guide",
-    "title": "Brand Asset Libraries: A Guide for Scalable US Brands",
-    "keyword": "Brand asset libraries",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "b933bec4-7bb0-4502-9ed9-7fbf5383a856",
     "slot": "2026-12-23T09:30",
     "target": 20,
-    "done": 11
+    "done": 12
   },
-  "updated": "2026-12-23T20:52:21.699Z",
+  "updated": "2026-12-23T20:52:25.811Z",
   "lastSlot": "2026-12-23T09:30",
   "rejectedTopics": [
     {
