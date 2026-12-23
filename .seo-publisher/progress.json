@@ -4,14 +4,19 @@
   "processed": 56,
   "published": 56,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "portfolio-project-pages-for-zavron",
+    "title": "Portfolio project pages For Zavron: A Strategic Design Guide",
+    "keyword": "Portfolio project pages",
+    "status": "published"
+  },
   "activeRun": {
     "id": "b933bec4-7bb0-4502-9ed9-7fbf5383a856",
     "slot": "2026-12-23T09:30",
     "target": 20,
     "done": 16
   },
-  "updated": "2026-12-23T20:53:25.284Z",
+  "updated": "2026-12-23T20:53:39.661Z",
   "lastSlot": "2026-12-23T09:30",
   "rejectedTopics": [
     {
