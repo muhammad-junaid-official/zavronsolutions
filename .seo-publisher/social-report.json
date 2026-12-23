@@ -1,11 +1,191 @@
 {
   "owner": "github-seo-auto-publisher-v1",
-  "checkedAt": "2026-12-23T00:53:03.575Z",
+  "checkedAt": "2026-12-23T06:41:06.226Z",
   "eligible": 142,
   "processed": 10,
   "pending": 9,
   "missingSecrets": 0,
   "rows": [
+    {
+      "slug": "internal-link-mapping-strategic-guide",
+      "title": "Internal link mapping: A Strategic Guide for US Brands",
+      "date": "2026-12-22T20:30:03.735Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/internal-link-mapping-strategic-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140053609461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-23T06:41:03.236Z"
+    },
+    {
+      "slug": "website-content-refresh-strategic-guide",
+      "title": "Website Content Refresh: A Strategic Guide for US Brands",
+      "date": "2026-12-22T20:29:49.191Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/website-content-refresh-strategic-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140053435461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-23T06:40:36.632Z"
+    },
+    {
+      "slug": "search-snippet-writing-guide",
+      "title": "Search snippet writing: A Strategic Guide for US Businesses",
+      "date": "2026-12-22T20:29:07.208Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/search-snippet-writing-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140053243461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-23T06:40:12.807Z"
+    },
+    {
+      "slug": "website-redirect-mapping-strategic-guide",
+      "title": "Website Redirect Mapping: A Strategic Guide for US Brands",
+      "date": "2026-12-22T20:28:52.048Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/website-redirect-mapping-strategic-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140052961461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-23T06:39:49.532Z"
+    },
+    {
+      "slug": "structured-data-validation-guide",
+      "title": "Structured Data Validation: A Strategic Guide for US Brands",
+      "date": "2026-12-22T14:38:38.895Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/structured-data-validation-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140052787461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-23T06:39:22.897Z"
+    },
+    {
+      "slug": "broken-link-audits-guide",
+      "title": "Broken link audits: A strategic guide for US business sites",
+      "date": "2026-12-22T14:38:21.963Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/broken-link-audits-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140052667461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-23T06:38:55.990Z"
+    },
+    {
+      "slug": "canonical-url-audits-guide",
+      "title": "Canonical URL Audits: A Guide for US Business Website Success",
+      "date": "2026-12-22T14:38:03.121Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/canonical-url-audits-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140052385461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-23T06:38:26.365Z"
+    },
+    {
+      "slug": "xml-sitemap-validation-guide",
+      "title": "XML Sitemap Validation: A Guide for US Performance Growth",
+      "date": "2026-12-22T14:37:00.936Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/xml-sitemap-validation-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140052265461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-23T06:37:55.272Z"
+    },
+    {
+      "slug": "javascript-bundle-audits-performance-guide",
+      "title": "JavaScript Bundle Audits: A Guide for US Performance Growth",
+      "date": "2026-12-22T14:35:42.672Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/javascript-bundle-audits-performance-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140052055461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-23T06:37:27.790Z"
+    },
+    {
+      "slug": "website-caching-strategy-performance-guide",
+      "title": "Effective Website Caching Strategy: A Guide for US Performance",
+      "date": "2026-12-22T14:34:38.426Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/website-caching-strategy-performance-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140051923461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-23T06:37:01.186Z"
+    },
     {
       "slug": "website-font-loading-performance-guide",
       "title": "Website Font Loading: A Guide for US Performance Optimization",
@@ -545,186 +725,6 @@
         }
       },
       "updatedAt": "2026-12-22T07:07:51.328Z"
-    },
-    {
-      "slug": "website-qa-testing-guide",
-      "title": "Website QA Testing: The Definitive Guide for US Business Growth",
-      "date": "2026-12-21T20:32:14.154Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/website-qa-testing-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139837513461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhPeqjmAPfr/",
-          "note": "Instagram confirmed media ID 18137636923767810."
-        }
-      },
-      "updatedAt": "2026-12-22T07:07:22.991Z"
-    },
-    {
-      "slug": "website-discovery-workshops",
-      "title": "Website Discovery Workshops: The Foundation of Digital Success",
-      "date": "2026-12-21T20:31:29.345Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/website-discovery-workshops.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139837357461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhPenKNEQEE/",
-          "note": "Instagram confirmed media ID 18227421664355770."
-        }
-      },
-      "updatedAt": "2026-12-22T07:06:55.181Z"
-    },
-    {
-      "slug": "how-to-hire-a-professional-web-developer",
-      "title": "How to Hire a Professional Web Developer: A Strategic Guide",
-      "date": "2026-12-21T20:28:53.373Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/how-to-hire-a-professional-web-developer.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139837117461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhPejv5liHJ/",
-          "note": "Instagram confirmed media ID 18122106415819691."
-        }
-      },
-      "updatedAt": "2026-12-22T07:06:28.022Z"
-    },
-    {
-      "slug": "dental-practice-website-features-guide",
-      "title": "Essential Dental Practice Website Features for 2026",
-      "date": "2026-12-21T20:22:52.392Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/dental-practice-website-features-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139836985461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhPegT2l35Y/",
-          "note": "Instagram confirmed media ID 18024228809975294."
-        }
-      },
-      "updatedAt": "2026-12-22T07:05:59.631Z"
-    },
-    {
-      "slug": "how-to-choose-a-digital-marketing-agency",
-      "title": "How to Choose a Digital Marketing Agency: A Strategic US Guide",
-      "date": "2026-12-21T20:22:12.018Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/how-to-choose-a-digital-marketing-agency.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139763377461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhOzDJFlYwS/",
-          "note": "Instagram confirmed media ID 17949152772088904."
-        }
-      },
-      "updatedAt": "2026-12-22T00:46:21.667Z"
-    },
-    {
-      "slug": "digital-asset-governance-enterprise-lifecycle-management",
-      "title": "Digital Asset Governance for Enterprise: Lifecycle Strategy Guide",
-      "date": "2026-12-21T20:14:41.270Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/digital-asset-governance-enterprise-lifecycle-management.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139763113461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhOy_9sm3yq/",
-          "note": "Instagram confirmed media ID 18085179674751321."
-        }
-      },
-      "updatedAt": "2026-12-22T00:45:50.578Z"
-    },
-    {
-      "slug": "optimizing-content-repurposing-workflows",
-      "title": "Optimizing Content Repurposing Workflows for US Digital Growth",
-      "date": "2026-12-21T20:11:24.195Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/optimizing-content-repurposing-workflows.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139762909461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhOy86sl6lK/",
-          "note": "Instagram confirmed media ID 18121186784604194."
-        }
-      },
-      "updatedAt": "2026-12-22T00:45:24.305Z"
-    },
-    {
-      "slug": "automated-website-monitoring-strategy-guide",
-      "title": "Automated Website Monitoring: A Strategic Guide for US Brands",
-      "date": "2026-12-21T19:54:09.974Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/automated-website-monitoring-strategy-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139762705461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 400; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-22T00:44:57.367Z"
-    },
-    {
-      "slug": "selecting-a-strategic-digital-agency",
-      "title": "Selecting a Strategic Digital Agency: A Complete Guide",
-      "date": "2026-12-21T19:53:16.744Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/selecting-a-strategic-digital-agency.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139762465461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhOy14qkWHS/",
-          "note": "Instagram confirmed media ID 17880477231584622."
-        }
-      },
-      "updatedAt": "2026-12-22T00:44:33.138Z"
-    },
-    {
-      "slug": "website-project-scoping-strategic-guide",
-      "title": "Website Project Scoping: A Strategic Guide for US Projects",
-      "date": "2026-12-21T17:30:16.204Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/website-project-scoping-strategic-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139762099461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhOyxzvET4N/",
-          "note": "Instagram confirmed media ID 18000766755052437."
-        }
-      },
-      "updatedAt": "2026-12-22T00:43:59.707Z"
     }
   ]
 }
