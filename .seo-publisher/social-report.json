@@ -1,11 +1,191 @@
 {
   "owner": "github-seo-auto-publisher-v1",
-  "checkedAt": "2026-12-23T14:21:35.990Z",
-  "eligible": 142,
+  "checkedAt": "2026-12-23T20:05:37.329Z",
+  "eligible": 162,
   "processed": 10,
   "pending": 9,
   "missingSecrets": 0,
   "rows": [
+    {
+      "slug": "custom-website-development-pricing-for-small-businesses",
+      "title": "Custom Website Development Pricing for Small Businesses 2026",
+      "date": "2026-12-23T15:34:59.365Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/custom-website-development-pricing-for-small-businesses.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140196343461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-23T20:05:33.426Z"
+    },
+    {
+      "slug": "ai-search-content-optimization-techniques",
+      "title": "AI Search Content Optimization Techniques for US Brands 2026",
+      "date": "2026-12-23T15:34:42.224Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/ai-search-content-optimization-techniques.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140196163461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-23T20:05:01.041Z"
+    },
+    {
+      "slug": "image-seo-optimization-best-practices",
+      "title": "Image SEO Optimization Best Practices for US Businesses",
+      "date": "2026-12-23T15:34:16.436Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/image-seo-optimization-best-practices.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140195983461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-23T20:04:24.321Z"
+    },
+    {
+      "slug": "wordpress-database-optimization-techniques",
+      "title": "Essential WordPress Database Optimization Techniques for Growth",
+      "date": "2026-12-23T15:33:51.019Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/wordpress-database-optimization-techniques.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140195755461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-23T20:03:48.411Z"
+    },
+    {
+      "slug": "product-search-navigation-ecommerce-ux",
+      "title": "Optimizing Product Search Navigation for Better UX and Conversion",
+      "date": "2026-12-22T20:36:50.660Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/product-search-navigation-ecommerce-ux.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140195617461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-23T20:03:09.259Z"
+    },
+    {
+      "slug": "product-variant-selectors-ecommerce-ux",
+      "title": "Product variant selectors: Best Practices for US E-Commerce",
+      "date": "2026-12-22T20:36:29.890Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/product-variant-selectors-ecommerce-ux.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140195395461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-23T20:02:30.601Z"
+    },
+    {
+      "slug": "product-image-galleries-ecommerce-optimization",
+      "title": "Optimizing Product Image Galleries for US E-Commerce Growth",
+      "date": "2026-12-22T20:36:08.967Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/product-image-galleries-ecommerce-optimization.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140195173461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-23T20:01:51.913Z"
+    },
+    {
+      "slug": "product-comparison-tables-ecommerce-ux",
+      "title": "Optimizing Product Comparison Tables for E-Commerce Success",
+      "date": "2026-12-22T20:35:47.138Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/product-comparison-tables-ecommerce-ux.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140194981461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-23T20:01:14.595Z"
+    },
+    {
+      "slug": "product-filter-design-ecommerce-ux-guide",
+      "title": "Product Filter Design: Enhancing Navigation for US E-Commerce",
+      "date": "2026-12-22T20:35:24.535Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/product-filter-design-ecommerce-ux-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140194777461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-23T20:00:36.621Z"
+    },
+    {
+      "slug": "user-journey-mapping-guide-for-us-brands",
+      "title": "User Journey Mapping: A Strategic Guide for US Brands",
+      "date": "2026-12-22T20:34:56.142Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/user-journey-mapping-guide-for-us-brands.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140194615461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-23T19:59:58.493Z"
+    },
     {
       "slug": "tag-manager-organization-for-zavron-admin",
       "title": "Tag manager organization: A Guide for Zavron Admin",
@@ -545,186 +725,6 @@
         }
       },
       "updatedAt": "2026-12-23T00:48:22.670Z"
-    },
-    {
-      "slug": "website-maintenance-planning-growth-guide",
-      "title": "Website Maintenance Planning: A Strategic Guide for Growth",
-      "date": "2026-12-22T14:27:16.801Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/website-maintenance-planning-growth-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139981705461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhQ89lFieMu/",
-          "note": "Instagram confirmed media ID 17982352365149652."
-        }
-      },
-      "updatedAt": "2026-12-22T20:51:27.918Z"
-    },
-    {
-      "slug": "landing-page-messaging-guide-for-us-growth",
-      "title": "Mastering Landing Page Messaging: A Guide for US Growth",
-      "date": "2026-12-22T14:26:37.411Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/landing-page-messaging-guide-for-us-growth.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139981489461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhQ844Zic0f/",
-          "note": "Instagram confirmed media ID 18127373794944363."
-        }
-      },
-      "updatedAt": "2026-12-22T20:50:49.520Z"
-    },
-    {
-      "slug": "contact-form-usability-optimization",
-      "title": "Contact form usability: Boosting Conversion Rates for US Sites",
-      "date": "2026-12-22T14:25:39.305Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/contact-form-usability-optimization.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139981303461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhQ8zpWCZTw/",
-          "note": "Instagram confirmed media ID 18029352458932046."
-        }
-      },
-      "updatedAt": "2026-12-22T20:50:08.116Z"
-    },
-    {
-      "slug": "ai-tools-for-web-developers-in-2027",
-      "title": "Essential AI Tools for Web Developers in 2027: A Guide",
-      "date": "2026-12-22T14:22:48.576Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/ai-tools-for-web-developers-in-2027.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139981063461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhQ8u7JiXSs/",
-          "note": "Instagram confirmed media ID 18224949979354557."
-        }
-      },
-      "updatedAt": "2026-12-22T20:49:29.069Z"
-    },
-    {
-      "slug": "website-template-governance-growth-guide",
-      "title": "Website Template Governance: A Guide for US Business Growth",
-      "date": "2026-12-22T09:38:29.730Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/website-template-governance-growth-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139980763461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhQ8p-9idcu/",
-          "note": "Instagram confirmed media ID 18121073381124182."
-        }
-      },
-      "updatedAt": "2026-12-22T20:48:48.268Z"
-    },
-    {
-      "slug": "website-stakeholder-feedback-strategic-guide",
-      "title": "Website Stakeholder Feedback: A Strategic Guide for US Brands",
-      "date": "2026-12-22T09:38:02.114Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/website-stakeholder-feedback-strategic-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139980571461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhQ8k-qCRO6/",
-          "note": "Instagram confirmed media ID 17965625619272815."
-        }
-      },
-      "updatedAt": "2026-12-22T20:48:06.905Z"
-    },
-    {
-      "slug": "website-prototyping-strategic-guide",
-      "title": "Website Prototyping: A Strategic Guide for Digital Success",
-      "date": "2026-12-22T09:37:41.230Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/website-prototyping-strategic-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139980349461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhQ8gW-CSZA/",
-          "note": "Instagram confirmed media ID 18079920668495666."
-        }
-      },
-      "updatedAt": "2026-12-22T20:47:28.710Z"
-    },
-    {
-      "slug": "service-page-wireframes-for-zavron",
-      "title": "Service page wireframes for Zavron: A Strategic Design Guide",
-      "date": "2026-12-22T09:37:22.406Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/service-page-wireframes-for-zavron.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139980133461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhQ8bR8Cf07/",
-          "note": "Instagram confirmed media ID 18120078449328997."
-        }
-      },
-      "updatedAt": "2026-12-22T20:46:46.818Z"
-    },
-    {
-      "slug": "landing-page-wireframes-for-zavron",
-      "title": "Landing page wireframes for Zavron: A Strategic Design Guide",
-      "date": "2026-12-22T09:37:06.877Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/landing-page-wireframes-for-zavron.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139979935461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhQ8Wt-CRCJ/",
-          "note": "Instagram confirmed media ID 17981684691171649."
-        }
-      },
-      "updatedAt": "2026-12-22T20:46:08.477Z"
-    },
-    {
-      "slug": "website-content-inventories-strategic-guide",
-      "title": "Website Content Inventories: A Strategic Guide for US Brands",
-      "date": "2026-12-22T09:36:50.825Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/website-content-inventories-strategic-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122139979605461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhQ8SfuCSv_/",
-          "note": "Instagram confirmed media ID 18113253095459818."
-        }
-      },
-      "updatedAt": "2026-12-22T20:45:30.058Z"
     }
   ]
 }
