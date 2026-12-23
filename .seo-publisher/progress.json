@@ -4,14 +4,19 @@
   "processed": 45,
   "published": 45,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "wordpress-media-organization-performance-guide",
+    "title": "WordPress Media Organization: Essential Tips for Performance",
+    "keyword": "WordPress media organization",
+    "status": "published"
+  },
   "activeRun": {
     "id": "b933bec4-7bb0-4502-9ed9-7fbf5383a856",
     "slot": "2026-12-23T09:30",
     "target": 20,
     "done": 5
   },
-  "updated": "2026-12-23T20:12:55.134Z",
+  "updated": "2026-12-23T20:13:05.632Z",
   "lastSlot": "2026-12-23T09:30",
   "rejectedTopics": [
     {
