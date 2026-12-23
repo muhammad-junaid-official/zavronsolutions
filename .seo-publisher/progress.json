@@ -11,7 +11,7 @@
     "target": 20,
     "done": 18
   },
-  "updated": "2026-12-23T20:53:57.637Z",
+  "updated": "2026-12-23T20:54:08.892Z",
   "lastSlot": "2026-12-23T09:30",
   "rejectedTopics": [
     {
@@ -193,6 +193,13 @@
       "keyword": "WordPress theme handoff",
       "slug": "wordpress-theme-handoff-guide",
       "title": "WordPress theme handoff: A Guide for Smooth Project Delivery",
+      "status": "rejected",
+      "reason": "Factual review required"
+    },
+    {
+      "keyword": "Website handoff documentation",
+      "slug": "website-handoff-documentation-guide",
+      "title": "Website handoff documentation: A Guide for Smooth Transitions",
       "status": "rejected",
       "reason": "Factual review required"
     }
