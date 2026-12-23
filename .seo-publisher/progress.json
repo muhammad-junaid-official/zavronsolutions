@@ -11,7 +11,7 @@
     "target": 20,
     "done": 5
   },
-  "updated": "2026-12-23T20:12:43.180Z",
+  "updated": "2026-12-23T20:12:55.134Z",
   "lastSlot": "2026-12-23T09:30",
   "rejectedTopics": [
     {
@@ -179,6 +179,13 @@
       "keyword": "WooCommerce checkout fields",
       "slug": "woocommerce-checkout-fields-conversion-optimization",
       "title": "Optimizing WooCommerce Checkout Fields for Higher Conversion",
+      "status": "rejected",
+      "reason": "Factual review required"
+    },
+    {
+      "keyword": "WordPress editor workflows",
+      "slug": "wordpress-editor-workflows-for-team-efficiency",
+      "title": "Streamlining WordPress Editor Workflows for Team Efficiency",
       "status": "rejected",
       "reason": "Factual review required"
     }
