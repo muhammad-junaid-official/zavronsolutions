@@ -4,14 +4,19 @@
   "processed": 50,
   "published": 50,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "brand-typography-systems-strategic-guide",
+    "title": "Brand Typography Systems: A Strategic Guide for US Brands",
+    "keyword": "Brand typography systems",
+    "status": "published"
+  },
   "activeRun": {
     "id": "b933bec4-7bb0-4502-9ed9-7fbf5383a856",
     "slot": "2026-12-23T09:30",
     "target": 20,
     "done": 10
   },
-  "updated": "2026-12-23T20:51:51.701Z",
+  "updated": "2026-12-23T20:52:07.924Z",
   "lastSlot": "2026-12-23T09:30",
   "rejectedTopics": [
     {
