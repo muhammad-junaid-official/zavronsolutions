@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 41,
-  "published": 41,
+  "processed": 42,
+  "published": 42,
   "drafts": 0,
-  "pending": {
-    "slug": "ecommerce-email-templates-for-zavron-admin",
-    "title": "Optimizing Ecommerce Email Templates For Zavron Admin Growth",
-    "keyword": "Ecommerce email templates",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "b933bec4-7bb0-4502-9ed9-7fbf5383a856",
     "slot": "2026-12-23T09:30",
     "target": 20,
-    "done": 1
+    "done": 2
   },
-  "updated": "2026-12-23T20:11:42.529Z",
+  "updated": "2026-12-23T20:11:45.926Z",
   "lastSlot": "2026-12-23T09:30",
   "rejectedTopics": [
     {
