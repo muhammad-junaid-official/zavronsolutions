@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 43,
-  "published": 43,
+  "processed": 44,
+  "published": 44,
   "drafts": 0,
-  "pending": {
-    "slug": "woocommerce-category-navigation-best-practices",
-    "title": "Optimizing WooCommerce Category Navigation for Growth",
-    "keyword": "WooCommerce category navigation",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "b933bec4-7bb0-4502-9ed9-7fbf5383a856",
     "slot": "2026-12-23T09:30",
     "target": 20,
-    "done": 3
+    "done": 4
   },
-  "updated": "2026-12-23T20:12:11.292Z",
+  "updated": "2026-12-23T20:12:16.153Z",
   "lastSlot": "2026-12-23T09:30",
   "rejectedTopics": [
     {
