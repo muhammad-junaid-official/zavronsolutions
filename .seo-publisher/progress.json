@@ -4,14 +4,19 @@
   "processed": 49,
   "published": 49,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "wordpress-user-roles-guide",
+    "title": "Mastering WordPress User Roles for Secure Site Access",
+    "keyword": "WordPress user roles",
+    "status": "published"
+  },
   "activeRun": {
     "id": "b933bec4-7bb0-4502-9ed9-7fbf5383a856",
     "slot": "2026-12-23T09:30",
     "target": 20,
     "done": 9
   },
-  "updated": "2026-12-23T20:13:53.594Z",
+  "updated": "2026-12-23T20:51:36.189Z",
   "lastSlot": "2026-12-23T09:30",
   "rejectedTopics": [
     {
