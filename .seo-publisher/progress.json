@@ -4,14 +4,19 @@
   "processed": 40,
   "published": 40,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "cart-summary-design-for-zavron-admin",
+    "title": "Cart Summary Design for Zavron Admin: E-Commerce UX Guide",
+    "keyword": "Cart summary design",
+    "status": "published"
+  },
   "activeRun": {
     "id": "b933bec4-7bb0-4502-9ed9-7fbf5383a856",
     "slot": "2026-12-23T09:30",
     "target": 20,
     "done": 0
   },
-  "updated": "2026-12-23T20:11:06.746Z",
+  "updated": "2026-12-23T20:11:29.037Z",
   "lastSlot": "2026-12-23T09:30",
   "rejectedTopics": [
     {
