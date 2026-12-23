@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 53,
-  "published": 53,
+  "processed": 54,
+  "published": 54,
   "drafts": 0,
-  "pending": {
-    "slug": "video-storyboard-planning-strategic-guide",
-    "title": "Video Storyboard Planning: A Strategic Guide for Digital Success",
-    "keyword": "Video storyboard planning",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "b933bec4-7bb0-4502-9ed9-7fbf5383a856",
     "slot": "2026-12-23T09:30",
     "target": 20,
-    "done": 13
+    "done": 14
   },
-  "updated": "2026-12-23T20:52:53.589Z",
+  "updated": "2026-12-23T20:52:57.068Z",
   "lastSlot": "2026-12-23T09:30",
   "rejectedTopics": [
     {
