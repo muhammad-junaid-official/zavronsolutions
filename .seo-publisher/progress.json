@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 57,
-  "published": 57,
+  "processed": 58,
+  "published": 58,
   "drafts": 0,
-  "pending": {
-    "slug": "understanding-website-content-ownership-guide",
-    "title": "Understanding Website Content Ownership: A Guide for Businesses",
-    "keyword": "Website content ownership",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "b933bec4-7bb0-4502-9ed9-7fbf5383a856",
     "slot": "2026-12-23T09:30",
     "target": 20,
-    "done": 17
+    "done": 18
   },
-  "updated": "2026-12-23T20:53:54.070Z",
+  "updated": "2026-12-23T20:53:57.637Z",
   "lastSlot": "2026-12-23T09:30",
   "rejectedTopics": [
     {
