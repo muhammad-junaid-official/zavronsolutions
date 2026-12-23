@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 48,
-  "published": 48,
+  "processed": 49,
+  "published": 49,
   "drafts": 0,
-  "pending": {
-    "slug": "wordpress-plugin-inventory-management",
-    "title": "Managing Your WordPress Plugin Inventory for Performance and SEO",
-    "keyword": "WordPress plugin inventory",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "b933bec4-7bb0-4502-9ed9-7fbf5383a856",
     "slot": "2026-12-23T09:30",
     "target": 20,
-    "done": 8
+    "done": 9
   },
-  "updated": "2026-12-23T20:13:49.820Z",
+  "updated": "2026-12-23T20:13:53.594Z",
   "lastSlot": "2026-12-23T09:30",
   "rejectedTopics": [
     {
