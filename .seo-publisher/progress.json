@@ -11,7 +11,7 @@
     "target": 20,
     "done": 19
   },
-  "updated": "2026-12-23T20:54:28.883Z",
+  "updated": "2026-12-23T20:55:00.012Z",
   "lastSlot": "2026-12-23T09:30",
   "rejectedTopics": [
     {
@@ -198,10 +198,10 @@
     },
     {
       "keyword": "Website handoff documentation",
-      "slug": "website-handoff-documentation-guide",
-      "title": "Website handoff documentation: A Guide for Smooth Transitions",
+      "slug": "website-handoff-documentation-strategy",
+      "title": "Effective Website Handoff Documentation: A Strategy Guide",
       "status": "rejected",
-      "reason": "Factual review required"
+      "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     }
   ],
   "lastDeferred": null
