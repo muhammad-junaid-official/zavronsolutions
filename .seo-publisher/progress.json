@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 44,
-  "published": 44,
+  "processed": 45,
+  "published": 45,
   "drafts": 0,
-  "pending": {
-    "slug": "mastering-wordpress-block-patterns",
-    "title": "Mastering WordPress Block Patterns for Custom Web Development",
-    "keyword": "WordPress block patterns",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "b933bec4-7bb0-4502-9ed9-7fbf5383a856",
     "slot": "2026-12-23T09:30",
     "target": 20,
-    "done": 4
+    "done": 5
   },
-  "updated": "2026-12-23T20:12:39.867Z",
+  "updated": "2026-12-23T20:12:43.180Z",
   "lastSlot": "2026-12-23T09:30",
   "rejectedTopics": [
     {
