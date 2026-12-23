@@ -4,14 +4,19 @@
   "processed": 55,
   "published": 55,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "website-case-study-layouts-for-zavron",
+    "title": "Website case study layouts for Zavron: A Strategic Design Guide",
+    "keyword": "Website case study layouts",
+    "status": "published"
+  },
   "activeRun": {
     "id": "b933bec4-7bb0-4502-9ed9-7fbf5383a856",
     "slot": "2026-12-23T09:30",
     "target": 20,
     "done": 15
   },
-  "updated": "2026-12-23T20:53:11.470Z",
+  "updated": "2026-12-23T20:53:21.326Z",
   "lastSlot": "2026-12-23T09:30",
   "rejectedTopics": [
     {
