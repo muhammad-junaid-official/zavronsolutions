@@ -4,14 +4,19 @@
   "processed": 47,
   "published": 47,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "wordpress-staging-validation-guide",
+    "title": "WordPress Staging Validation: A Guide for US Web Developers",
+    "keyword": "WordPress staging validation",
+    "status": "published"
+  },
   "activeRun": {
     "id": "b933bec4-7bb0-4502-9ed9-7fbf5383a856",
     "slot": "2026-12-23T09:30",
     "target": 20,
     "done": 7
   },
-  "updated": "2026-12-23T20:13:23.746Z",
+  "updated": "2026-12-23T20:13:34.500Z",
   "lastSlot": "2026-12-23T09:30",
   "rejectedTopics": [
     {
