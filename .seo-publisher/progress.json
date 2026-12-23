@@ -11,7 +11,7 @@
     "target": 20,
     "done": 10
   },
-  "updated": "2026-12-23T20:51:39.611Z",
+  "updated": "2026-12-23T20:51:51.701Z",
   "lastSlot": "2026-12-23T09:30",
   "rejectedTopics": [
     {
@@ -186,6 +186,13 @@
       "keyword": "WordPress editor workflows",
       "slug": "wordpress-editor-workflows-for-team-efficiency",
       "title": "Streamlining WordPress Editor Workflows for Team Efficiency",
+      "status": "rejected",
+      "reason": "Factual review required"
+    },
+    {
+      "keyword": "WordPress theme handoff",
+      "slug": "wordpress-theme-handoff-guide",
+      "title": "WordPress theme handoff: A Guide for Smooth Project Delivery",
       "status": "rejected",
       "reason": "Factual review required"
     }
