@@ -4,14 +4,19 @@
   "processed": 52,
   "published": 52,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "social-graphic-templates-for-zavron-admin",
+    "title": "Social graphic templates For Zavron admin: A Strategic Guide",
+    "keyword": "Social graphic templates",
+    "status": "published"
+  },
   "activeRun": {
     "id": "b933bec4-7bb0-4502-9ed9-7fbf5383a856",
     "slot": "2026-12-23T09:30",
     "target": 20,
     "done": 12
   },
-  "updated": "2026-12-23T20:52:25.811Z",
+  "updated": "2026-12-23T20:52:37.294Z",
   "lastSlot": "2026-12-23T09:30",
   "rejectedTopics": [
     {
