@@ -4,14 +4,19 @@
   "processed": 44,
   "published": 44,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "mastering-wordpress-block-patterns",
+    "title": "Mastering WordPress Block Patterns for Custom Web Development",
+    "keyword": "WordPress block patterns",
+    "status": "published"
+  },
   "activeRun": {
     "id": "b933bec4-7bb0-4502-9ed9-7fbf5383a856",
     "slot": "2026-12-23T09:30",
     "target": 20,
     "done": 4
   },
-  "updated": "2026-12-23T20:12:28.989Z",
+  "updated": "2026-12-23T20:12:39.867Z",
   "lastSlot": "2026-12-23T09:30",
   "rejectedTopics": [
     {
