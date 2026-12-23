@@ -11,7 +11,7 @@
     "target": 20,
     "done": 4
   },
-  "updated": "2026-12-23T20:12:16.153Z",
+  "updated": "2026-12-23T20:12:28.989Z",
   "lastSlot": "2026-12-23T09:30",
   "rejectedTopics": [
     {
@@ -172,6 +172,13 @@
       "keyword": "Campaign landing pages",
       "slug": "campaign-landing-pages-strategy-guide",
       "title": "Campaign Landing Pages: A Guide for High-Converting Strategies",
+      "status": "rejected",
+      "reason": "Factual review required"
+    },
+    {
+      "keyword": "WooCommerce checkout fields",
+      "slug": "woocommerce-checkout-fields-conversion-optimization",
+      "title": "Optimizing WooCommerce Checkout Fields for Higher Conversion",
       "status": "rejected",
       "reason": "Factual review required"
     }
