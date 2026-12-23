@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 46,
-  "published": 46,
+  "processed": 47,
+  "published": 47,
   "drafts": 0,
-  "pending": {
-    "slug": "wordpress-template-parts-guide",
-    "title": "WordPress Template Parts: Enhancing Site Architecture",
-    "keyword": "WordPress template parts",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "b933bec4-7bb0-4502-9ed9-7fbf5383a856",
     "slot": "2026-12-23T09:30",
     "target": 20,
-    "done": 6
+    "done": 7
   },
-  "updated": "2026-12-23T20:13:20.189Z",
+  "updated": "2026-12-23T20:13:23.746Z",
   "lastSlot": "2026-12-23T09:30",
   "rejectedTopics": [
     {
