@@ -4,14 +4,19 @@
   "processed": 53,
   "published": 53,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "video-storyboard-planning-strategic-guide",
+    "title": "Video Storyboard Planning: A Strategic Guide for Digital Success",
+    "keyword": "Video storyboard planning",
+    "status": "published"
+  },
   "activeRun": {
     "id": "b933bec4-7bb0-4502-9ed9-7fbf5383a856",
     "slot": "2026-12-23T09:30",
     "target": 20,
     "done": 13
   },
-  "updated": "2026-12-23T20:52:40.763Z",
+  "updated": "2026-12-23T20:52:53.589Z",
   "lastSlot": "2026-12-23T09:30",
   "rejectedTopics": [
     {
