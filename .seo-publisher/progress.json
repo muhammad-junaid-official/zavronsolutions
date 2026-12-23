@@ -4,14 +4,19 @@
   "processed": 46,
   "published": 46,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "wordpress-template-parts-guide",
+    "title": "WordPress Template Parts: Enhancing Site Architecture",
+    "keyword": "WordPress template parts",
+    "status": "published"
+  },
   "activeRun": {
     "id": "b933bec4-7bb0-4502-9ed9-7fbf5383a856",
     "slot": "2026-12-23T09:30",
     "target": 20,
     "done": 6
   },
-  "updated": "2026-12-23T20:13:09.227Z",
+  "updated": "2026-12-23T20:13:20.189Z",
   "lastSlot": "2026-12-23T09:30",
   "rejectedTopics": [
     {
