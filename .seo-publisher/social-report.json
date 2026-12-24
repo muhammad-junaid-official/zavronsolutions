@@ -1,11 +1,191 @@
 {
   "owner": "github-seo-auto-publisher-v1",
-  "checkedAt": "2026-12-23T20:05:37.329Z",
-  "eligible": 162,
+  "checkedAt": "2026-12-24T00:11:24.280Z",
+  "eligible": 182,
   "processed": 10,
   "pending": 9,
   "missingSecrets": 0,
   "rows": [
+    {
+      "slug": "professional-brand-guidelines-for-small-businesses",
+      "title": "Professional Brand Guidelines for Small Businesses: Best Guide",
+      "date": "2026-12-23T15:43:46.689Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/professional-brand-guidelines-for-small-businesses.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140224153461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-24T00:11:20.926Z"
+    },
+    {
+      "slug": "website-form-ux-and-lead-generation",
+      "title": "Website Form UX and Lead Generation: Optimizing for Conversions",
+      "date": "2026-12-23T15:41:40.684Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/website-form-ux-and-lead-generation.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140223955461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-24T00:10:46.410Z"
+    },
+    {
+      "slug": "landing-page-vs-homepage-conversion-comparison",
+      "title": "Landing Page vs Homepage Conversion Comparison: Expert Guide",
+      "date": "2026-12-23T15:41:13.444Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/landing-page-vs-homepage-conversion-comparison.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140223739461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-24T00:10:14.007Z"
+    },
+    {
+      "slug": "digital-marketing-funnel-for-small-businesses",
+      "title": "Digital Marketing Funnel for Small Businesses: A Growth Guide",
+      "date": "2026-12-23T15:40:45.648Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/digital-marketing-funnel-for-small-businesses.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140223523461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-24T00:09:41.461Z"
+    },
+    {
+      "slug": "seo-content-cluster-strategy-for-businesses",
+      "title": "SEO Content Cluster Strategy for Businesses: A 2026 Guide",
+      "date": "2026-12-23T15:39:25.553Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/seo-content-cluster-strategy-for-businesses.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140223343461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-24T00:09:07.802Z"
+    },
+    {
+      "slug": "why-an-indexed-website-gets-no-organic-traffic",
+      "title": "Why an Indexed Website Gets No Organic Traffic: A 2026 Guide",
+      "date": "2026-12-23T15:38:18.862Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/why-an-indexed-website-gets-no-organic-traffic.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140223091461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-24T00:08:32.389Z"
+    },
+    {
+      "slug": "ecommerce-trust-signals-and-purchase-confidence",
+      "title": "Ecommerce Trust Signals and Purchase Confidence: A 2026 Guide",
+      "date": "2026-12-23T15:37:58.328Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/ecommerce-trust-signals-and-purchase-confidence.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140222923461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-24T00:08:00.240Z"
+    },
+    {
+      "slug": "best-wordpress-hosting-for-business-websites",
+      "title": "Choosing the Best WordPress Hosting for Business Websites in 2026",
+      "date": "2026-12-23T15:36:22.921Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/best-wordpress-hosting-for-business-websites.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140222677461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-24T00:07:25.900Z"
+    },
+    {
+      "slug": "when-should-a-business-replace-its-existing-website",
+      "title": "When Should a Business Replace Its Existing Website",
+      "date": "2026-12-23T15:36:07.084Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/when-should-a-business-replace-its-existing-website.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140222437461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-24T00:06:53.445Z"
+    },
+    {
+      "slug": "essential-website-features-for-service-businesses",
+      "title": "Essential Website Features for Service Businesses: A Guide",
+      "date": "2026-12-23T15:35:41.362Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/essential-website-features-for-service-businesses.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140222215461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-24T00:06:17.788Z"
+    },
     {
       "slug": "custom-website-development-pricing-for-small-businesses",
       "title": "Custom Website Development Pricing for Small Businesses 2026",
@@ -545,186 +725,6 @@
         }
       },
       "updatedAt": "2026-12-23T06:37:01.186Z"
-    },
-    {
-      "slug": "website-font-loading-performance-guide",
-      "title": "Website Font Loading: A Guide for US Performance Optimization",
-      "date": "2026-12-22T14:34:22.502Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/website-font-loading-performance-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140006089461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-23T00:53:01.040Z"
-    },
-    {
-      "slug": "website-image-alt-text-accessibility-guide",
-      "title": "Website Image Alt Text: A Practical Guide for Accessibility",
-      "date": "2026-12-22T14:33:50.208Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/website-image-alt-text-accessibility-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140005867461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-23T00:52:28.538Z"
-    },
-    {
-      "slug": "form-input-labels-accessibility-conversion-guide",
-      "title": "Why Form Input Labels Are Critical for Usability",
-      "date": "2026-12-22T14:33:35.007Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/form-input-labels-accessibility-conversion-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140005693461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-23T00:51:59.757Z"
-    },
-    {
-      "slug": "responsive-grid-design-strategic-guide",
-      "title": "Responsive Grid Design: A Strategic Guide for US Web Growth",
-      "date": "2026-12-22T14:32:38.204Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/responsive-grid-design-strategic-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140005501461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-23T00:51:26.546Z"
-    },
-    {
-      "slug": "css-layout-testing-strategic-guide",
-      "title": "CSS Layout Testing: A Strategic Guide for US Digital Development",
-      "date": "2026-12-22T14:32:22.645Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/css-layout-testing-strategic-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140005207461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-23T00:50:50.979Z"
-    },
-    {
-      "slug": "web-component-libraries-scaling-development",
-      "title": "Web Component Libraries: Scaling US Digital Development Teams",
-      "date": "2026-12-22T14:32:05.713Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/web-component-libraries-scaling-development.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140005039461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-23T00:50:18.021Z"
-    },
-    {
-      "slug": "homepage-hero-design-for-zavron-guide",
-      "title": "Homepage hero design for Zavron: Scaling Conversion Rates",
-      "date": "2026-12-22T14:31:50.411Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/homepage-hero-design-for-zavron-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140004889461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-23T00:49:48.529Z"
-    },
-    {
-      "slug": "service-page-navigation-guide",
-      "title": "The Strategic Importance of Service Page Navigation",
-      "date": "2026-12-22T14:29:44.824Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/service-page-navigation-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140004763461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-23T00:49:23.677Z"
-    },
-    {
-      "slug": "homepage-value-propositions-guide",
-      "title": "Optimizing Homepage Value Propositions: A Guide for US Growth",
-      "date": "2026-12-22T14:27:50.719Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/homepage-value-propositions-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140004601461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhRYIyVIOtK/",
-          "note": "Instagram confirmed media ID 18125021639083085."
-        }
-      },
-      "updatedAt": "2026-12-23T00:48:50.887Z"
-    },
-    {
-      "slug": "responsive-typography-guide-2026",
-      "title": "Responsive Typography: A Guide for US Websites in 2026",
-      "date": "2026-12-22T14:27:33.046Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/responsive-typography-guide-2026.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140004457461835"
-        },
-        "instagram-direct": {
-          "status": "published",
-          "url": "https://www.instagram.com/p/DhRYFW4EQST/",
-          "note": "Instagram confirmed media ID 18036125309683585."
-        }
-      },
-      "updatedAt": "2026-12-23T00:48:22.670Z"
     }
   ]
 }
