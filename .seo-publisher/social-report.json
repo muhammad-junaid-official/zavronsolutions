@@ -1,11 +1,119 @@
 {
   "owner": "github-seo-auto-publisher-v1",
-  "checkedAt": "2026-12-24T19:42:53.843Z",
-  "eligible": 182,
+  "checkedAt": "2026-12-24T23:51:18.667Z",
+  "eligible": 188,
   "processed": 6,
   "pending": 9,
   "missingSecrets": 0,
   "rows": [
+    {
+      "slug": "website-user-retention-tactics-for-service-businesses",
+      "title": "Website User Retention Tactics for US Service Businesses",
+      "date": "2026-12-24T23:45:32.200Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/website-user-retention-tactics-for-service-businesses.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140490433461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-24T23:51:15.241Z"
+    },
+    {
+      "slug": "web-accessibility-audits-compliance-guide",
+      "title": "Comprehensive Web Accessibility Audits for US Compliance",
+      "date": "2026-12-24T23:44:14.042Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/web-accessibility-audits-compliance-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140490151461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-24T23:50:40.119Z"
+    },
+    {
+      "slug": "digital-governance-frameworks-for-enterprise-growth",
+      "title": "Digital Governance Frameworks for Enterprise Web Growth",
+      "date": "2026-12-24T23:42:20.592Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/digital-governance-frameworks-for-enterprise-growth.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140490043461835"
+        },
+        "instagram-direct": {
+          "status": "image-hold",
+          "url": "",
+          "note": "Instagram JPEG preparation or public delivery failed before posting."
+        }
+      },
+      "updatedAt": "2026-12-24T23:50:06.216Z"
+    },
+    {
+      "slug": "digital-infrastructure-audits-for-sustainable-growth",
+      "title": "Digital Infrastructure Audits for Sustainable US Growth",
+      "date": "2026-12-24T20:15:43.393Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/digital-infrastructure-audits-for-sustainable-growth.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140489827461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-24T23:49:49.001Z"
+    },
+    {
+      "slug": "strategic-website-modularity-growth",
+      "title": "Scaling Business with Strategic Website Modularity Tactics",
+      "date": "2026-12-24T20:06:54.394Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/strategic-website-modularity-growth.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140489617461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-24T23:49:13.121Z"
+    },
+    {
+      "slug": "digital-growth-infrastructure-website-decoupling",
+      "title": "Digital Growth Infrastructure: Scaling with Website Decoupling",
+      "date": "2026-12-24T20:05:37.046Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/digital-growth-infrastructure-website-decoupling.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140489413461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-24T23:48:38.288Z"
+    },
     {
       "slug": "digital-transformation-roadmaps-business-growth",
       "title": "Digital Transformation Roadmaps for US Business Growth",
@@ -617,114 +725,6 @@
         }
       },
       "updatedAt": "2026-12-24T00:07:25.900Z"
-    },
-    {
-      "slug": "when-should-a-business-replace-its-existing-website",
-      "title": "When Should a Business Replace Its Existing Website",
-      "date": "2026-12-23T15:36:07.084Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/when-should-a-business-replace-its-existing-website.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140222437461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-24T00:06:53.445Z"
-    },
-    {
-      "slug": "essential-website-features-for-service-businesses",
-      "title": "Essential Website Features for Service Businesses: A Guide",
-      "date": "2026-12-23T15:35:41.362Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/essential-website-features-for-service-businesses.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140222215461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-24T00:06:17.788Z"
-    },
-    {
-      "slug": "custom-website-development-pricing-for-small-businesses",
-      "title": "Custom Website Development Pricing for Small Businesses 2026",
-      "date": "2026-12-23T15:34:59.365Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/custom-website-development-pricing-for-small-businesses.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140196343461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-23T20:05:33.426Z"
-    },
-    {
-      "slug": "ai-search-content-optimization-techniques",
-      "title": "AI Search Content Optimization Techniques for US Brands 2026",
-      "date": "2026-12-23T15:34:42.224Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/ai-search-content-optimization-techniques.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140196163461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-23T20:05:01.041Z"
-    },
-    {
-      "slug": "image-seo-optimization-best-practices",
-      "title": "Image SEO Optimization Best Practices for US Businesses",
-      "date": "2026-12-23T15:34:16.436Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/image-seo-optimization-best-practices.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140195983461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-23T20:04:24.321Z"
-    },
-    {
-      "slug": "wordpress-database-optimization-techniques",
-      "title": "Essential WordPress Database Optimization Techniques for Growth",
-      "date": "2026-12-23T15:33:51.019Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/wordpress-database-optimization-techniques.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140195755461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-23T20:03:48.411Z"
     }
   ]
 }
