@@ -11,7 +11,7 @@
     "target": 20,
     "done": 3
   },
-  "updated": "2026-12-24T20:33:09.678Z",
+  "updated": "2026-12-24T20:48:02.195Z",
   "lastSlot": "2026-12-24T09:30",
   "rejectedTopics": [
     {
@@ -207,6 +207,13 @@
       "keyword": "digital growth infrastructure",
       "slug": "digital-growth-infrastructure-scaling-models",
       "title": "Digital Growth Infrastructure: A Blueprint for Scaling Systems",
+      "status": "rejected",
+      "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
+    },
+    {
+      "keyword": "digital infrastructure audits",
+      "slug": "digital-infrastructure-audits-for-sustainable-growth",
+      "title": "Digital Infrastructure Audits for Sustainable US Growth",
       "status": "rejected",
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     }
