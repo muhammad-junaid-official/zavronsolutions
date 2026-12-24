@@ -4,14 +4,19 @@
   "processed": 61,
   "published": 61,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "strategic-website-modularity-growth",
+    "title": "Scaling Business with Strategic Website Modularity Tactics",
+    "keyword": "strategic website modularity",
+    "status": "published"
+  },
   "activeRun": {
     "id": "4dbf3f85-36b9-464f-9e3c-0c5924b520ef",
     "slot": "2026-12-24T09:30",
     "target": 20,
     "done": 1
   },
-  "updated": "2026-12-24T20:06:15.648Z",
+  "updated": "2026-12-24T20:06:50.251Z",
   "lastSlot": "2026-12-24T09:30",
   "rejectedTopics": [
     {
