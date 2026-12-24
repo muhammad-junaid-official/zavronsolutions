@@ -4,14 +4,19 @@
   "processed": 65,
   "published": 65,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "website-user-retention-tactics-for-service-businesses",
+    "title": "Website User Retention Tactics for US Service Businesses",
+    "keyword": "website user retention tactics",
+    "status": "published"
+  },
   "activeRun": {
     "id": "4dbf3f85-36b9-464f-9e3c-0c5924b520ef",
     "slot": "2026-12-24T09:30",
     "target": 20,
     "done": 5
   },
-  "updated": "2026-12-24T23:44:51.521Z",
+  "updated": "2026-12-24T23:45:28.952Z",
   "lastSlot": "2026-12-24T09:30",
   "rejectedTopics": [
     {
