@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 62,
-  "published": 62,
+  "processed": 63,
+  "published": 63,
   "drafts": 0,
-  "pending": {
-    "slug": "digital-infrastructure-audits-for-sustainable-growth",
-    "title": "Digital Infrastructure Audits for Sustainable US Growth",
-    "keyword": "digital infrastructure audits",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "4dbf3f85-36b9-464f-9e3c-0c5924b520ef",
     "slot": "2026-12-24T09:30",
     "target": 20,
-    "done": 2
+    "done": 3
   },
-  "updated": "2026-12-24T20:15:39.346Z",
+  "updated": "2026-12-24T20:15:43.429Z",
   "lastSlot": "2026-12-24T09:30",
   "rejectedTopics": [
     {
