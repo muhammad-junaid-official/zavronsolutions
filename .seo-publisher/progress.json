@@ -4,14 +4,19 @@
   "processed": 62,
   "published": 62,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "digital-infrastructure-audits-for-sustainable-growth",
+    "title": "Digital Infrastructure Audits for Sustainable US Growth",
+    "keyword": "digital infrastructure audits",
+    "status": "published"
+  },
   "activeRun": {
     "id": "4dbf3f85-36b9-464f-9e3c-0c5924b520ef",
     "slot": "2026-12-24T09:30",
     "target": 20,
     "done": 2
   },
-  "updated": "2026-12-24T20:15:02.524Z",
+  "updated": "2026-12-24T20:15:39.346Z",
   "lastSlot": "2026-12-24T09:30",
   "rejectedTopics": [
     {
