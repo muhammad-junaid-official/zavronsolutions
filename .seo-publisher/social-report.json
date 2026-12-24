@@ -1,11 +1,119 @@
 {
   "owner": "github-seo-auto-publisher-v1",
-  "checkedAt": "2026-12-24T13:41:53.485Z",
+  "checkedAt": "2026-12-24T19:42:53.843Z",
   "eligible": 182,
-  "processed": 10,
+  "processed": 6,
   "pending": 9,
   "missingSecrets": 0,
   "rows": [
+    {
+      "slug": "digital-transformation-roadmaps-business-growth",
+      "title": "Digital Transformation Roadmaps for US Business Growth",
+      "date": "2026-12-23T20:55:27.697Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/digital-transformation-roadmaps-business-growth.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140463643461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-24T19:42:50.474Z"
+    },
+    {
+      "slug": "content-quality-checklists-strategic-guide",
+      "title": "Content Quality Checklists: A Strategic Guide for US Brands",
+      "date": "2026-12-23T20:54:28.862Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/content-quality-checklists-strategic-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140463463461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-24T19:42:13.068Z"
+    },
+    {
+      "slug": "understanding-website-content-ownership-guide",
+      "title": "Understanding Website Content Ownership: A Guide for Businesses",
+      "date": "2026-12-23T20:53:57.610Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/understanding-website-content-ownership-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140463271461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-24T19:41:36.091Z"
+    },
+    {
+      "slug": "portfolio-project-pages-for-zavron",
+      "title": "Portfolio project pages For Zavron: A Strategic Design Guide",
+      "date": "2026-12-23T20:53:43.143Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/portfolio-project-pages-for-zavron.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140463025461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-24T19:41:00.631Z"
+    },
+    {
+      "slug": "website-case-study-layouts-for-zavron",
+      "title": "Website case study layouts for Zavron: A Strategic Design Guide",
+      "date": "2026-12-23T20:53:25.249Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/website-case-study-layouts-for-zavron.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140462773461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-24T19:40:25.556Z"
+    },
+    {
+      "slug": "video-caption-workflows-accessibility-seo",
+      "title": "Video Caption Workflows: Enhancing Accessibility and SEO in 2026",
+      "date": "2026-12-23T20:53:11.447Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/video-caption-workflows-accessibility-seo.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140462581461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-24T19:39:46.629Z"
+    },
     {
       "slug": "video-storyboard-planning-strategic-guide",
       "title": "Video Storyboard Planning: A Strategic Guide for Digital Success",
@@ -617,114 +725,6 @@
         }
       },
       "updatedAt": "2026-12-23T20:03:48.411Z"
-    },
-    {
-      "slug": "product-search-navigation-ecommerce-ux",
-      "title": "Optimizing Product Search Navigation for Better UX and Conversion",
-      "date": "2026-12-22T20:36:50.660Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/product-search-navigation-ecommerce-ux.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140195617461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-23T20:03:09.259Z"
-    },
-    {
-      "slug": "product-variant-selectors-ecommerce-ux",
-      "title": "Product variant selectors: Best Practices for US E-Commerce",
-      "date": "2026-12-22T20:36:29.890Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/product-variant-selectors-ecommerce-ux.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140195395461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-23T20:02:30.601Z"
-    },
-    {
-      "slug": "product-image-galleries-ecommerce-optimization",
-      "title": "Optimizing Product Image Galleries for US E-Commerce Growth",
-      "date": "2026-12-22T20:36:08.967Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/product-image-galleries-ecommerce-optimization.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140195173461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-23T20:01:51.913Z"
-    },
-    {
-      "slug": "product-comparison-tables-ecommerce-ux",
-      "title": "Optimizing Product Comparison Tables for E-Commerce Success",
-      "date": "2026-12-22T20:35:47.138Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/product-comparison-tables-ecommerce-ux.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140194981461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-23T20:01:14.595Z"
-    },
-    {
-      "slug": "product-filter-design-ecommerce-ux-guide",
-      "title": "Product Filter Design: Enhancing Navigation for US E-Commerce",
-      "date": "2026-12-22T20:35:24.535Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/product-filter-design-ecommerce-ux-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140194777461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-23T20:00:36.621Z"
-    },
-    {
-      "slug": "user-journey-mapping-guide-for-us-brands",
-      "title": "User Journey Mapping: A Strategic Guide for US Brands",
-      "date": "2026-12-22T20:34:56.142Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/user-journey-mapping-guide-for-us-brands.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140194615461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-23T19:59:58.493Z"
     }
   ]
 }
