@@ -4,14 +4,19 @@
   "processed": 63,
   "published": 63,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "digital-governance-frameworks-for-enterprise-growth",
+    "title": "Digital Governance Frameworks for Enterprise Web Growth",
+    "keyword": "digital governance frameworks",
+    "status": "published"
+  },
   "activeRun": {
     "id": "4dbf3f85-36b9-464f-9e3c-0c5924b520ef",
     "slot": "2026-12-24T09:30",
     "target": 20,
     "done": 3
   },
-  "updated": "2026-12-24T23:41:18.459Z",
+  "updated": "2026-12-24T23:42:16.656Z",
   "lastSlot": "2026-12-24T09:30",
   "rejectedTopics": [
     {
