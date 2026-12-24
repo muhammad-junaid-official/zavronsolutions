@@ -11,7 +11,7 @@
     "target": 20,
     "done": 3
   },
-  "updated": "2026-12-24T20:52:32.016Z",
+  "updated": "2026-12-24T20:53:07.330Z",
   "lastSlot": "2026-12-24T09:30",
   "rejectedTopics": [
     {
@@ -219,10 +219,10 @@
     },
     {
       "keyword": "website accessibility audits",
-      "slug": "website-accessibility-audits-for-us-brands",
-      "title": "Essential Website Accessibility Audits for US Brands",
+      "slug": "website-accessibility-audits-guide",
+      "title": "Website Accessibility Audits: Essential Guide for US Brands",
       "status": "rejected",
-      "reason": "Factual review required"
+      "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     }
   ],
   "lastDeferred": null
