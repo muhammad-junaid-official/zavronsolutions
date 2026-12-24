@@ -11,7 +11,7 @@
     "target": 20,
     "done": 3
   },
-  "updated": "2026-12-24T20:49:30.561Z",
+  "updated": "2026-12-24T20:50:40.164Z",
   "lastSlot": "2026-12-24T09:30",
   "rejectedTopics": [
     {
@@ -212,8 +212,8 @@
     },
     {
       "keyword": "digital growth infrastructure",
-      "slug": "digital-growth-infrastructure-scaling-models",
-      "title": "Digital Growth Infrastructure: A Blueprint for Scaling Systems",
+      "slug": "digital-growth-infrastructure-cloud-architecture",
+      "title": "Scalable Cloud Architecture for Digital Growth Infrastructure",
       "status": "rejected",
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     }
