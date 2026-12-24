@@ -4,14 +4,19 @@
   "processed": 60,
   "published": 60,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "digital-growth-infrastructure-website-decoupling",
+    "title": "Digital Growth Infrastructure: Scaling with Website Decoupling",
+    "keyword": "digital growth infrastructure",
+    "status": "published"
+  },
   "activeRun": {
     "id": "4dbf3f85-36b9-464f-9e3c-0c5924b520ef",
     "slot": "2026-12-24T09:30",
     "target": 20,
     "done": 0
   },
-  "updated": "2026-12-24T20:04:59.102Z",
+  "updated": "2026-12-24T20:05:32.985Z",
   "lastSlot": "2026-12-24T09:30",
   "rejectedTopics": [
     {
