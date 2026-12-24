@@ -11,7 +11,7 @@
     "target": 20,
     "done": 3
   },
-  "updated": "2026-12-24T20:53:07.330Z",
+  "updated": "2026-12-24T20:53:45.735Z",
   "lastSlot": "2026-12-24T09:30",
   "rejectedTopics": [
     {
@@ -219,8 +219,8 @@
     },
     {
       "keyword": "website accessibility audits",
-      "slug": "website-accessibility-audits-guide",
-      "title": "Website Accessibility Audits: Essential Guide for US Brands",
+      "slug": "website-accessibility-audits-2026-guide",
+      "title": "Website Accessibility Audits: A 2026 Guide for US Growth",
       "status": "rejected",
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     }
