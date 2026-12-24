@@ -4,14 +4,19 @@
   "processed": 64,
   "published": 64,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "web-accessibility-audits-compliance-guide",
+    "title": "Comprehensive Web Accessibility Audits for US Compliance",
+    "keyword": "web accessibility audits",
+    "status": "published"
+  },
   "activeRun": {
     "id": "4dbf3f85-36b9-464f-9e3c-0c5924b520ef",
     "slot": "2026-12-24T09:30",
     "target": 20,
     "done": 4
   },
-  "updated": "2026-12-24T23:43:32.895Z",
+  "updated": "2026-12-24T23:44:10.391Z",
   "lastSlot": "2026-12-24T09:30",
   "rejectedTopics": [
     {
