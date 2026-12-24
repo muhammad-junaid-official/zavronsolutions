@@ -11,7 +11,7 @@
     "target": 20,
     "done": 3
   },
-  "updated": "2026-12-24T20:50:40.164Z",
+  "updated": "2026-12-24T20:51:23.790Z",
   "lastSlot": "2026-12-24T09:30",
   "rejectedTopics": [
     {
@@ -212,8 +212,8 @@
     },
     {
       "keyword": "digital growth infrastructure",
-      "slug": "digital-growth-infrastructure-cloud-architecture",
-      "title": "Scalable Cloud Architecture for Digital Growth Infrastructure",
+      "slug": "digital-growth-infrastructure-website-decoupling",
+      "title": "Digital Growth Infrastructure: Scaling with Website Decoupling",
       "status": "rejected",
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     }
