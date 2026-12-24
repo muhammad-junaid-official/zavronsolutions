@@ -11,7 +11,7 @@
     "target": 20,
     "done": 1
   },
-  "updated": "2026-12-24T20:05:37.083Z",
+  "updated": "2026-12-24T20:06:15.648Z",
   "lastSlot": "2026-12-24T09:30",
   "rejectedTopics": [
     {
@@ -74,13 +74,6 @@
       "keyword": "Website maintenance planning",
       "slug": "website-maintenance-planning-strategic-guide",
       "title": "Website Maintenance Planning: A Strategic Guide for US Brands",
-      "status": "rejected",
-      "reason": "Factual review required"
-    },
-    {
-      "keyword": "continuous website evolution",
-      "slug": "continuous-website-evolution-growth-strategy",
-      "title": "Continuous Website Evolution: A Strategy for Sustainable Growth",
       "status": "rejected",
       "reason": "Factual review required"
     },
@@ -200,6 +193,13 @@
       "keyword": "Website handoff documentation",
       "slug": "website-handoff-documentation-strategy",
       "title": "Effective Website Handoff Documentation: A Strategy Guide",
+      "status": "rejected",
+      "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
+    },
+    {
+      "keyword": "continuous website evolution",
+      "slug": "continuous-website-evolution-growth-strategy",
+      "title": "Continuous Website Evolution: A Strategy for Sustainable Growth",
       "status": "rejected",
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     }
