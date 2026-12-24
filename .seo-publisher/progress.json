@@ -11,7 +11,7 @@
     "target": 20,
     "done": 6
   },
-  "updated": "2026-12-24T23:47:12.225Z",
+  "updated": "2026-12-24T23:47:45.151Z",
   "lastSlot": "2026-12-24T09:30",
   "rejectedTopics": [
     {
@@ -229,7 +229,7 @@
       "slug": "digital-inclusive-design-audits-2027-compliance",
       "title": "Digital Inclusive Design Audits: 2027 Compliance Essentials",
       "status": "rejected",
-      "reason": "Factual review required"
+      "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     }
   ],
   "lastDeferred": null
