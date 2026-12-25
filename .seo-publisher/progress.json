@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 93,
-  "published": 93,
+  "processed": 94,
+  "published": 94,
   "drafts": 0,
-  "pending": {
-    "slug": "website-infrastructure-scalability-audits",
-    "title": "Website Infrastructure Scalability Audits for US Brands",
-    "keyword": "website infrastructure scalability audits",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "d4a622fe-6d37-4d64-ab99-060a7aafb2f6",
     "slot": "2026-12-25T09:30",
     "target": 20,
-    "done": 13
+    "done": 14
   },
-  "updated": "2026-12-25T23:41:50.727Z",
+  "updated": "2026-12-25T23:41:54.707Z",
   "lastSlot": "2026-12-25T09:30",
   "rejectedTopics": [
     {
