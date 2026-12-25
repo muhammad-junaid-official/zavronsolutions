@@ -11,7 +11,7 @@
     "target": 20,
     "done": 12
   },
-  "updated": "2026-12-25T20:18:56.471Z",
+  "updated": "2026-12-25T20:19:27.571Z",
   "lastSlot": "2026-12-24T09:30",
   "rejectedTopics": [
     {
@@ -256,6 +256,13 @@
       "keyword": "inclusive digital accessibility strategies",
       "slug": "inclusive-digital-accessibility-strategies-2027-growth",
       "title": "Inclusive Digital Accessibility Strategies for 2027 Growth",
+      "status": "rejected",
+      "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
+    },
+    {
+      "keyword": "accessible web component development",
+      "slug": "accessible-web-component-development-strategy-2027",
+      "title": "Accessible Web Component Development for Modern US Brands",
       "status": "rejected",
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     }
