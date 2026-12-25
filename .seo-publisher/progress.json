@@ -11,7 +11,7 @@
     "target": 20,
     "done": 7
   },
-  "updated": "2026-12-25T03:19:21.890Z",
+  "updated": "2026-12-25T03:19:58.311Z",
   "lastSlot": "2026-12-24T09:30",
   "rejectedTopics": [
     {
@@ -247,10 +247,10 @@
     },
     {
       "keyword": "inclusive digital accessibility strategies",
-      "slug": "inclusive-digital-accessibility-strategies-2027",
+      "slug": "inclusive-digital-accessibility-strategies-2027-guide",
       "title": "Inclusive Digital Accessibility Strategies for 2027",
       "status": "rejected",
-      "reason": "Factual review required"
+      "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     }
   ],
   "lastDeferred": null
