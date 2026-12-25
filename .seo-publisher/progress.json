@@ -4,14 +4,19 @@
   "processed": 96,
   "published": 96,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "digital-asset-governance-systems-for-us-brands",
+    "title": "Digital Asset Governance Systems for Scaling US Brands",
+    "keyword": "digital asset governance systems",
+    "status": "published"
+  },
   "activeRun": {
     "id": "d4a622fe-6d37-4d64-ab99-060a7aafb2f6",
     "slot": "2026-12-25T09:30",
     "target": 20,
     "done": 16
   },
-  "updated": "2026-12-25T23:48:57.090Z",
+  "updated": "2026-12-25T23:49:34.497Z",
   "lastSlot": "2026-12-25T09:30",
   "rejectedTopics": [
     {
