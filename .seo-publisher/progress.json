@@ -11,7 +11,7 @@
     "target": 20,
     "done": 8
   },
-  "updated": "2026-12-25T20:09:12.044Z",
+  "updated": "2026-12-25T20:09:48.370Z",
   "lastSlot": "2026-12-24T09:30",
   "rejectedTopics": [
     {
@@ -246,18 +246,18 @@
       "reason": "Factual review required"
     },
     {
-      "keyword": "inclusive digital accessibility strategies",
-      "slug": "inclusive-digital-accessibility-strategies-2027-growth",
-      "title": "Inclusive Digital Accessibility Strategies for 2027 Growth",
-      "status": "rejected",
-      "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
-    },
-    {
       "keyword": "accessible web content planning",
       "slug": "accessible-web-content-planning-for-inclusive-growth",
       "title": "Accessible Web Content Planning for Inclusive Growth 2027",
       "status": "rejected",
       "reason": "Factual review required"
+    },
+    {
+      "keyword": "inclusive digital accessibility strategies",
+      "slug": "inclusive-digital-accessibility-strategies-2027-growth",
+      "title": "Inclusive Digital Accessibility Strategies for 2027 Growth",
+      "status": "rejected",
+      "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     }
   ],
   "lastDeferred": null
