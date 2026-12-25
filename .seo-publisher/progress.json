@@ -11,7 +11,7 @@
     "target": 20,
     "done": 14
   },
-  "updated": "2026-12-25T20:23:10.770Z",
+  "updated": "2026-12-25T20:23:50.844Z",
   "lastSlot": "2026-12-24T09:30",
   "rejectedTopics": [
     {
@@ -211,13 +211,6 @@
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     },
     {
-      "keyword": "digital growth infrastructure",
-      "slug": "digital-growth-infrastructure-website-decoupling",
-      "title": "Digital Growth Infrastructure: Scaling with Website Decoupling",
-      "status": "rejected",
-      "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
-    },
-    {
       "keyword": "website accessibility audits",
       "slug": "website-accessibility-audits-2027-compliance-guide",
       "title": "Website Accessibility Audits: 2027 Compliance Essentials",
@@ -270,6 +263,13 @@
       "keyword": "accessible web component design",
       "slug": "accessible-web-component-design-for-growth",
       "title": "Accessible Web Component Design for US Market Growth",
+      "status": "rejected",
+      "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
+    },
+    {
+      "keyword": "digital growth infrastructure",
+      "slug": "architecting-scalable-digital-growth-infrastructure",
+      "title": "Architecting Scalable Digital Growth Infrastructure in 2027",
       "status": "rejected",
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     }
