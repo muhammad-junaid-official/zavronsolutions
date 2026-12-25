@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 76,
-  "published": 76,
+  "processed": 77,
+  "published": 77,
   "drafts": 0,
-  "pending": {
-    "slug": "sustainable-website-lifecycle-management",
-    "title": "Sustainable Website Lifecycle Management for Growth",
-    "keyword": "sustainable website lifecycle management",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "4dbf3f85-36b9-464f-9e3c-0c5924b520ef",
     "slot": "2026-12-24T09:30",
     "target": 20,
-    "done": 16
+    "done": 17
   },
-  "updated": "2026-12-25T22:02:58.945Z",
+  "updated": "2026-12-25T22:03:02.557Z",
   "lastSlot": "2026-12-24T09:30",
   "rejectedTopics": [
     {
