@@ -4,14 +4,19 @@
   "processed": 77,
   "published": 77,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "sustainable-website-development-strategy-2027",
+    "title": "Sustainable Website Development: A 2027 Strategy Guide",
+    "keyword": "sustainable website development",
+    "status": "published"
+  },
   "activeRun": {
     "id": "4dbf3f85-36b9-464f-9e3c-0c5924b520ef",
     "slot": "2026-12-24T09:30",
     "target": 20,
     "done": 17
   },
-  "updated": "2026-12-25T22:03:38.492Z",
+  "updated": "2026-12-25T22:04:13.564Z",
   "lastSlot": "2026-12-24T09:30",
   "rejectedTopics": [
     {
