@@ -4,14 +4,19 @@
   "processed": 85,
   "published": 85,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "optimizing-website-deployment-workflows",
+    "title": "Optimizing Website Deployment Workflows for US Brands 2027",
+    "keyword": "website deployment workflows",
+    "status": "published"
+  },
   "activeRun": {
     "id": "d4a622fe-6d37-4d64-ab99-060a7aafb2f6",
     "slot": "2026-12-25T09:30",
     "target": 20,
     "done": 5
   },
-  "updated": "2026-12-25T23:35:43.008Z",
+  "updated": "2026-12-25T23:36:05.864Z",
   "lastSlot": "2026-12-25T09:30",
   "rejectedTopics": [
     {
