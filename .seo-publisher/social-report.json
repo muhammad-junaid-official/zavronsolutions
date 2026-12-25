@@ -1,11 +1,191 @@
 {
   "owner": "github-seo-auto-publisher-v1",
-  "checkedAt": "2026-12-25T03:26:37.060Z",
-  "eligible": 189,
-  "processed": 2,
+  "checkedAt": "2026-12-25T22:12:07.891Z",
+  "eligible": 202,
+  "processed": 10,
   "pending": 9,
   "missingSecrets": 0,
   "rows": [
+    {
+      "slug": "sustainable-website-lifecycle-management",
+      "title": "Sustainable Website Lifecycle Management for Growth",
+      "date": "2026-12-25T22:03:02.533Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/sustainable-website-lifecycle-management.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140683363461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-25T22:12:04.456Z"
+    },
+    {
+      "slug": "digital-scalability-strategies-framework",
+      "title": "Digital Scalability Strategies: A Framework for US Growth",
+      "date": "2026-12-25T20:48:16.055Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/digital-scalability-strategies-framework.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140683033461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-25T22:11:29.209Z"
+    },
+    {
+      "slug": "scaling-enterprise-web-performance-for-growth",
+      "title": "Scaling Enterprise Web Performance for Growth: A Guide",
+      "date": "2026-12-25T20:24:13.404Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/scaling-enterprise-web-performance-for-growth.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140682781461835"
+        },
+        "instagram-direct": {
+          "status": "image-hold",
+          "url": "",
+          "note": "Instagram JPEG preparation or public delivery failed before posting."
+        }
+      },
+      "updatedAt": "2026-12-25T22:10:59.449Z"
+    },
+    {
+      "slug": "inclusive-web-component-engineering",
+      "title": "Inclusive Web Component Engineering for US Market Growth",
+      "date": "2026-12-25T20:20:10.266Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/inclusive-web-component-engineering.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140682607461835"
+        },
+        "instagram-direct": {
+          "status": "image-hold",
+          "url": "",
+          "note": "Instagram JPEG preparation or public delivery failed before posting."
+        }
+      },
+      "updatedAt": "2026-12-25T22:10:41.753Z"
+    },
+    {
+      "slug": "accessible-web-component-design-strategy",
+      "title": "Accessible Web Component Design for US Digital Growth",
+      "date": "2026-12-25T20:19:50.286Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/accessible-web-component-design-strategy.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140682481461835"
+        },
+        "instagram-direct": {
+          "status": "image-hold",
+          "url": "",
+          "note": "Instagram JPEG preparation or public delivery failed before posting."
+        }
+      },
+      "updatedAt": "2026-12-25T22:10:24.466Z"
+    },
+    {
+      "slug": "digital-accessibility-remediation-strategies-2027",
+      "title": "Digital accessibility remediation strategies for US brands",
+      "date": "2026-12-25T20:17:22.300Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/digital-accessibility-remediation-strategies-2027.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140682343461835"
+        },
+        "instagram-direct": {
+          "status": "image-hold",
+          "url": "",
+          "note": "Instagram JPEG preparation or public delivery failed before posting."
+        }
+      },
+      "updatedAt": "2026-12-25T22:10:06.707Z"
+    },
+    {
+      "slug": "digital-performance-metrics-2027-strategy-guide",
+      "title": "Digital Performance Metrics: A 2027 Strategy Guide",
+      "date": "2026-12-25T20:13:43.453Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/digital-performance-metrics-2027-strategy-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140681977461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-25T22:09:49.302Z"
+    },
+    {
+      "slug": "universal-web-content-accessibility-standards-2027",
+      "title": "Universal Web Content Accessibility: 2027 Standards Guide",
+      "date": "2026-12-25T20:13:12.257Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/universal-web-content-accessibility-standards-2027.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140681833461835"
+        },
+        "instagram-direct": {
+          "status": "image-hold",
+          "url": "",
+          "note": "Instagram JPEG preparation or public delivery failed before posting."
+        }
+      },
+      "updatedAt": "2026-12-25T22:09:15.020Z"
+    },
+    {
+      "slug": "accessible-web-component-development-2027",
+      "title": "Accessible Web Component Development: A 2027 Standards Guide",
+      "date": "2026-12-25T20:12:38.157Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/accessible-web-component-development-2027.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140681587461835"
+        },
+        "instagram-direct": {
+          "status": "image-hold",
+          "url": "",
+          "note": "Instagram JPEG preparation or public delivery failed before posting."
+        }
+      },
+      "updatedAt": "2026-12-25T22:08:57.596Z"
+    },
+    {
+      "slug": "inclusive-digital-accessibility-testing-2027-guide",
+      "title": "Inclusive Digital Accessibility Testing: A 2027 Guide",
+      "date": "2026-12-25T20:09:12.022Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/inclusive-digital-accessibility-testing-2027-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140681473461835"
+        },
+        "instagram-direct": {
+          "status": "image-hold",
+          "url": "",
+          "note": "Instagram JPEG preparation or public delivery failed before posting."
+        }
+      },
+      "updatedAt": "2026-12-25T22:08:36.258Z"
+    },
     {
       "slug": "inclusive-web-design-audits-for-growth",
       "title": "Inclusive Web Design Audits: A Guide for US Business Growth",
@@ -545,186 +725,6 @@
         }
       },
       "updatedAt": "2026-12-24T05:56:09.545Z"
-    },
-    {
-      "slug": "campaign-landing-pages-for-lead-capture",
-      "title": "Optimizing Campaign Landing Pages for High-Volume Lead Capture",
-      "date": "2026-12-23T15:51:27.083Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/campaign-landing-pages-for-lead-capture.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140311849461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-24T05:55:35.221Z"
-    },
-    {
-      "slug": "analytics-event-naming-strategy-guide",
-      "title": "Analytics Event Naming: A Strategic Guide for US Brands",
-      "date": "2026-12-23T15:50:39.234Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/analytics-event-naming-strategy-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140311675461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-24T05:55:01.955Z"
-    },
-    {
-      "slug": "google-business-profile-photos-for-local-visibility",
-      "title": "Google Business Profile Photos for Better Local Visibility",
-      "date": "2026-12-23T15:50:06.786Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/google-business-profile-photos-for-local-visibility.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140311429461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-24T05:54:31.502Z"
-    },
-    {
-      "slug": "professional-brand-guidelines-for-small-businesses",
-      "title": "Professional Brand Guidelines for Small Businesses: Best Guide",
-      "date": "2026-12-23T15:43:46.689Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/professional-brand-guidelines-for-small-businesses.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140224153461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-24T00:11:20.926Z"
-    },
-    {
-      "slug": "website-form-ux-and-lead-generation",
-      "title": "Website Form UX and Lead Generation: Optimizing for Conversions",
-      "date": "2026-12-23T15:41:40.684Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/website-form-ux-and-lead-generation.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140223955461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-24T00:10:46.410Z"
-    },
-    {
-      "slug": "landing-page-vs-homepage-conversion-comparison",
-      "title": "Landing Page vs Homepage Conversion Comparison: Expert Guide",
-      "date": "2026-12-23T15:41:13.444Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/landing-page-vs-homepage-conversion-comparison.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140223739461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-24T00:10:14.007Z"
-    },
-    {
-      "slug": "digital-marketing-funnel-for-small-businesses",
-      "title": "Digital Marketing Funnel for Small Businesses: A Growth Guide",
-      "date": "2026-12-23T15:40:45.648Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/digital-marketing-funnel-for-small-businesses.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140223523461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-24T00:09:41.461Z"
-    },
-    {
-      "slug": "seo-content-cluster-strategy-for-businesses",
-      "title": "SEO Content Cluster Strategy for Businesses: A 2026 Guide",
-      "date": "2026-12-23T15:39:25.553Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/seo-content-cluster-strategy-for-businesses.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140223343461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-24T00:09:07.802Z"
-    },
-    {
-      "slug": "why-an-indexed-website-gets-no-organic-traffic",
-      "title": "Why an Indexed Website Gets No Organic Traffic: A 2026 Guide",
-      "date": "2026-12-23T15:38:18.862Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/why-an-indexed-website-gets-no-organic-traffic.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140223091461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-24T00:08:32.389Z"
-    },
-    {
-      "slug": "ecommerce-trust-signals-and-purchase-confidence",
-      "title": "Ecommerce Trust Signals and Purchase Confidence: A 2026 Guide",
-      "date": "2026-12-23T15:37:58.328Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/ecommerce-trust-signals-and-purchase-confidence.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140222923461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-24T00:08:00.240Z"
     }
   ]
 }
