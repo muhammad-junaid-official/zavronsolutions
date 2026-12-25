@@ -11,7 +11,7 @@
     "target": 20,
     "done": 1
   },
-  "updated": "2026-12-25T23:30:40.820Z",
+  "updated": "2026-12-25T23:31:23.421Z",
   "lastSlot": "2026-12-25T09:30",
   "rejectedTopics": [
     {
@@ -275,8 +275,8 @@
     },
     {
       "keyword": "continuous website evolution",
-      "slug": "continuous-website-evolution-digital-growth-strategy",
-      "title": "Continuous Website Evolution: Scaling Digital Growth Strategy",
+      "slug": "website-agility-continuous-evolution-strategy",
+      "title": "Website Agility and Continuous Website Evolution Strategy",
       "status": "rejected",
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     }
