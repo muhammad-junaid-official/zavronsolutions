@@ -4,14 +4,19 @@
   "processed": 71,
   "published": 71,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "digital-accessibility-remediation-strategies-2027",
+    "title": "Digital accessibility remediation strategies for US brands",
+    "keyword": "digital accessibility remediation strategies",
+    "status": "published"
+  },
   "activeRun": {
     "id": "4dbf3f85-36b9-464f-9e3c-0c5924b520ef",
     "slot": "2026-12-24T09:30",
     "target": 20,
     "done": 11
   },
-  "updated": "2026-12-25T20:16:59.245Z",
+  "updated": "2026-12-25T20:17:17.834Z",
   "lastSlot": "2026-12-24T09:30",
   "rejectedTopics": [
     {
