@@ -148,9 +148,11 @@ const actions = {
     const chat = await getChat(id);
     if (!chat) fail(404, 'Chat session not found');
     const since = Math.max(0, (Number(req.query.since) || 0) - 1);
-    const messages = await chatMessages(id, since);
+    const revision=chat.revision || "";
+    const unchanged=Boolean(revision && req.query.revision===revision);
+    const messages = unchanged ? [] : await chatMessages(id, since);
     if (chat.unread && req.query.markRead !== '0') await updateChat(id, { unread: 0 });
-    return { success: true, chat: summarizeChat({ ...chat, unread: 0 }), messages };
+    return { success: true, chat: summarizeChat({ ...chat, unread: 0 }), messages, revision, unchanged };
   },
 
   async 'chat-delete-message'(req) {

@@ -72,13 +72,16 @@ export default async function handler(req, res) {
       const chat = await getChat(sid);
       if (!chat) return res.status(200).json({ success: true, adminJoined: false, closed: false, messages: [] });
       const since = Math.max(0, (Number(req.query.since) || 0) - 1);
-      const msgs = (await chatMessages(sid, since)).filter((m) => m.from === 'admin' || m.from === 'system');
+      const revision=chat.revision || '';
+      const unchanged=revision && req.query.revision===revision;
+      const msgs = unchanged ? [] : (await chatMessages(sid, since)).filter((m) => m.from === 'admin' || m.from === 'system');
       return res.status(200).json({
         success: true,
         adminJoined: Boolean(chat.adminJoined),
         closed: Boolean(chat.closed),
         agentName: chat.agentName || 'Muhammad Junaid',
         serverTime: Date.now(),
+        revision,
         messages: msgs.map((m) => ({ id: m.id, from: m.from, text: m.text, ts: m.ts })),
       });
     }

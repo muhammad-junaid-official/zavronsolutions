@@ -5,7 +5,7 @@
  *   /blog-sitemap.xml     → ?sitemap=1  XML sitemap of published dashboard posts
  *   /api/blog?list=1                    JSON list for the /blog/ index page
  */
-import { listPosts, getPostBySlug, listSitemapPosts } from '../lib/store.js';
+import { listPublicPostSummaries, getPostBySlug, listSitemapPosts } from '../lib/store.js';
 import { renderPostPage, CATEGORY_LABELS, SITE, esc, readingMinutes } from '../lib/blogRender.js';
 import { isPersistent } from '../lib/db.js';
 import { requireAdmin } from '../lib/auth.js';
@@ -76,9 +76,9 @@ async function sitemapResponse(req,res) {
 export default async function handler(req, res) {
   try {
     if(req.query.sitemap)return await sitemapResponse(req,res);
-    const published = (await listPosts()).filter((p) => p.status === 'published');
-
+    if (process.env.VERCEL && !isPersistent) throw Error('Persistent database unavailable');
     if (req.query.list) {
+      const published = await listPublicPostSummaries();
       res.setHeader('Cache-Control', 'public, s-maxage=60, stale-while-revalidate=300');
       return res.status(200).json(published.map((p) => ({
         slug: p.slug,
@@ -98,6 +98,8 @@ export default async function handler(req, res) {
     const preview = req.query.preview && post && post.status !== 'published' && (await requireAdmin(req));
     if (!post || (post.status !== 'published' && !preview)) return notFound(req, res);
 
+    // The article remains usable even if the optional related catalog fails.
+    const published = await listPublicPostSummaries().catch(() => []);
     const related = published.filter((p) => p.id !== post.id)
       .sort((a, b) => (b.category === post.category) - (a.category === post.category))
       .slice(0, 3);
@@ -105,11 +107,13 @@ export default async function handler(req, res) {
     if (preview) html = html.replace(/<meta name="robots" content="[^"]*">/i, '<meta name="robots" content="noindex, nofollow">');
 
     res.setHeader('Content-Type', 'text/html; charset=utf-8');
-    res.setHeader('Cache-Control', preview ? 'no-store' : 'public, s-maxage=30, stale-while-revalidate=60');
+    res.setHeader('Cache-Control', preview ? 'private, no-store' : 'public, s-maxage=60, stale-while-revalidate=60');
     return res.status(200).send(html);
   } catch (err) {
     console.error('api/blog error:', err);
     if(req.query.sitemap){res.setHeader('Cache-Control','no-store');return res.status(503).send('Sitemap temporarily unavailable.');}
-    return res.status(500).send('Blog service error');
+    res.setHeader('Cache-Control','no-store');
+    res.setHeader('Retry-After','300');
+    return res.status(503).send('Blog service temporarily unavailable. Please try again later.');
   }
 }
