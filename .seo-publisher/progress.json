@@ -4,14 +4,19 @@
   "processed": 88,
   "published": 88,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "website-load-speed-benchmarking-guide",
+    "title": "Website Load Speed Benchmarking for US Growth Businesses",
+    "keyword": "website load speed benchmarking",
+    "status": "published"
+  },
   "activeRun": {
     "id": "d4a622fe-6d37-4d64-ab99-060a7aafb2f6",
     "slot": "2026-12-25T09:30",
     "target": 20,
     "done": 8
   },
-  "updated": "2026-12-25T23:38:18.563Z",
+  "updated": "2026-12-25T23:38:51.771Z",
   "lastSlot": "2026-12-25T09:30",
   "rejectedTopics": [
     {
