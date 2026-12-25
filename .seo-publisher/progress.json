@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 75,
-  "published": 75,
+  "processed": 76,
+  "published": 76,
   "drafts": 0,
-  "pending": {
-    "slug": "digital-scalability-strategies-framework",
-    "title": "Digital Scalability Strategies: A Framework for US Growth",
-    "keyword": "digital scalability strategies",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "4dbf3f85-36b9-464f-9e3c-0c5924b520ef",
     "slot": "2026-12-24T09:30",
     "target": 20,
-    "done": 15
+    "done": 16
   },
-  "updated": "2026-12-25T20:48:12.413Z",
+  "updated": "2026-12-25T20:48:16.081Z",
   "lastSlot": "2026-12-24T09:30",
   "rejectedTopics": [
     {
