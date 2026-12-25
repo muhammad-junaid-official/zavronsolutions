@@ -4,14 +4,19 @@
   "processed": 87,
   "published": 87,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "modular-web-architecture-strategies-for-growth",
+    "title": "Scaling Business with Modular Web Architecture Strategies",
+    "keyword": "modular web architecture strategies",
+    "status": "published"
+  },
   "activeRun": {
     "id": "d4a622fe-6d37-4d64-ab99-060a7aafb2f6",
     "slot": "2026-12-25T09:30",
     "target": 20,
     "done": 7
   },
-  "updated": "2026-12-25T23:36:42.690Z",
+  "updated": "2026-12-25T23:37:14.022Z",
   "lastSlot": "2026-12-25T09:30",
   "rejectedTopics": [
     {
