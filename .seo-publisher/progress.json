@@ -4,14 +4,19 @@
   "processed": 92,
   "published": 92,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "website-architecture-audits-for-modern-scalability",
+    "title": "Website Architecture Audits for Modern Scalability",
+    "keyword": "website architecture audits",
+    "status": "published"
+  },
   "activeRun": {
     "id": "d4a622fe-6d37-4d64-ab99-060a7aafb2f6",
     "slot": "2026-12-25T09:30",
     "target": 20,
     "done": 12
   },
-  "updated": "2026-12-25T23:40:45.652Z",
+  "updated": "2026-12-25T23:41:28.461Z",
   "lastSlot": "2026-12-25T09:30",
   "rejectedTopics": [
     {
