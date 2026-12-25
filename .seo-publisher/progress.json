@@ -4,14 +4,19 @@
   "processed": 80,
   "published": 80,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "website-agility-frameworks",
+    "title": "Website Agility Frameworks for Long-Term Digital Success",
+    "keyword": "website agility frameworks",
+    "status": "published"
+  },
   "activeRun": {
     "id": "d4a622fe-6d37-4d64-ab99-060a7aafb2f6",
     "slot": "2026-12-25T09:30",
     "target": 20,
     "done": 0
   },
-  "updated": "2026-12-25T23:30:00.956Z",
+  "updated": "2026-12-25T23:30:36.467Z",
   "lastSlot": "2026-12-25T09:30",
   "rejectedTopics": [
     {
