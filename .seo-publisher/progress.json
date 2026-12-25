@@ -11,7 +11,7 @@
     "target": 20,
     "done": 14
   },
-  "updated": "2026-12-25T23:43:58.087Z",
+  "updated": "2026-12-25T23:44:32.438Z",
   "lastSlot": "2026-12-25T09:30",
   "rejectedTopics": [
     {
@@ -302,16 +302,16 @@
       "reason": "Factual review required"
     },
     {
-      "keyword": "website architecture audits",
-      "slug": "website-architecture-audits-for-scaling-us-businesses",
-      "title": "Website Architecture Audits for Scaling US Businesses",
+      "keyword": "strategic website architecture audits",
+      "slug": "strategic-website-architecture-audits-for-scaling-brands",
+      "title": "Strategic Website Architecture Audits for Scaling Brands",
       "status": "rejected",
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     },
     {
-      "keyword": "strategic website architecture audits",
-      "slug": "strategic-website-architecture-audits-for-scaling-brands",
-      "title": "Strategic Website Architecture Audits for Scaling Brands",
+      "keyword": "website architecture audits",
+      "slug": "website-architecture-audits-for-scaling-brands",
+      "title": "Website Architecture Audits for Scaling Brands",
       "status": "rejected",
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     }
