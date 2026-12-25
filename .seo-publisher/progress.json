@@ -4,14 +4,19 @@
   "processed": 75,
   "published": 75,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "digital-scalability-strategies-framework",
+    "title": "Digital Scalability Strategies: A Framework for US Growth",
+    "keyword": "digital scalability strategies",
+    "status": "published"
+  },
   "activeRun": {
     "id": "4dbf3f85-36b9-464f-9e3c-0c5924b520ef",
     "slot": "2026-12-24T09:30",
     "target": 20,
     "done": 15
   },
-  "updated": "2026-12-25T20:47:33.153Z",
+  "updated": "2026-12-25T20:48:12.413Z",
   "lastSlot": "2026-12-24T09:30",
   "rejectedTopics": [
     {
