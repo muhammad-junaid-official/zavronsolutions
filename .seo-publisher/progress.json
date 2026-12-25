@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 73,
-  "published": 73,
+  "processed": 74,
+  "published": 74,
   "drafts": 0,
-  "pending": {
-    "slug": "inclusive-web-component-engineering",
-    "title": "Inclusive Web Component Engineering for US Market Growth",
-    "keyword": "inclusive web component engineering",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "4dbf3f85-36b9-464f-9e3c-0c5924b520ef",
     "slot": "2026-12-24T09:30",
     "target": 20,
-    "done": 13
+    "done": 14
   },
-  "updated": "2026-12-25T20:20:06.662Z",
+  "updated": "2026-12-25T20:20:10.286Z",
   "lastSlot": "2026-12-24T09:30",
   "rejectedTopics": [
     {
