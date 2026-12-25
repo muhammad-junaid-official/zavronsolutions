@@ -11,7 +11,7 @@
     "target": 20,
     "done": 8
   },
-  "updated": "2026-12-25T23:37:38.068Z",
+  "updated": "2026-12-25T23:38:18.563Z",
   "lastSlot": "2026-12-25T09:30",
   "rejectedTopics": [
     {
@@ -292,7 +292,7 @@
       "slug": "business-website-performance-audits-2027-guide",
       "title": "Business Website Performance Audits: A 2027 Strategy Guide",
       "status": "rejected",
-      "reason": "Factual review required"
+      "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     }
   ],
   "lastDeferred": null
