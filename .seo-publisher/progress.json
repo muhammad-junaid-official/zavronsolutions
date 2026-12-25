@@ -4,14 +4,19 @@
   "processed": 81,
   "published": 81,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "website-technical-debt-remediation",
+    "title": "Website Technical Debt Remediation: A Guide for US Growth",
+    "keyword": "website technical debt remediation",
+    "status": "published"
+  },
   "activeRun": {
     "id": "d4a622fe-6d37-4d64-ab99-060a7aafb2f6",
     "slot": "2026-12-25T09:30",
     "target": 20,
     "done": 1
   },
-  "updated": "2026-12-25T23:32:01.336Z",
+  "updated": "2026-12-25T23:32:31.466Z",
   "lastSlot": "2026-12-25T09:30",
   "rejectedTopics": [
     {
