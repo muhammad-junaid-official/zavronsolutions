@@ -11,7 +11,7 @@
     "target": 20,
     "done": 6
   },
-  "updated": "2026-12-25T01:39:57.324Z",
+  "updated": "2026-12-25T01:40:31.385Z",
   "lastSlot": "2026-12-24T09:30",
   "rejectedTopics": [
     {
@@ -226,8 +226,8 @@
     },
     {
       "keyword": "digital inclusive design audits",
-      "slug": "digital-inclusive-design-audits-2027-compliance-guide",
-      "title": "Digital Inclusive Design Audits: 2027 Compliance Essentials",
+      "slug": "digital-inclusive-design-audits-strategy-guide",
+      "title": "Mastering Digital Inclusive Design Audits for US Sites",
       "status": "rejected",
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     }
