@@ -11,7 +11,7 @@
     "target": 20,
     "done": 14
   },
-  "updated": "2026-12-25T20:20:10.286Z",
+  "updated": "2026-12-25T20:20:43.548Z",
   "lastSlot": "2026-12-24T09:30",
   "rejectedTopics": [
     {
@@ -261,7 +261,7 @@
     },
     {
       "keyword": "accessible web component development",
-      "slug": "accessible-web-component-development-strategy-2027",
+      "slug": "accessible-web-component-development-2027-guide",
       "title": "Accessible Web Component Development for Modern US Brands",
       "status": "rejected",
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
