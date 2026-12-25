@@ -4,14 +4,19 @@
   "processed": 95,
   "published": 95,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "digital-governance-models-web-operations-2027",
+    "title": "Scaling Web Operations with Digital Governance Models 2027",
+    "keyword": "digital governance models",
+    "status": "published"
+  },
   "activeRun": {
     "id": "d4a622fe-6d37-4d64-ab99-060a7aafb2f6",
     "slot": "2026-12-25T09:30",
     "target": 20,
     "done": 15
   },
-  "updated": "2026-12-25T23:47:12.027Z",
+  "updated": "2026-12-25T23:47:46.769Z",
   "lastSlot": "2026-12-25T09:30",
   "rejectedTopics": [
     {
