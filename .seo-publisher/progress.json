@@ -4,14 +4,19 @@
   "processed": 79,
   "published": 79,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "strategic-website-refactoring-for-growth",
+    "title": "Strategic Website Refactoring for Scalable Growth in 2027",
+    "keyword": "strategic website refactoring",
+    "status": "published"
+  },
   "activeRun": {
     "id": "4dbf3f85-36b9-464f-9e3c-0c5924b520ef",
     "slot": "2026-12-24T09:30",
     "target": 20,
     "done": 19
   },
-  "updated": "2026-12-25T22:07:38.513Z",
+  "updated": "2026-12-25T22:08:12.252Z",
   "lastSlot": "2026-12-24T09:30",
   "rejectedTopics": [
     {
