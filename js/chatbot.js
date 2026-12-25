@@ -800,16 +800,20 @@ class ZavronLiveChat {
   /* ---------- real-time human takeover: poll for agent messages ---------- */
   schedulePoll(delay) {
     clearTimeout(this.pollTimer);
-    const d = delay !== undefined ? delay : (this.isOpen ? (this.adminJoined ? 2500 : 5000) : (this.adminJoined ? 8000 : 20000));
+    const d = delay !== undefined ? delay : (this.isOpen ? (this.adminJoined ? 3000 : 10000) : (this.adminJoined ? 15000 : 60000));
     this.pollTimer = setTimeout(() => this.pollAgent(), d);
   }
 
   async pollAgent() {
-    if (document.hidden) { this.schedulePoll(15000); return; }
+    if (document.hidden) { this.schedulePoll(60000); return; }
+    if (this.pollInFlight) return;
+    this.pollInFlight = true;
     try {
-      const r = await fetch(`/api/chat?sessionId=${encodeURIComponent(this.sessionId)}&since=${this.lastServerTs}`, { cache: 'no-store' });
+      const r = await fetch(`/api/chat?sessionId=${encodeURIComponent(this.sessionId)}&since=${this.lastServerTs}&revision=${encodeURIComponent(this.chatRevision || "")}`, { cache: 'no-store' });
       if (r.ok) {
+        this.pollFailures = 0;
         const d = await r.json();
+        this.chatRevision = d.revision || "";
         const wasJoined = this.adminJoined;
         this.adminJoined = !!d.adminJoined;
         sessionStorage.setItem('zv_admin_joined', this.adminJoined ? '1' : '0');
@@ -830,9 +834,10 @@ class ZavronLiveChat {
           }
         });
         sessionStorage.setItem('zv_last_ts', String(this.lastServerTs));
-      }
-    } catch (e) { /* offline — retry later */ }
-    this.schedulePoll();
+      } else { this.pollFailures = Math.min((this.pollFailures || 0) + 1, 5); }
+    } catch (e) { this.pollFailures = Math.min((this.pollFailures || 0) + 1, 5); }
+    finally { this.pollInFlight = false; }
+    this.schedulePoll(this.pollFailures ? Math.min(300000, 10000 * 2 ** this.pollFailures) : undefined);
   }
 
   setAgentHeader(agentName) {

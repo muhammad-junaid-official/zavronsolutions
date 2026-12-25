@@ -7,9 +7,9 @@
  */
 import { ZavronSEOAnalyzer } from './seo-analyzer.js';
 
-const PULSE_MS = 5000;
-const PULSE_HIDDEN_MS = 30000;
-const CHAT_POLL_MS = 2500;
+const PULSE_MS = 15000;
+const PULSE_HIDDEN_MS = 120000;
+const CHAT_POLL_MS = 5000;
 
 const CATEGORY_LABELS = {
   'web-development': 'Web Development',
@@ -267,10 +267,16 @@ class ZavronAdminApp {
   /* ========================================================== REAL-TIME */
   startPulse() {
     clearTimeout(this.pulseTimer);
+    const generation = (this.pulseGeneration || 0) + 1;
+    this.pulseGeneration = generation;
+    let failures = 0;
     const tick = async () => {
+      if (generation !== this.pulseGeneration) return;
       try {
         const prev = this.versions;
         const p = await api('pulse', { query: prev ? { chatsVer: prev.chats } : {} });
+        if (generation !== this.pulseGeneration) return;
+        failures = 0;
         this.versions = p.versions;
         if (p.chats) { this.chats = [...new Map([...this.chats, ...p.chats].map(c => [c.id,c])).values()]; this.renderLiveSessions(); }
         else if (this.activeTab === 'livechat') this.refreshSessionTimes();
@@ -281,9 +287,11 @@ class ZavronAdminApp {
         this.updateOverviewMetrics();
         $('systemStatusPill').title = `Last sync ${new Date().toLocaleTimeString()}`;
       } catch (e) {
-        if (e.status !== 401) $('systemStatusPill').textContent = '● Reconnecting…';
+        if (e.status === 401) return;
+        failures = Math.min(failures + 1, 4);
+        $('systemStatusPill').textContent = '● Reconnecting…';
       }
-      this.pulseTimer = setTimeout(tick, document.hidden ? PULSE_HIDDEN_MS : PULSE_MS);
+      if (generation === this.pulseGeneration) this.pulseTimer = setTimeout(tick, Math.min(300000, (document.hidden ? PULSE_HIDDEN_MS : PULSE_MS) * 2 ** failures));
     };
     tick();
   }
@@ -876,6 +884,7 @@ class ZavronAdminApp {
     this.activeChatId = id;
     this.chatMessages = [];
     this.chatLastTs = 0;
+    this.chatRevision = "";
     $('chatEmptyState').style.display = 'none';
     $('chatActiveWindow').style.display = 'flex';
     $('chatMessagesArea').innerHTML = '<div style="text-align:center;color:var(--adm-text-muted);padding:20px;">Loading conversation…</div>';
@@ -894,10 +903,11 @@ class ZavronAdminApp {
     const id = this.activeChatId;
     if (!id) return;
     try {
-      const d = await api('chat', { query: { id, since: 0 } });
+      const d = await api('chat', { query: { id, since: 0, ...(!full && this.chatRevision ? {revision:this.chatRevision}: {}) } });
       if (this.activeChatId !== id) return;
       this.activeChat = d.chat;
-      this.chatMessages = d.messages;
+      this.chatRevision = d.revision || "";
+      if (!d.unchanged) this.chatMessages = d.messages;
       if (this.chatMessages.length) this.chatLastTs = this.chatMessages[this.chatMessages.length - 1].ts;
       const c = this.chats.find((x) => x.id === id);
       if (c) c.unread = 0;
