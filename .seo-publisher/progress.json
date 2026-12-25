@@ -4,14 +4,19 @@
   "processed": 76,
   "published": 76,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "sustainable-website-lifecycle-management",
+    "title": "Sustainable Website Lifecycle Management for Growth",
+    "keyword": "sustainable website lifecycle management",
+    "status": "published"
+  },
   "activeRun": {
     "id": "4dbf3f85-36b9-464f-9e3c-0c5924b520ef",
     "slot": "2026-12-24T09:30",
     "target": 20,
     "done": 16
   },
-  "updated": "2026-12-25T22:02:32.584Z",
+  "updated": "2026-12-25T22:02:58.945Z",
   "lastSlot": "2026-12-24T09:30",
   "rejectedTopics": [
     {
