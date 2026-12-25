@@ -4,14 +4,19 @@
   "processed": 93,
   "published": 93,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "website-infrastructure-scalability-audits",
+    "title": "Website Infrastructure Scalability Audits for US Brands",
+    "keyword": "website infrastructure scalability audits",
+    "status": "published"
+  },
   "activeRun": {
     "id": "d4a622fe-6d37-4d64-ab99-060a7aafb2f6",
     "slot": "2026-12-25T09:30",
     "target": 20,
     "done": 13
   },
-  "updated": "2026-12-25T23:41:32.388Z",
+  "updated": "2026-12-25T23:41:50.727Z",
   "lastSlot": "2026-12-25T09:30",
   "rejectedTopics": [
     {
