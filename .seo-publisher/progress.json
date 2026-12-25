@@ -11,7 +11,7 @@
     "target": 20,
     "done": 7
   },
-  "updated": "2026-12-25T01:51:15.902Z",
+  "updated": "2026-12-25T01:51:48.232Z",
   "lastSlot": "2026-12-24T09:30",
   "rejectedTopics": [
     {
@@ -237,6 +237,13 @@
       "title": "Inclusive Web UX Strategies: A 2027 Guide for US Brands",
       "status": "rejected",
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
+    },
+    {
+      "keyword": "universal web design accessibility standards",
+      "slug": "universal-web-design-accessibility-standards-2027",
+      "title": "Universal Web Design Accessibility Standards for 2027",
+      "status": "rejected",
+      "reason": "Factual review required"
     }
   ],
   "lastDeferred": null
