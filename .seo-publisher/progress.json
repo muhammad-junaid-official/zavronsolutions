@@ -4,14 +4,19 @@
   "processed": 78,
   "published": 78,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "digital-scalability-frameworks",
+    "title": "Digital Scalability Frameworks: A Guide for US Growth",
+    "keyword": "digital scalability frameworks",
+    "status": "published"
+  },
   "activeRun": {
     "id": "4dbf3f85-36b9-464f-9e3c-0c5924b520ef",
     "slot": "2026-12-24T09:30",
     "target": 20,
     "done": 18
   },
-  "updated": "2026-12-25T22:06:21.610Z",
+  "updated": "2026-12-25T22:06:59.620Z",
   "lastSlot": "2026-12-24T09:30",
   "rejectedTopics": [
     {
