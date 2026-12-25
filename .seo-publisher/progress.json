@@ -11,7 +11,7 @@
     "target": 20,
     "done": 19
   },
-  "updated": "2026-12-25T22:07:02.886Z",
+  "updated": "2026-12-25T22:07:38.513Z",
   "lastSlot": "2026-12-24T09:30",
   "rejectedTopics": [
     {
@@ -267,16 +267,16 @@
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     },
     {
-      "keyword": "continuous website evolution",
-      "slug": "continuous-website-evolution-scaling-digital-growth",
-      "title": "Continuous Website Evolution: Scaling Digital Growth Strategy",
+      "keyword": "sustainable website lifecycle management",
+      "slug": "sustainable-website-lifecycle-management",
+      "title": "Sustainable Website Lifecycle Management: Scaling for Success",
       "status": "rejected",
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     },
     {
-      "keyword": "sustainable website lifecycle management",
-      "slug": "sustainable-website-lifecycle-management",
-      "title": "Sustainable Website Lifecycle Management: Scaling for Success",
+      "keyword": "continuous website evolution",
+      "slug": "continuous-website-evolution-digital-growth-strategy",
+      "title": "Continuous Website Evolution: Scaling Digital Growth Strategy",
       "status": "rejected",
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     }
