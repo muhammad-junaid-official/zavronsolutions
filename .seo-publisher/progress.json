@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 92,
-  "published": 92,
+  "processed": 93,
+  "published": 93,
   "drafts": 0,
-  "pending": {
-    "slug": "website-architecture-audits-for-modern-scalability",
-    "title": "Website Architecture Audits for Modern Scalability",
-    "keyword": "website architecture audits",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "d4a622fe-6d37-4d64-ab99-060a7aafb2f6",
     "slot": "2026-12-25T09:30",
     "target": 20,
-    "done": 12
+    "done": 13
   },
-  "updated": "2026-12-25T23:41:28.461Z",
+  "updated": "2026-12-25T23:41:32.388Z",
   "lastSlot": "2026-12-25T09:30",
   "rejectedTopics": [
     {
