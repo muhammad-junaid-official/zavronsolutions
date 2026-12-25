@@ -5,6 +5,8 @@
  *   /blog-sitemap.xml     → ?sitemap=1  XML sitemap of published dashboard posts
  *   /api/blog?list=1                    JSON list for the /blog/ index page
  */
+import { readFile } from 'node:fs/promises';
+import { join } from 'node:path';
 import { listPublicPostSummaries, getPostBySlug, listSitemapPosts } from '../lib/store.js';
 import { renderPostPage, CATEGORY_LABELS, SITE, esc, readingMinutes } from '../lib/blogRender.js';
 import { isPersistent } from '../lib/db.js';
@@ -19,9 +21,15 @@ function originOf(req) {
 
 async function template(req) {
   if (templateCache && templateCache.at > Date.now() - 5 * 60e3) return templateCache.html;
-  const r = await fetch(`${originOf(req)}/_tpl/article.html`);
-  if (!r.ok) throw new Error(`template ${r.status}`);
-  const html = await r.text();
+  // Prefer build-bundled content; protected previews cannot call their own
+  // public URL without Vercel authentication.
+  let html = await readFile(join(process.cwd(),'dist','_tpl','article.html'),'utf8').catch(()=>null);
+  if(!html){
+    const r = await fetch(`${originOf(req)}/_tpl/article.html`);
+    if (!r.ok) throw new Error(`template ${r.status}`);
+    html = await r.text();
+  }
+  if(!html.includes('<article')) throw Error('Article template unexpectedly incomplete');
   templateCache = { at: Date.now(), html };
   return html;
 }
@@ -51,9 +59,12 @@ async function sitemapResponse(req,res) {
   const all=req.query.sitemap==='all';
   const rows=new Map();
   if(all){
-    const response=await fetch(sitemapOrigin(req)+'/static-sitemap.xml',{signal:AbortSignal.timeout(10000)});
-    if(!response.ok)throw Error('Static sitemap unavailable');
-    const xml=await response.text();
+    let xml=await readFile(join(process.cwd(),'dist','static-sitemap.xml'),'utf8').catch(()=>null);
+    if(!xml){
+      const response=await fetch(sitemapOrigin(req)+'/static-sitemap.xml',{signal:AbortSignal.timeout(10000)});
+      if(!response.ok)throw Error('Static sitemap unavailable');
+      xml=await response.text();
+    }
     for(const match of xml.matchAll(/<loc>([^<]+)<\/loc>/g)){
       const loc=match[1];
       if(loc.startsWith(SITE+'/')&&!/^\/(?:admin|api|_data|_tpl)(?:\/|$)/i.test(new URL(loc).pathname))rows.set(loc,'');

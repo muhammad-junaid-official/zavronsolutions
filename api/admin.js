@@ -2,6 +2,8 @@
  * Vercel Serverless Function: /api/admin?action=…  (also /api/admin/:action)
  * Single authenticated entry point for the admin dashboard.
  */
+import { readFile } from 'node:fs/promises';
+import { join } from 'node:path';
 import { isPersistent, rateLimit, clientIp } from '../lib/db.js';
 import {
   adminEmail, checkCredentials, createSession, sessionCookie, requireAdmin,
@@ -323,8 +325,8 @@ let staticPostsCache = null;
 async function loadStaticPosts(req) {
   if (staticPostsCache && staticPostsCache.at > Date.now() - 10 * 60e3) return staticPostsCache.data;
   try {
-    const r = await fetch(`${originOf(req)}/_data/static-posts.json`);
-    const data = r.ok ? await r.json() : [];
+    const bundled=await readFile(join(process.cwd(),'dist','_data','static-posts.json'),'utf8').catch(()=>null);
+    const data=bundled ? JSON.parse(bundled) : await fetch(`${originOf(req)}/_data/static-posts.json`).then(r=>r.ok?r.json():[]);
     staticPostsCache = { at: Date.now(), data };
     return data;
   } catch { return []; }
