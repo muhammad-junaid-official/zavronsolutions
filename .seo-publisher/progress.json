@@ -4,14 +4,19 @@
   "processed": 74,
   "published": 74,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "scaling-enterprise-web-performance-for-growth",
+    "title": "Scaling Enterprise Web Performance for Growth: A Guide",
+    "keyword": "enterprise web performance",
+    "status": "published"
+  },
   "activeRun": {
     "id": "4dbf3f85-36b9-464f-9e3c-0c5924b520ef",
     "slot": "2026-12-24T09:30",
     "target": 20,
     "done": 14
   },
-  "updated": "2026-12-25T20:23:50.844Z",
+  "updated": "2026-12-25T20:24:10.191Z",
   "lastSlot": "2026-12-24T09:30",
   "rejectedTopics": [
     {
