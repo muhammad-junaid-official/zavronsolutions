@@ -11,7 +11,7 @@
     "target": 20,
     "done": 14
   },
-  "updated": "2026-12-25T23:41:54.707Z",
+  "updated": "2026-12-25T23:42:36.440Z",
   "lastSlot": "2026-12-25T09:30",
   "rejectedTopics": [
     {
@@ -300,6 +300,13 @@
       "title": "Website Scalability Audits for Rapid Growth Businesses",
       "status": "rejected",
       "reason": "Factual review required"
+    },
+    {
+      "keyword": "website architecture audits",
+      "slug": "website-architecture-audits-for-scaling-us-businesses",
+      "title": "Website Architecture Audits for Scaling US Businesses",
+      "status": "rejected",
+      "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     }
   ],
   "lastDeferred": null
