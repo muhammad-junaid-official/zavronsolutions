@@ -11,7 +11,7 @@
     "target": 20,
     "done": 3
   },
-  "updated": "2026-12-25T23:33:31.936Z",
+  "updated": "2026-12-25T23:34:05.290Z",
   "lastSlot": "2026-12-25T09:30",
   "rejectedTopics": [
     {
@@ -282,8 +282,8 @@
     },
     {
       "keyword": "website technical debt management",
-      "slug": "website-technical-debt-management",
-      "title": "Website Technical Debt Management for US Digital Growth",
+      "slug": "website-technical-debt-management-growth-strategy",
+      "title": "Website Technical Debt Management: A Growth Strategy",
       "status": "rejected",
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     }
