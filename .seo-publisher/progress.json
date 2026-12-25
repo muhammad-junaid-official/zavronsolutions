@@ -4,14 +4,19 @@
   "processed": 91,
   "published": 91,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "website-architecture-redundancy-uptime",
+    "title": "Website Architecture Redundancy: Ensuring Uptime for Growth",
+    "keyword": "Website Architecture Redundancy",
+    "status": "published"
+  },
   "activeRun": {
     "id": "d4a622fe-6d37-4d64-ab99-060a7aafb2f6",
     "slot": "2026-12-25T09:30",
     "target": 20,
     "done": 11
   },
-  "updated": "2026-12-25T23:40:21.566Z",
+  "updated": "2026-12-25T23:40:41.183Z",
   "lastSlot": "2026-12-25T09:30",
   "rejectedTopics": [
     {
