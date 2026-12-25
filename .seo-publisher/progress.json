@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 90,
-  "published": 90,
+  "processed": 91,
+  "published": 91,
   "drafts": 0,
-  "pending": {
-    "slug": "scalable-digital-systems-architecture-guide",
-    "title": "Scalable Digital Systems Architecture for Enterprise Growth",
-    "keyword": "scalable digital systems architecture",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "d4a622fe-6d37-4d64-ab99-060a7aafb2f6",
     "slot": "2026-12-25T09:30",
     "target": 20,
-    "done": 10
+    "done": 11
   },
-  "updated": "2026-12-25T23:39:48.818Z",
+  "updated": "2026-12-25T23:39:52.678Z",
   "lastSlot": "2026-12-25T09:30",
   "rejectedTopics": [
     {
