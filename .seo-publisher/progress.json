@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 96,
-  "published": 96,
+  "processed": 97,
+  "published": 97,
   "drafts": 0,
-  "pending": {
-    "slug": "digital-asset-governance-systems-for-us-brands",
-    "title": "Digital Asset Governance Systems for Scaling US Brands",
-    "keyword": "digital asset governance systems",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "d4a622fe-6d37-4d64-ab99-060a7aafb2f6",
     "slot": "2026-12-25T09:30",
     "target": 20,
-    "done": 16
+    "done": 17
   },
-  "updated": "2026-12-25T23:49:34.497Z",
+  "updated": "2026-12-25T23:49:38.575Z",
   "lastSlot": "2026-12-25T09:30",
   "rejectedTopics": [
     {
