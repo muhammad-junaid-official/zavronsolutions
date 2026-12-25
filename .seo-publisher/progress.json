@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 86,
-  "published": 86,
+  "processed": 87,
+  "published": 87,
   "drafts": 0,
-  "pending": {
-    "slug": "digital-content-governance-for-growing-brands",
-    "title": "Mastering Digital Content Governance for Growing US Brands",
-    "keyword": "digital content governance",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "d4a622fe-6d37-4d64-ab99-060a7aafb2f6",
     "slot": "2026-12-25T09:30",
     "target": 20,
-    "done": 6
+    "done": 7
   },
-  "updated": "2026-12-25T23:36:38.865Z",
+  "updated": "2026-12-25T23:36:42.690Z",
   "lastSlot": "2026-12-25T09:30",
   "rejectedTopics": [
     {
