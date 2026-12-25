@@ -4,14 +4,19 @@
   "processed": 83,
   "published": 83,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "optimizing-website-site-map-architectures",
+    "title": "Optimizing Website Site Map Architectures for US Growth",
+    "keyword": "optimizing website site map architectures",
+    "status": "published"
+  },
   "activeRun": {
     "id": "d4a622fe-6d37-4d64-ab99-060a7aafb2f6",
     "slot": "2026-12-25T09:30",
     "target": 20,
     "done": 3
   },
-  "updated": "2026-12-25T23:34:43.526Z",
+  "updated": "2026-12-25T23:35:15.825Z",
   "lastSlot": "2026-12-25T09:30",
   "rejectedTopics": [
     {
