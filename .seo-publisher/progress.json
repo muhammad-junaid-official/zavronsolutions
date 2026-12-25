@@ -4,14 +4,19 @@
   "processed": 89,
   "published": 89,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "website-feature-documentation-for-scalable-teams",
+    "title": "Website Feature Documentation for Scalable US Teams",
+    "keyword": "website feature documentation",
+    "status": "published"
+  },
   "activeRun": {
     "id": "d4a622fe-6d37-4d64-ab99-060a7aafb2f6",
     "slot": "2026-12-25T09:30",
     "target": 20,
     "done": 9
   },
-  "updated": "2026-12-25T23:38:55.743Z",
+  "updated": "2026-12-25T23:39:26.035Z",
   "lastSlot": "2026-12-25T09:30",
   "rejectedTopics": [
     {
