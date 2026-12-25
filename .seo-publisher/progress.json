@@ -11,7 +11,7 @@
     "target": 20,
     "done": 17
   },
-  "updated": "2026-12-25T23:49:38.575Z",
+  "updated": "2026-12-25T23:50:09.455Z",
   "lastSlot": "2026-12-25T09:30",
   "rejectedTopics": [
     {
@@ -333,6 +333,13 @@
       "keyword": "digital brand asset management",
       "slug": "digital-brand-asset-management-for-us-brands",
       "title": "Digital Brand Asset Management Systems for US Brands",
+      "status": "rejected",
+      "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
+    },
+    {
+      "keyword": "digital asset governance systems",
+      "slug": "digital-asset-governance-systems",
+      "title": "Digital Asset Governance Systems for Scaling US Brands",
       "status": "rejected",
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     }
