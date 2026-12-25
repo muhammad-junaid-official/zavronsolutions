@@ -4,14 +4,19 @@
   "processed": 72,
   "published": 72,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "accessible-web-component-design-strategy",
+    "title": "Accessible Web Component Design for US Digital Growth",
+    "keyword": "accessible web component design",
+    "status": "published"
+  },
   "activeRun": {
     "id": "4dbf3f85-36b9-464f-9e3c-0c5924b520ef",
     "slot": "2026-12-24T09:30",
     "target": 20,
     "done": 12
   },
-  "updated": "2026-12-25T20:19:27.571Z",
+  "updated": "2026-12-25T20:19:47.190Z",
   "lastSlot": "2026-12-24T09:30",
   "rejectedTopics": [
     {
