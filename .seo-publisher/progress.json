@@ -4,14 +4,19 @@
   "processed": 90,
   "published": 90,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "scalable-digital-systems-architecture-guide",
+    "title": "Scalable Digital Systems Architecture for Enterprise Growth",
+    "keyword": "scalable digital systems architecture",
+    "status": "published"
+  },
   "activeRun": {
     "id": "d4a622fe-6d37-4d64-ab99-060a7aafb2f6",
     "slot": "2026-12-25T09:30",
     "target": 20,
     "done": 10
   },
-  "updated": "2026-12-25T23:39:29.972Z",
+  "updated": "2026-12-25T23:39:48.818Z",
   "lastSlot": "2026-12-25T09:30",
   "rejectedTopics": [
     {
