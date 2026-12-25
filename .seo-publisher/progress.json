@@ -11,7 +11,7 @@
     "target": 20,
     "done": 7
   },
-  "updated": "2026-12-25T01:41:06.056Z",
+  "updated": "2026-12-25T01:46:42.781Z",
   "lastSlot": "2026-12-24T09:30",
   "rejectedTopics": [
     {
@@ -230,6 +230,13 @@
       "title": "Mastering Digital Inclusive Design Audits for US Sites",
       "status": "rejected",
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
+    },
+    {
+      "keyword": "inclusive web UX strategies",
+      "slug": "inclusive-web-ux-strategies-for-2027",
+      "title": "Inclusive Web UX Strategies for 2027 US Digital Growth",
+      "status": "rejected",
+      "reason": "Factual review required"
     }
   ],
   "lastDeferred": null
