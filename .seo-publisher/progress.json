@@ -11,7 +11,7 @@
     "target": 20,
     "done": 16
   },
-  "updated": "2026-12-25T23:47:51.084Z",
+  "updated": "2026-12-25T23:48:26.356Z",
   "lastSlot": "2026-12-25T09:30",
   "rejectedTopics": [
     {
@@ -328,6 +328,13 @@
       "title": "Website Governance Models for US Businesses in 2027",
       "status": "rejected",
       "reason": "Factual review required"
+    },
+    {
+      "keyword": "digital brand asset management",
+      "slug": "scalable-digital-brand-asset-management",
+      "title": "Scalable Digital Brand Asset Management for US Businesses",
+      "status": "rejected",
+      "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     }
   ],
   "lastDeferred": null
