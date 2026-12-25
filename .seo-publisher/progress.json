@@ -11,7 +11,7 @@
     "target": 20,
     "done": 11
   },
-  "updated": "2026-12-25T23:39:52.678Z",
+  "updated": "2026-12-25T23:40:21.566Z",
   "lastSlot": "2026-12-25T09:30",
   "rejectedTopics": [
     {
@@ -293,6 +293,13 @@
       "title": "Business Website Performance Audits: A 2027 Strategy Guide",
       "status": "rejected",
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
+    },
+    {
+      "keyword": "website scalability audits",
+      "slug": "website-scalability-audits-for-rapid-growth",
+      "title": "Website Scalability Audits for Rapid Growth Businesses",
+      "status": "rejected",
+      "reason": "Factual review required"
     }
   ],
   "lastDeferred": null
