@@ -188,7 +188,8 @@
   ],
   "functions": {
     "api/**/*.js": {
-      "maxDuration": 60
+      "maxDuration": 60,
+      "includeFiles": "dist/{static-sitemap.xml,_tpl/article.html,_data/static-posts.json}"
     }
   },
   "rewrites": [
