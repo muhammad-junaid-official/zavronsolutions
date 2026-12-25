@@ -1,11 +1,47 @@
 {
   "owner": "github-seo-auto-publisher-v1",
-  "checkedAt": "2026-12-24T23:51:18.667Z",
-  "eligible": 188,
-  "processed": 6,
+  "checkedAt": "2026-12-25T03:26:37.060Z",
+  "eligible": 189,
+  "processed": 2,
   "pending": 9,
   "missingSecrets": 0,
   "rows": [
+    {
+      "slug": "inclusive-web-design-audits-for-growth",
+      "title": "Inclusive Web Design Audits: A Guide for US Business Growth",
+      "date": "2026-12-25T01:41:05.998Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/inclusive-web-design-audits-for-growth.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140522599461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-25T03:26:33.967Z"
+    },
+    {
+      "slug": "digital-governance-frameworks-for-enterprise-growth",
+      "title": "Digital Governance Frameworks for Enterprise Web Growth",
+      "date": "2026-12-24T23:42:20.592Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/digital-governance-frameworks-for-enterprise-growth.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140490043461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-25T03:26:01.631Z"
+    },
     {
       "slug": "website-user-retention-tactics-for-service-businesses",
       "title": "Website User Retention Tactics for US Service Businesses",
@@ -41,24 +77,6 @@
         }
       },
       "updatedAt": "2026-12-24T23:50:40.119Z"
-    },
-    {
-      "slug": "digital-governance-frameworks-for-enterprise-growth",
-      "title": "Digital Governance Frameworks for Enterprise Web Growth",
-      "date": "2026-12-24T23:42:20.592Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/digital-governance-frameworks-for-enterprise-growth.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140490043461835"
-        },
-        "instagram-direct": {
-          "status": "image-hold",
-          "url": "",
-          "note": "Instagram JPEG preparation or public delivery failed before posting."
-        }
-      },
-      "updatedAt": "2026-12-24T23:50:06.216Z"
     },
     {
       "slug": "digital-infrastructure-audits-for-sustainable-growth",
@@ -707,24 +725,6 @@
         }
       },
       "updatedAt": "2026-12-24T00:08:00.240Z"
-    },
-    {
-      "slug": "best-wordpress-hosting-for-business-websites",
-      "title": "Choosing the Best WordPress Hosting for Business Websites in 2026",
-      "date": "2026-12-23T15:36:22.921Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/best-wordpress-hosting-for-business-websites.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140222677461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-24T00:07:25.900Z"
     }
   ]
 }
