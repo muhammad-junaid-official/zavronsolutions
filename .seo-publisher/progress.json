@@ -4,14 +4,19 @@
   "processed": 70,
   "published": 70,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "digital-performance-metrics-2027-strategy-guide",
+    "title": "Digital Performance Metrics: A 2027 Strategy Guide",
+    "keyword": "digital performance metrics",
+    "status": "published"
+  },
   "activeRun": {
     "id": "4dbf3f85-36b9-464f-9e3c-0c5924b520ef",
     "slot": "2026-12-24T09:30",
     "target": 20,
     "done": 10
   },
-  "updated": "2026-12-25T20:13:12.280Z",
+  "updated": "2026-12-25T20:13:39.467Z",
   "lastSlot": "2026-12-24T09:30",
   "rejectedTopics": [
     {
