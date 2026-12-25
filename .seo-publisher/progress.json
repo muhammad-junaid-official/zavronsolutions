@@ -11,7 +11,7 @@
     "target": 20,
     "done": 8
   },
-  "updated": "2026-12-25T23:37:17.972Z",
+  "updated": "2026-12-25T23:37:38.068Z",
   "lastSlot": "2026-12-25T09:30",
   "rejectedTopics": [
     {
@@ -286,6 +286,13 @@
       "title": "Managing Website Technical Debt for Long-Term Growth",
       "status": "rejected",
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
+    },
+    {
+      "keyword": "business website performance audits",
+      "slug": "business-website-performance-audits-2027-guide",
+      "title": "Business Website Performance Audits: A 2027 Strategy Guide",
+      "status": "rejected",
+      "reason": "Factual review required"
     }
   ],
   "lastDeferred": null
