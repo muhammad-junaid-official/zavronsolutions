@@ -4,14 +4,19 @@
   "processed": 66,
   "published": 66,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "inclusive-web-design-audits-for-growth",
+    "title": "Inclusive Web Design Audits: A Guide for US Business Growth",
+    "keyword": "inclusive web design audits",
+    "status": "published"
+  },
   "activeRun": {
     "id": "4dbf3f85-36b9-464f-9e3c-0c5924b520ef",
     "slot": "2026-12-24T09:30",
     "target": 20,
     "done": 6
   },
-  "updated": "2026-12-25T01:40:31.385Z",
+  "updated": "2026-12-25T01:41:01.288Z",
   "lastSlot": "2026-12-24T09:30",
   "rejectedTopics": [
     {
