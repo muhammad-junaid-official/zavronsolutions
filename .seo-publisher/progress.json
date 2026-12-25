@@ -11,7 +11,7 @@
     "target": 20,
     "done": 7
   },
-  "updated": "2026-12-25T01:49:45.881Z",
+  "updated": "2026-12-25T01:50:21.938Z",
   "lastSlot": "2026-12-24T09:30",
   "rejectedTopics": [
     {
@@ -233,8 +233,8 @@
     },
     {
       "keyword": "inclusive web UX strategies",
-      "slug": "inclusive-web-ux-strategies-for-2027",
-      "title": "Inclusive Web UX Strategies for 2027 US Digital Growth",
+      "slug": "inclusive-web-ux-strategies-2027-guide",
+      "title": "Inclusive Web UX Strategies: A 2027 Guide for US Brands",
       "status": "rejected",
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     }
