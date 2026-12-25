@@ -4,14 +4,19 @@
   "processed": 67,
   "published": 67,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "inclusive-digital-accessibility-testing-2027-guide",
+    "title": "Inclusive Digital Accessibility Testing: A 2027 Guide",
+    "keyword": "inclusive digital accessibility testing",
+    "status": "published"
+  },
   "activeRun": {
     "id": "4dbf3f85-36b9-464f-9e3c-0c5924b520ef",
     "slot": "2026-12-24T09:30",
     "target": 20,
     "done": 7
   },
-  "updated": "2026-12-25T20:08:45.299Z",
+  "updated": "2026-12-25T20:09:06.925Z",
   "lastSlot": "2026-12-24T09:30",
   "rejectedTopics": [
     {
