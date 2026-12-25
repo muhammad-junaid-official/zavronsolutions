@@ -4,14 +4,19 @@
   "processed": 84,
   "published": 84,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "scaling-web-operations-with-custom-api-integrations",
+    "title": "Scaling Web Operations with Custom API Integrations",
+    "keyword": "custom API integrations",
+    "status": "published"
+  },
   "activeRun": {
     "id": "d4a622fe-6d37-4d64-ab99-060a7aafb2f6",
     "slot": "2026-12-25T09:30",
     "target": 20,
     "done": 4
   },
-  "updated": "2026-12-25T23:35:19.838Z",
+  "updated": "2026-12-25T23:35:38.976Z",
   "lastSlot": "2026-12-25T09:30",
   "rejectedTopics": [
     {
