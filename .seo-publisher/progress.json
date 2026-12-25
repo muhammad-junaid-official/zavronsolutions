@@ -4,14 +4,19 @@
   "processed": 82,
   "published": 82,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "website-technical-debt-management",
+    "title": "Website Technical Debt Management: A Strategic 2027 Guide",
+    "keyword": "website technical debt management",
+    "status": "published"
+  },
   "activeRun": {
     "id": "d4a622fe-6d37-4d64-ab99-060a7aafb2f6",
     "slot": "2026-12-25T09:30",
     "target": 20,
     "done": 2
   },
-  "updated": "2026-12-25T23:32:35.839Z",
+  "updated": "2026-12-25T23:32:56.708Z",
   "lastSlot": "2026-12-25T09:30",
   "rejectedTopics": [
     {
