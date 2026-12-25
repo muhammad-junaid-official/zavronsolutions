@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 88,
-  "published": 88,
+  "processed": 89,
+  "published": 89,
   "drafts": 0,
-  "pending": {
-    "slug": "website-load-speed-benchmarking-guide",
-    "title": "Website Load Speed Benchmarking for US Growth Businesses",
-    "keyword": "website load speed benchmarking",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "d4a622fe-6d37-4d64-ab99-060a7aafb2f6",
     "slot": "2026-12-25T09:30",
     "target": 20,
-    "done": 8
+    "done": 9
   },
-  "updated": "2026-12-25T23:38:51.771Z",
+  "updated": "2026-12-25T23:38:55.743Z",
   "lastSlot": "2026-12-25T09:30",
   "rejectedTopics": [
     {
