@@ -4,14 +4,19 @@
   "processed": 69,
   "published": 69,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "universal-web-content-accessibility-standards-2027",
+    "title": "Universal Web Content Accessibility: 2027 Standards Guide",
+    "keyword": "universal web content accessibility",
+    "status": "published"
+  },
   "activeRun": {
     "id": "4dbf3f85-36b9-464f-9e3c-0c5924b520ef",
     "slot": "2026-12-24T09:30",
     "target": 20,
     "done": 9
   },
-  "updated": "2026-12-25T20:12:38.178Z",
+  "updated": "2026-12-25T20:13:07.881Z",
   "lastSlot": "2026-12-24T09:30",
   "rejectedTopics": [
     {
