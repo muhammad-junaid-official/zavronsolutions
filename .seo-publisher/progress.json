@@ -11,7 +11,7 @@
     "target": 20,
     "done": 3
   },
-  "updated": "2026-12-25T23:33:00.536Z",
+  "updated": "2026-12-25T23:33:31.936Z",
   "lastSlot": "2026-12-25T09:30",
   "rejectedTopics": [
     {
@@ -277,6 +277,13 @@
       "keyword": "continuous website evolution",
       "slug": "continuous-website-evolution-strategy-us-business",
       "title": "Continuous Website Evolution Strategy for US Business Growth",
+      "status": "rejected",
+      "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
+    },
+    {
+      "keyword": "website technical debt management",
+      "slug": "website-technical-debt-management",
+      "title": "Website Technical Debt Management for US Digital Growth",
       "status": "rejected",
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     }
