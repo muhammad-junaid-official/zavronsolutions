@@ -16,20 +16,6 @@ export function trackGa4Event(eventName, parameters = {}) {
   return true;
 }
 
-export function trackFormStart(formElement, formName) {
-  if (!formElement) return;
-
-  let tracked = false;
-  const markStarted = () => {
-    if (tracked) return;
-    tracked = true;
-    trackGa4Event('form_start', { form_name: formName });
-  };
-
-  formElement.addEventListener('focusin', markStarted, { once: true });
-  formElement.addEventListener('change', markStarted, { once: true });
-}
-
 export function initContactLinkTracking() {
   document.addEventListener('click', (event) => {
     const anchor = event.target instanceof Element ? event.target.closest('a[href]') : null;
