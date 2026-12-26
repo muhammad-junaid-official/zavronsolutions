@@ -11,7 +11,7 @@
     "target": 20,
     "done": 17
   },
-  "updated": "2026-12-26T01:33:56.327Z",
+  "updated": "2026-12-26T01:34:35.425Z",
   "lastSlot": "2026-12-25T09:30",
   "rejectedTopics": [
     {
@@ -339,7 +339,7 @@
     {
       "keyword": "digital asset governance systems",
       "slug": "digital-asset-governance-systems-scaling-guide",
-      "title": "Scalable Digital Asset Governance Systems for US Brands",
+      "title": "Scaling Digital Asset Governance Systems for US Brands",
       "status": "rejected",
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     }
