@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 97,
-  "published": 97,
+  "processed": 98,
+  "published": 98,
   "drafts": 0,
-  "pending": {
-    "slug": "website-feature-documentation-standards",
-    "title": "Website Feature Documentation Standards for US Teams 2027",
-    "keyword": "website feature documentation standards",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "d4a622fe-6d37-4d64-ab99-060a7aafb2f6",
     "slot": "2026-12-25T09:30",
     "target": 20,
-    "done": 17
+    "done": 18
   },
-  "updated": "2026-12-26T19:01:36.757Z",
+  "updated": "2026-12-26T19:01:41.632Z",
   "lastSlot": "2026-12-25T09:30",
   "rejectedTopics": [
     {
@@ -349,8 +344,5 @@
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     }
   ],
-  "lastDeferred": {
-    "reason": "Gemini quota or rate limit reached (HTTP 429). Unfinished articles retained; retry at the next recovery slot.",
-    "at": "2026-12-26T03:17:12.536Z"
-  }
+  "lastDeferred": null
 }
