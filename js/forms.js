@@ -1,3 +1,5 @@
+import { trackGa4Event, trackFormStart } from './analytics.js';
+
 /**
  * ZAVRON SOLUTIONS — FORM VALIDATION & NOTIFICATION SYSTEM
  * Handles Contact Form, Newsletter Subscriptions & Direct Inquiry Dispatches
@@ -55,6 +57,7 @@ function initContactForms() {
   
   contactForms.forEach(contactForm => {
     let isSubmitting = false;
+    trackFormStart(contactForm, 'contact_form');
 
     contactForm.addEventListener('submit', async (e) => {
       e.preventDefault();
@@ -167,6 +170,13 @@ function initContactForms() {
         return;
       }
 
+      // Record a lead only after the backend confirms it was accepted. Never send PII to GA4.
+      trackGa4Event('generate_lead', {
+        form_name: 'contact_form',
+        service_type: userService,
+        source_page: window.location.pathname
+      });
+
       // Success: Save in local leads cache for admin dashboard, reset form, and display confirmation
       try {
         const stored = JSON.parse(localStorage.getItem('zavron_leads') || '[]');
@@ -203,6 +213,7 @@ function initNewsletterForms() {
   const newsletterForms = document.querySelectorAll('form.newsletter-form');
   newsletterForms.forEach(form => {
     let isSubmitting = false;
+    trackFormStart(form, 'newsletter_form');
 
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
@@ -241,6 +252,7 @@ function initNewsletterForms() {
         const saved = await fbRes.json().catch(() => ({}));
 
         if (fbRes.ok && saved.leadId) {
+          trackGa4Event('sign_up', { method: 'newsletter', form_name: 'newsletter_form' });
           form.reset();
           showToast(`Thank you! You are now subscribed to Zavron Solutions quarterly technical insights.`, 'success');
         } else {
