@@ -11,7 +11,7 @@
     "target": 20,
     "done": 1
   },
-  "updated": "2026-12-26T21:09:02.919Z",
+  "updated": "2026-12-26T21:09:22.010Z",
   "lastSlot": "2026-12-26T09:30",
   "rejectedTopics": [
     {
@@ -363,6 +363,13 @@
       "title": "Scaling Digital Brand Asset Systems for Modern US Growth",
       "status": "rejected",
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
+    },
+    {
+      "keyword": "digital asset version control systems",
+      "slug": "digital-asset-version-control-systems-guide",
+      "title": "Digital Asset Version Control Systems for US Brands",
+      "status": "rejected",
+      "reason": "Factual review required"
     }
   ],
   "lastDeferred": null
