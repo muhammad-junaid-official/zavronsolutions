@@ -1,11 +1,137 @@
 {
   "owner": "github-seo-auto-publisher-v1",
-  "checkedAt": "2026-12-26T09:01:46.090Z",
+  "checkedAt": "2026-12-26T15:39:52.107Z",
   "eligible": 219,
-  "processed": 10,
+  "processed": 7,
   "pending": 9,
   "missingSecrets": 0,
   "rows": [
+    {
+      "slug": "digital-asset-governance-systems-for-us-brands",
+      "title": "Digital Asset Governance Systems for Scaling US Brands",
+      "date": "2026-12-25T23:49:38.536Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/digital-asset-governance-systems-for-us-brands.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140852029461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-26T15:39:49.563Z"
+    },
+    {
+      "slug": "digital-governance-models-web-operations-2027",
+      "title": "Scaling Web Operations with Digital Governance Models 2027",
+      "date": "2026-12-25T23:47:51.046Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/digital-governance-models-web-operations-2027.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140851705461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-26T15:39:25.158Z"
+    },
+    {
+      "slug": "digital-brand-asset-management-systems-for-us-businesses",
+      "title": "Digital Brand Asset Management Systems for US Businesses",
+      "date": "2026-12-25T23:47:11.987Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/digital-brand-asset-management-systems-for-us-businesses.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140851447461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-26T15:39:00.614Z"
+    },
+    {
+      "slug": "website-infrastructure-scalability-audits",
+      "title": "Website Infrastructure Scalability Audits for US Brands",
+      "date": "2026-12-25T23:41:54.670Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/website-infrastructure-scalability-audits.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140851021461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-26T15:38:36.305Z"
+    },
+    {
+      "slug": "website-architecture-audits-for-modern-scalability",
+      "title": "Website Architecture Audits for Modern Scalability",
+      "date": "2026-12-25T23:41:32.346Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/website-architecture-audits-for-modern-scalability.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140850661461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-26T15:38:09.512Z"
+    },
+    {
+      "slug": "website-architecture-redundancy-uptime",
+      "title": "Website Architecture Redundancy: Ensuring Uptime for Growth",
+      "date": "2026-12-25T23:40:45.615Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/website-architecture-redundancy-uptime.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140850325461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-26T15:37:37.813Z"
+    },
+    {
+      "slug": "scalable-digital-systems-architecture-guide",
+      "title": "Scalable Digital Systems Architecture for Enterprise Growth",
+      "date": "2026-12-25T23:39:52.634Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/scalable-digital-systems-architecture-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140850127461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-26T15:37:05.529Z"
+    },
     {
       "slug": "website-feature-documentation-for-scalable-teams",
       "title": "Website Feature Documentation for Scalable US Teams",
@@ -599,132 +725,6 @@
         }
       },
       "updatedAt": "2026-12-24T19:41:36.091Z"
-    },
-    {
-      "slug": "portfolio-project-pages-for-zavron",
-      "title": "Portfolio project pages For Zavron: A Strategic Design Guide",
-      "date": "2026-12-23T20:53:43.143Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/portfolio-project-pages-for-zavron.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140463025461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-24T19:41:00.631Z"
-    },
-    {
-      "slug": "website-case-study-layouts-for-zavron",
-      "title": "Website case study layouts for Zavron: A Strategic Design Guide",
-      "date": "2026-12-23T20:53:25.249Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/website-case-study-layouts-for-zavron.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140462773461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-24T19:40:25.556Z"
-    },
-    {
-      "slug": "video-caption-workflows-accessibility-seo",
-      "title": "Video Caption Workflows: Enhancing Accessibility and SEO in 2026",
-      "date": "2026-12-23T20:53:11.447Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/video-caption-workflows-accessibility-seo.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140462581461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-24T19:39:46.629Z"
-    },
-    {
-      "slug": "video-storyboard-planning-strategic-guide",
-      "title": "Video Storyboard Planning: A Strategic Guide for Digital Success",
-      "date": "2026-12-23T20:52:57.046Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/video-storyboard-planning-strategic-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140411587461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-24T13:41:50.275Z"
-    },
-    {
-      "slug": "social-graphic-templates-for-zavron-admin",
-      "title": "Social graphic templates For Zavron admin: A Strategic Guide",
-      "date": "2026-12-23T20:52:40.739Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/social-graphic-templates-for-zavron-admin.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140411395461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-24T13:41:16.890Z"
-    },
-    {
-      "slug": "brand-asset-libraries-strategic-guide",
-      "title": "Brand Asset Libraries: A Guide for Scalable US Brands",
-      "date": "2026-12-23T20:52:25.785Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/brand-asset-libraries-strategic-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140411197461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-24T13:40:42.884Z"
-    },
-    {
-      "slug": "brand-typography-systems-strategic-guide",
-      "title": "Brand Typography Systems: A Strategic Guide for US Brands",
-      "date": "2026-12-23T20:52:11.507Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/brand-typography-systems-strategic-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140410927461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-24T13:40:06.266Z"
     }
   ]
 }
