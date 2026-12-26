@@ -1,11 +1,191 @@
 {
   "owner": "github-seo-auto-publisher-v1",
-  "checkedAt": "2026-12-25T22:12:07.891Z",
-  "eligible": 202,
+  "checkedAt": "2026-12-26T02:27:07.984Z",
+  "eligible": 219,
   "processed": 10,
   "pending": 9,
   "missingSecrets": 0,
   "rows": [
+    {
+      "slug": "strategic-website-refactoring-for-growth",
+      "title": "Strategic Website Refactoring for Scalable Growth in 2027",
+      "date": "2026-12-25T22:08:16.226Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/strategic-website-refactoring-for-growth.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140722747461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-26T02:27:04.668Z"
+    },
+    {
+      "slug": "digital-scalability-frameworks",
+      "title": "Digital Scalability Frameworks: A Guide for US Growth",
+      "date": "2026-12-25T22:07:02.865Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/digital-scalability-frameworks.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140722285461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-26T02:26:31.061Z"
+    },
+    {
+      "slug": "sustainable-website-development-strategy-2027",
+      "title": "Sustainable Website Development: A 2027 Strategy Guide",
+      "date": "2026-12-25T22:04:17.204Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/sustainable-website-development-strategy-2027.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140721649461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-26T02:25:56.915Z"
+    },
+    {
+      "slug": "scaling-enterprise-web-performance-for-growth",
+      "title": "Scaling Enterprise Web Performance for Growth: A Guide",
+      "date": "2026-12-25T20:24:13.404Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/scaling-enterprise-web-performance-for-growth.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140682781461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-26T02:25:22.672Z"
+    },
+    {
+      "slug": "inclusive-web-component-engineering",
+      "title": "Inclusive Web Component Engineering for US Market Growth",
+      "date": "2026-12-25T20:20:10.266Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/inclusive-web-component-engineering.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140682607461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-26T02:24:59.634Z"
+    },
+    {
+      "slug": "accessible-web-component-design-strategy",
+      "title": "Accessible Web Component Design for US Digital Growth",
+      "date": "2026-12-25T20:19:50.286Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/accessible-web-component-design-strategy.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140682481461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-26T02:24:37.888Z"
+    },
+    {
+      "slug": "digital-accessibility-remediation-strategies-2027",
+      "title": "Digital accessibility remediation strategies for US brands",
+      "date": "2026-12-25T20:17:22.300Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/digital-accessibility-remediation-strategies-2027.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140682343461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-26T02:24:14.778Z"
+    },
+    {
+      "slug": "universal-web-content-accessibility-standards-2027",
+      "title": "Universal Web Content Accessibility: 2027 Standards Guide",
+      "date": "2026-12-25T20:13:12.257Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/universal-web-content-accessibility-standards-2027.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140681833461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-26T02:23:51.324Z"
+    },
+    {
+      "slug": "accessible-web-component-development-2027",
+      "title": "Accessible Web Component Development: A 2027 Standards Guide",
+      "date": "2026-12-25T20:12:38.157Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/accessible-web-component-development-2027.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140681587461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-26T02:23:29.119Z"
+    },
+    {
+      "slug": "inclusive-digital-accessibility-testing-2027-guide",
+      "title": "Inclusive Digital Accessibility Testing: A 2027 Guide",
+      "date": "2026-12-25T20:09:12.022Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/inclusive-digital-accessibility-testing-2027-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140681473461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-26T02:23:07.045Z"
+    },
     {
       "slug": "sustainable-website-lifecycle-management",
       "title": "Sustainable Website Lifecycle Management for Growth",
@@ -43,78 +223,6 @@
       "updatedAt": "2026-12-25T22:11:29.209Z"
     },
     {
-      "slug": "scaling-enterprise-web-performance-for-growth",
-      "title": "Scaling Enterprise Web Performance for Growth: A Guide",
-      "date": "2026-12-25T20:24:13.404Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/scaling-enterprise-web-performance-for-growth.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140682781461835"
-        },
-        "instagram-direct": {
-          "status": "image-hold",
-          "url": "",
-          "note": "Instagram JPEG preparation or public delivery failed before posting."
-        }
-      },
-      "updatedAt": "2026-12-25T22:10:59.449Z"
-    },
-    {
-      "slug": "inclusive-web-component-engineering",
-      "title": "Inclusive Web Component Engineering for US Market Growth",
-      "date": "2026-12-25T20:20:10.266Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/inclusive-web-component-engineering.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140682607461835"
-        },
-        "instagram-direct": {
-          "status": "image-hold",
-          "url": "",
-          "note": "Instagram JPEG preparation or public delivery failed before posting."
-        }
-      },
-      "updatedAt": "2026-12-25T22:10:41.753Z"
-    },
-    {
-      "slug": "accessible-web-component-design-strategy",
-      "title": "Accessible Web Component Design for US Digital Growth",
-      "date": "2026-12-25T20:19:50.286Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/accessible-web-component-design-strategy.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140682481461835"
-        },
-        "instagram-direct": {
-          "status": "image-hold",
-          "url": "",
-          "note": "Instagram JPEG preparation or public delivery failed before posting."
-        }
-      },
-      "updatedAt": "2026-12-25T22:10:24.466Z"
-    },
-    {
-      "slug": "digital-accessibility-remediation-strategies-2027",
-      "title": "Digital accessibility remediation strategies for US brands",
-      "date": "2026-12-25T20:17:22.300Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/digital-accessibility-remediation-strategies-2027.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140682343461835"
-        },
-        "instagram-direct": {
-          "status": "image-hold",
-          "url": "",
-          "note": "Instagram JPEG preparation or public delivery failed before posting."
-        }
-      },
-      "updatedAt": "2026-12-25T22:10:06.707Z"
-    },
-    {
       "slug": "digital-performance-metrics-2027-strategy-guide",
       "title": "Digital Performance Metrics: A 2027 Strategy Guide",
       "date": "2026-12-25T20:13:43.453Z",
@@ -131,60 +239,6 @@
         }
       },
       "updatedAt": "2026-12-25T22:09:49.302Z"
-    },
-    {
-      "slug": "universal-web-content-accessibility-standards-2027",
-      "title": "Universal Web Content Accessibility: 2027 Standards Guide",
-      "date": "2026-12-25T20:13:12.257Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/universal-web-content-accessibility-standards-2027.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140681833461835"
-        },
-        "instagram-direct": {
-          "status": "image-hold",
-          "url": "",
-          "note": "Instagram JPEG preparation or public delivery failed before posting."
-        }
-      },
-      "updatedAt": "2026-12-25T22:09:15.020Z"
-    },
-    {
-      "slug": "accessible-web-component-development-2027",
-      "title": "Accessible Web Component Development: A 2027 Standards Guide",
-      "date": "2026-12-25T20:12:38.157Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/accessible-web-component-development-2027.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140681587461835"
-        },
-        "instagram-direct": {
-          "status": "image-hold",
-          "url": "",
-          "note": "Instagram JPEG preparation or public delivery failed before posting."
-        }
-      },
-      "updatedAt": "2026-12-25T22:08:57.596Z"
-    },
-    {
-      "slug": "inclusive-digital-accessibility-testing-2027-guide",
-      "title": "Inclusive Digital Accessibility Testing: A 2027 Guide",
-      "date": "2026-12-25T20:09:12.022Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/inclusive-digital-accessibility-testing-2027-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140681473461835"
-        },
-        "instagram-direct": {
-          "status": "image-hold",
-          "url": "",
-          "note": "Instagram JPEG preparation or public delivery failed before posting."
-        }
-      },
-      "updatedAt": "2026-12-25T22:08:36.258Z"
     },
     {
       "slug": "inclusive-web-design-audits-for-growth",
@@ -671,60 +725,6 @@
         }
       },
       "updatedAt": "2026-12-24T05:57:40.575Z"
-    },
-    {
-      "slug": "checkout-form-design-conversion-optimization",
-      "title": "Checkout form design: Strategies for Better Conversion Rates",
-      "date": "2026-12-23T16:12:44.411Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/checkout-form-design-conversion-optimization.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140312395461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-24T05:57:08.951Z"
-    },
-    {
-      "slug": "ecommerce-shipping-summaries",
-      "title": "Ecommerce Shipping Summaries: Boosting Trust and Sales",
-      "date": "2026-12-23T16:12:26.305Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/ecommerce-shipping-summaries.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140312173461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-24T05:56:40.908Z"
-    },
-    {
-      "slug": "product-availability-messaging-ecommerce-ux",
-      "title": "Product Availability Messaging for Higher Conversion Rates",
-      "date": "2026-12-23T16:11:59.967Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/product-availability-messaging-ecommerce-ux.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140312053461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-24T05:56:09.545Z"
     }
   ]
 }
