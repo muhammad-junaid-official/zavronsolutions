@@ -1,11 +1,191 @@
 {
   "owner": "github-seo-auto-publisher-v1",
-  "checkedAt": "2026-12-26T02:27:07.984Z",
+  "checkedAt": "2026-12-26T09:01:46.090Z",
   "eligible": 219,
   "processed": 10,
   "pending": 9,
   "missingSecrets": 0,
   "rows": [
+    {
+      "slug": "website-feature-documentation-for-scalable-teams",
+      "title": "Website Feature Documentation for Scalable US Teams",
+      "date": "2026-12-25T23:39:29.937Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/website-feature-documentation-for-scalable-teams.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140774983461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-26T09:01:43.583Z"
+    },
+    {
+      "slug": "website-load-speed-benchmarking-guide",
+      "title": "Website Load Speed Benchmarking for US Growth Businesses",
+      "date": "2026-12-25T23:38:55.709Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/website-load-speed-benchmarking-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140774791461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-26T09:01:15.512Z"
+    },
+    {
+      "slug": "modular-web-architecture-strategies-for-growth",
+      "title": "Scaling Business with Modular Web Architecture Strategies",
+      "date": "2026-12-25T23:37:17.939Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/modular-web-architecture-strategies-for-growth.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140774467461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-26T09:00:47.488Z"
+    },
+    {
+      "slug": "digital-content-governance-for-growing-brands",
+      "title": "Mastering Digital Content Governance for Growing US Brands",
+      "date": "2026-12-25T23:36:42.591Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/digital-content-governance-for-growing-brands.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140774251461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-26T09:00:20.620Z"
+    },
+    {
+      "slug": "optimizing-website-deployment-workflows",
+      "title": "Optimizing Website Deployment Workflows for US Brands 2027",
+      "date": "2026-12-25T23:36:09.648Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/optimizing-website-deployment-workflows.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140774065461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-26T08:59:52.882Z"
+    },
+    {
+      "slug": "scaling-web-operations-with-custom-api-integrations",
+      "title": "Scaling Web Operations with Custom API Integrations",
+      "date": "2026-12-25T23:35:42.973Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/scaling-web-operations-with-custom-api-integrations.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140773855461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-26T08:59:23.081Z"
+    },
+    {
+      "slug": "optimizing-website-site-map-architectures",
+      "title": "Optimizing Website Site Map Architectures for US Growth",
+      "date": "2026-12-25T23:35:19.799Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/optimizing-website-site-map-architectures.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140773591461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-26T08:58:57.792Z"
+    },
+    {
+      "slug": "website-technical-debt-management",
+      "title": "Website Technical Debt Management: A Strategic 2027 Guide",
+      "date": "2026-12-25T23:33:00.500Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/website-technical-debt-management.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140773483461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-26T08:58:31.474Z"
+    },
+    {
+      "slug": "website-technical-debt-remediation",
+      "title": "Website Technical Debt Remediation: A Guide for US Growth",
+      "date": "2026-12-25T23:32:35.801Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/website-technical-debt-remediation.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140773297461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-26T08:58:04.705Z"
+    },
+    {
+      "slug": "website-agility-frameworks",
+      "title": "Website Agility Frameworks for Long-Term Digital Success",
+      "date": "2026-12-25T23:30:40.778Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/website-agility-frameworks.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140773105461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-26T08:57:37.256Z"
+    },
     {
       "slug": "strategic-website-refactoring-for-growth",
       "title": "Strategic Website Refactoring for Scalable Growth in 2027",
@@ -545,186 +725,6 @@
         }
       },
       "updatedAt": "2026-12-24T13:40:06.266Z"
-    },
-    {
-      "slug": "wordpress-user-roles-guide",
-      "title": "Mastering WordPress User Roles for Secure Site Access",
-      "date": "2026-12-23T20:51:39.587Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/wordpress-user-roles-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140410687461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-24T13:39:33.080Z"
-    },
-    {
-      "slug": "wordpress-plugin-inventory-management",
-      "title": "Managing Your WordPress Plugin Inventory for Performance and SEO",
-      "date": "2026-12-23T20:13:53.575Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/wordpress-plugin-inventory-management.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140410507461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-24T13:38:59.800Z"
-    },
-    {
-      "slug": "wordpress-staging-validation-guide",
-      "title": "WordPress Staging Validation: A Guide for US Web Developers",
-      "date": "2026-12-23T20:13:37.900Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/wordpress-staging-validation-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140410225461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-24T13:38:27.767Z"
-    },
-    {
-      "slug": "wordpress-template-parts-guide",
-      "title": "WordPress Template Parts: Enhancing Site Architecture",
-      "date": "2026-12-23T20:13:23.733Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/wordpress-template-parts-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140410051461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-24T13:37:51.860Z"
-    },
-    {
-      "slug": "wordpress-media-organization-performance-guide",
-      "title": "WordPress Media Organization: Essential Tips for Performance",
-      "date": "2026-12-23T20:13:09.215Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/wordpress-media-organization-performance-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140409841461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-24T13:37:16.888Z"
-    },
-    {
-      "slug": "mastering-wordpress-block-patterns",
-      "title": "Mastering WordPress Block Patterns for Custom Web Development",
-      "date": "2026-12-23T20:12:43.167Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/mastering-wordpress-block-patterns.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140409559461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-24T13:36:41.162Z"
-    },
-    {
-      "slug": "woocommerce-category-navigation-best-practices",
-      "title": "Optimizing WooCommerce Category Navigation for Growth",
-      "date": "2026-12-23T20:12:16.105Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/woocommerce-category-navigation-best-practices.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140313205461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-24T05:59:07.464Z"
-    },
-    {
-      "slug": "woocommerce-product-attributes-strategic-guide",
-      "title": "Mastering WooCommerce Product Attributes: A Strategic Guide",
-      "date": "2026-12-23T20:11:59.635Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/woocommerce-product-attributes-strategic-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140312983461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-24T05:58:37.611Z"
-    },
-    {
-      "slug": "ecommerce-email-templates-for-zavron-admin",
-      "title": "Optimizing Ecommerce Email Templates For Zavron Admin Growth",
-      "date": "2026-12-23T20:11:45.914Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/ecommerce-email-templates-for-zavron-admin.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140312779461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-24T05:58:09.337Z"
-    },
-    {
-      "slug": "cart-summary-design-for-zavron-admin",
-      "title": "Cart Summary Design for Zavron Admin: E-Commerce UX Guide",
-      "date": "2026-12-23T20:11:32.484Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/cart-summary-design-for-zavron-admin.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140312587461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-24T05:57:40.575Z"
     }
   ]
 }
