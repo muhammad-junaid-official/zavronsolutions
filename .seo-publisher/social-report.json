@@ -1,11 +1,65 @@
 {
   "owner": "github-seo-auto-publisher-v1",
-  "checkedAt": "2026-12-26T15:39:52.107Z",
-  "eligible": 219,
-  "processed": 7,
+  "checkedAt": "2026-12-26T19:40:59.291Z",
+  "eligible": 222,
+  "processed": 3,
   "pending": 9,
   "missingSecrets": 0,
   "rows": [
+    {
+      "slug": "website-quality-assurance-plans-for-scaling",
+      "title": "Website Quality Assurance Plans: A Scaling Guide for US Brands",
+      "date": "2026-12-26T19:35:48.525Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/website-quality-assurance-plans-for-scaling.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140888305461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-26T19:40:56.738Z"
+    },
+    {
+      "slug": "automated-content-tagging-systems-growth",
+      "title": "Automated Content Tagging Systems for Digital Asset Growth",
+      "date": "2026-12-26T19:35:14.600Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/automated-content-tagging-systems-growth.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140888143461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-26T19:40:27.233Z"
+    },
+    {
+      "slug": "website-feature-documentation-standards",
+      "title": "Website Feature Documentation Standards for US Teams 2027",
+      "date": "2026-12-26T19:01:41.566Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/website-feature-documentation-standards.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122140887957461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-26T19:39:56.677Z"
+    },
     {
       "slug": "digital-asset-governance-systems-for-us-brands",
       "title": "Digital Asset Governance Systems for Scaling US Brands",
@@ -671,60 +725,6 @@
         }
       },
       "updatedAt": "2026-12-24T23:48:38.288Z"
-    },
-    {
-      "slug": "digital-transformation-roadmaps-business-growth",
-      "title": "Digital Transformation Roadmaps for US Business Growth",
-      "date": "2026-12-23T20:55:27.697Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/digital-transformation-roadmaps-business-growth.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140463643461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-24T19:42:50.474Z"
-    },
-    {
-      "slug": "content-quality-checklists-strategic-guide",
-      "title": "Content Quality Checklists: A Strategic Guide for US Brands",
-      "date": "2026-12-23T20:54:28.862Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/content-quality-checklists-strategic-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140463463461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-24T19:42:13.068Z"
-    },
-    {
-      "slug": "understanding-website-content-ownership-guide",
-      "title": "Understanding Website Content Ownership: A Guide for Businesses",
-      "date": "2026-12-23T20:53:57.610Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/understanding-website-content-ownership-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140463271461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-24T19:41:36.091Z"
     }
   ]
 }
