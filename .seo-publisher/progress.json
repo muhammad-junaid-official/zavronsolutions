@@ -11,7 +11,7 @@
     "target": 20,
     "done": 1
   },
-  "updated": "2026-12-26T21:06:36.395Z",
+  "updated": "2026-12-26T21:07:10.305Z",
   "lastSlot": "2026-12-26T09:30",
   "rejectedTopics": [
     {
@@ -330,13 +330,6 @@
       "reason": "Factual review required"
     },
     {
-      "keyword": "digital brand asset management",
-      "slug": "digital-brand-asset-management-for-us-brands",
-      "title": "Digital Brand Asset Management Systems for US Brands",
-      "status": "rejected",
-      "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
-    },
-    {
       "keyword": "website feature documentation",
       "slug": "website-feature-documentation-for-scalable-businesses",
       "title": "Website Feature Documentation for Scalable US Businesses",
@@ -347,6 +340,13 @@
       "keyword": "digital asset governance systems",
       "slug": "digital-asset-governance-systems-scaling-growth",
       "title": "Digital Asset Governance Systems for Scaling Business Growth",
+      "status": "rejected",
+      "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
+    },
+    {
+      "keyword": "digital brand asset management",
+      "slug": "digital-brand-asset-management-for-us-brands",
+      "title": "Digital Brand Asset Management Systems for US Brands",
       "status": "rejected",
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     }
