@@ -11,7 +11,7 @@
     "target": 20,
     "done": 18
   },
-  "updated": "2026-12-26T19:08:13.345Z",
+  "updated": "2026-12-26T19:08:52.066Z",
   "lastSlot": "2026-12-25T09:30",
   "rejectedTopics": [
     {
@@ -337,16 +337,16 @@
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     },
     {
-      "keyword": "digital asset governance systems",
-      "slug": "digital-asset-governance-systems-scaling-growth",
-      "title": "Digital Asset Governance Systems: Scaling for Growth",
+      "keyword": "website feature documentation",
+      "slug": "website-feature-documentation-for-scalable-businesses",
+      "title": "Website Feature Documentation for Scalable US Businesses",
       "status": "rejected",
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     },
     {
-      "keyword": "website feature documentation",
-      "slug": "website-feature-documentation-for-scalable-businesses",
-      "title": "Website Feature Documentation for Scalable US Businesses",
+      "keyword": "digital asset governance systems",
+      "slug": "digital-asset-governance-systems-scaling-growth",
+      "title": "Digital Asset Governance Systems: Scaling for Growth",
       "status": "rejected",
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     }
