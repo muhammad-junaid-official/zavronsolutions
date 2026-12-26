@@ -11,7 +11,7 @@
     "target": 20,
     "done": 1
   },
-  "updated": "2026-12-26T21:07:48.757Z",
+  "updated": "2026-12-26T21:08:26.871Z",
   "lastSlot": "2026-12-26T09:30",
   "rejectedTopics": [
     {
@@ -347,6 +347,13 @@
       "keyword": "digital brand asset management",
       "slug": "scalable-digital-brand-asset-management",
       "title": "Scalable Digital Brand Asset Management for US Growth",
+      "status": "rejected",
+      "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
+    },
+    {
+      "keyword": "scalable digital brand asset management",
+      "slug": "scalable-digital-brand-asset-management-framework",
+      "title": "Scalable Digital Brand Asset Management: A Growth Framework",
       "status": "rejected",
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     }
