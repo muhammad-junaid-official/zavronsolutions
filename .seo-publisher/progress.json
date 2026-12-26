@@ -4,14 +4,19 @@
   "processed": 97,
   "published": 97,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "website-feature-documentation-standards",
+    "title": "Website Feature Documentation Standards for US Teams 2027",
+    "keyword": "website feature documentation standards",
+    "status": "published"
+  },
   "activeRun": {
     "id": "d4a622fe-6d37-4d64-ab99-060a7aafb2f6",
     "slot": "2026-12-25T09:30",
     "target": 20,
     "done": 17
   },
-  "updated": "2026-12-26T19:01:08.675Z",
+  "updated": "2026-12-26T19:01:36.757Z",
   "lastSlot": "2026-12-25T09:30",
   "rejectedTopics": [
     {
