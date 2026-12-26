@@ -1,4 +1,4 @@
-import { trackGa4Event, trackFormStart } from './analytics.js';
+import { trackGa4Event } from './analytics.js';
 
 /**
  * ZAVRON SOLUTIONS — FORM VALIDATION & NOTIFICATION SYSTEM
@@ -57,7 +57,6 @@ function initContactForms() {
   
   contactForms.forEach(contactForm => {
     let isSubmitting = false;
-    trackFormStart(contactForm, 'contact_form');
 
     contactForm.addEventListener('submit', async (e) => {
       e.preventDefault();
@@ -213,7 +212,6 @@ function initNewsletterForms() {
   const newsletterForms = document.querySelectorAll('form.newsletter-form');
   newsletterForms.forEach(form => {
     let isSubmitting = false;
-    trackFormStart(form, 'newsletter_form');
 
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
