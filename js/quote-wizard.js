@@ -1,4 +1,4 @@
-import { trackGa4Event, trackFormStart } from './analytics.js';
+import { trackGa4Event } from './analytics.js';
 
 /**
  * ZAVRON SOLUTIONS — 5-STEP INTERACTIVE QUOTE BUILDER
@@ -23,7 +23,6 @@ document.addEventListener('DOMContentLoaded', () => {
 function initQuoteWizard() {
   const wizardContainer = document.getElementById('quoteWizard');
   if (!wizardContainer) return;
-  trackFormStart(wizardContainer, 'quote_wizard');
 
   let currentStep = 1;
   const totalSteps = 5;
@@ -254,6 +253,7 @@ function initQuoteWizard() {
 
       if (validateCurrentStep()) {
         if (currentStep < totalSteps) {
+          trackGa4Event('quote_step_complete', { step_number: currentStep });
           currentStep++;
           updateUI(false);
         }
