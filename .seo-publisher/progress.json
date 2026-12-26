@@ -11,7 +11,7 @@
     "target": 20,
     "done": 2
   },
-  "updated": "2026-12-26T21:16:20.412Z",
+  "updated": "2026-12-26T21:16:53.152Z",
   "lastSlot": "2026-12-26T09:30",
   "rejectedTopics": [
     {
@@ -373,7 +373,7 @@
     },
     {
       "keyword": "digital asset metadata standards",
-      "slug": "digital-asset-metadata-standards-guide",
+      "slug": "digital-asset-metadata-standards-for-scalable-us-brands",
       "title": "Digital Asset Metadata Standards for Scalable US Brands",
       "status": "rejected",
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
