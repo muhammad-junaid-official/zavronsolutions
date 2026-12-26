@@ -4,14 +4,19 @@
   "processed": 99,
   "published": 99,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "website-quality-assurance-plans-for-scaling",
+    "title": "Website Quality Assurance Plans: A Scaling Guide for US Brands",
+    "keyword": "website quality assurance plans",
+    "status": "published"
+  },
   "activeRun": {
     "id": "d4a622fe-6d37-4d64-ab99-060a7aafb2f6",
     "slot": "2026-12-25T09:30",
     "target": 20,
     "done": 19
   },
-  "updated": "2026-12-26T19:35:14.633Z",
+  "updated": "2026-12-26T19:35:44.529Z",
   "lastSlot": "2026-12-25T09:30",
   "rejectedTopics": [
     {
