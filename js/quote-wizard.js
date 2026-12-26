@@ -1,3 +1,5 @@
+import { trackGa4Event } from './analytics.js';
+
 /**
  * ZAVRON SOLUTIONS — 5-STEP INTERACTIVE QUOTE BUILDER
  * Robust Lead Capture Engine with Step Validation, Duplicate Protection,
@@ -251,6 +253,7 @@ function initQuoteWizard() {
 
       if (validateCurrentStep()) {
         if (currentStep < totalSteps) {
+          trackGa4Event('quote_step_complete', { step_number: currentStep });
           currentStep++;
           updateUI(false);
         }
@@ -389,6 +392,14 @@ function initQuoteWizard() {
         );
         return;
       }
+
+      // Record a lead only after the backend confirms acceptance. Never send PII to GA4.
+      trackGa4Event('generate_lead', {
+        form_name: 'quote_wizard',
+        service_type: selectedServices.join(', ') || 'Custom Digital Architecture',
+        budget_range: selectedBudget,
+        project_timeline: timeline
+      });
 
       // Backend accepted: Transition to verified Success Pane
       isSubmitting = false;

@@ -7,6 +7,7 @@
 // Both only send data in production on Vercel; they are no-ops locally.
 import { inject } from '@vercel/analytics';
 import { injectSpeedInsights } from '@vercel/speed-insights';
+import { initContactLinkTracking } from './analytics.js';
 
 inject();
 injectSpeedInsights();
@@ -36,6 +37,7 @@ try {
 
 document.addEventListener('DOMContentLoaded', () => {
   initHeaderScroll();
+  initContactLinkTracking();
   initMobileNav();
   initActiveLinks();
 });
