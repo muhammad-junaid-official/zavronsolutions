@@ -11,7 +11,7 @@
     "target": 20,
     "done": 5
   },
-  "updated": "2026-12-27T02:57:17.842Z",
+  "updated": "2026-12-27T02:57:52.745Z",
   "lastSlot": "2026-12-26T09:30",
   "rejectedTopics": [
     {
@@ -393,16 +393,16 @@
       "reason": "Factual review required"
     },
     {
-      "keyword": "digital asset metadata strategy",
-      "slug": "digital-asset-metadata-strategy-for-us-growth",
-      "title": "Digital Asset Metadata Strategy for US Business Growth",
+      "keyword": "optimizing digital asset visibility",
+      "slug": "optimizing-digital-asset-visibility-for-search-rankings",
+      "title": "Optimizing Digital Asset Visibility for Search Engine Success",
       "status": "rejected",
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     },
     {
-      "keyword": "optimizing digital asset visibility",
-      "slug": "optimizing-digital-asset-visibility-for-search-rankings",
-      "title": "Optimizing Digital Asset Visibility for Search Engine Success",
+      "keyword": "digital asset metadata strategy",
+      "slug": "digital-asset-metadata-strategy-for-us-growth",
+      "title": "Scaling Digital Asset Metadata Strategy for US Business Growth",
       "status": "rejected",
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     }
