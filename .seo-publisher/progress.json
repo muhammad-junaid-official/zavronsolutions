@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 133,
-  "published": 133,
+  "processed": 134,
+  "published": 134,
   "drafts": 0,
-  "pending": {
-    "slug": "local-business-citation-consistency",
-    "title": "Local business citation consistency for US growth",
-    "keyword": "Local business citation consistency",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "61e5522a-9958-4518-8648-75054f2ecca5",
     "slot": "2026-12-27T09:30",
     "target": 20,
-    "done": 13
+    "done": 14
   },
-  "updated": "2026-12-27T16:45:38.204Z",
+  "updated": "2026-12-27T16:45:42.298Z",
   "lastSlot": "2026-12-27T09:30",
   "rejectedTopics": [
     {
