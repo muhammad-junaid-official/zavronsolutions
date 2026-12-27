@@ -11,7 +11,7 @@
     "target": 20,
     "done": 13
   },
-  "updated": "2026-12-27T16:44:55.291Z",
+  "updated": "2026-12-27T16:45:26.585Z",
   "lastSlot": "2026-12-27T09:30",
   "rejectedTopics": [
     {
@@ -447,6 +447,13 @@
       "title": "Website Redesign Stakeholder Interviews: A Strategic Guide",
       "status": "rejected",
       "reason": "Factual review required"
+    },
+    {
+      "keyword": "Content cannibalization audits",
+      "slug": "content-cannibalization-audits",
+      "title": "Content Cannibalization Audits for Better Search Rankings",
+      "status": "rejected",
+      "reason": "SEO checklist below 99"
     }
   ],
   "lastDeferred": null
