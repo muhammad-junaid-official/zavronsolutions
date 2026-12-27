@@ -4,14 +4,19 @@
   "processed": 130,
   "published": 130,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "javascript-loading-strategy-for-peak-performance",
+    "title": "Optimizing JavaScript Loading Strategy for Peak Performance",
+    "keyword": "JavaScript loading strategy",
+    "status": "published"
+  },
   "activeRun": {
     "id": "61e5522a-9958-4518-8648-75054f2ecca5",
     "slot": "2026-12-27T09:30",
     "target": 20,
     "done": 10
   },
-  "updated": "2026-12-27T16:43:56.926Z",
+  "updated": "2026-12-27T16:44:09.205Z",
   "lastSlot": "2026-12-27T09:30",
   "rejectedTopics": [
     {
