@@ -11,7 +11,7 @@
     "target": 20,
     "done": 2
   },
-  "updated": "2026-12-27T02:48:24.879Z",
+  "updated": "2026-12-27T02:48:59.261Z",
   "lastSlot": "2026-12-26T09:30",
   "rejectedTopics": [
     {
@@ -387,10 +387,10 @@
     },
     {
       "keyword": "digital asset metadata strategy",
-      "slug": "digital-asset-metadata-strategy",
+      "slug": "digital-asset-metadata-strategy-for-us-growth",
       "title": "Digital Asset Metadata Strategy for US Business Growth",
       "status": "rejected",
-      "reason": "Factual review required"
+      "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     }
   ],
   "lastDeferred": null
