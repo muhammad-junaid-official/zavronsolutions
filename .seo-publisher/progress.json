@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 125,
-  "published": 125,
+  "processed": 126,
+  "published": 126,
   "drafts": 0,
-  "pending": {
-    "slug": "answer-engine-faq-planning-guide",
-    "title": "Answer engine FAQ planning: A Strategic Guide for US Brands",
-    "keyword": "Answer engine FAQ planning",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "61e5522a-9958-4518-8648-75054f2ecca5",
     "slot": "2026-12-27T09:30",
     "target": 20,
-    "done": 5
+    "done": 6
   },
-  "updated": "2026-12-27T16:42:29.720Z",
+  "updated": "2026-12-27T16:42:34.111Z",
   "lastSlot": "2026-12-27T09:30",
   "rejectedTopics": [
     {
