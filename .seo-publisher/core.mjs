@@ -136,7 +136,7 @@ async function expandArticle(key,cfg,raw,onModel){
  return a;
 }
 export {articleTarget,expandArticle,isArticleRetryable};
-function needsReview(a,cfg){const body=[a.intro,...(a.sections||[]).flatMap(s=>s.paragraphs||[]),...(a.faq||[]).map(f=>f.answer)].join(' ');return a.reviewRequired||/\b\d+(?:\.\d+)?\s*(?:%|percent)\s+(?:of|more|less|fewer|higher|lower|increase|decrease|improvement|reduction)/i.test(body)||/\b(health|medical|medicine|diagnos|surgery|legal|law|tax|financial|investment|loan|safety)\w*\b/i.test(cfg.niche+' '+a.keyword+' '+a.title);}
+function needsReview(a,cfg){const body=[a.intro,...(a.sections||[]).flatMap(s=>s.paragraphs||[]),...(a.faq||[]).map(f=>f.answer)].join(' ');return a.reviewRequired||/\b\d+(?:\.\d+)?\s*(?:%|percent)\s+(?:of|more|less|fewer|higher|lower|increase|decrease|improvement|reduction)/i.test(body)||/\b(health|medical|medicine|diagnos|surgery|legal|law|tax|financial|investment|loan|safety)\w*\b/i.test(a.keyword+' '+a.title);}
 async function gemini(key,model,prompt,test=false,onModel){
  if(!key)throw Error('Gemini API key is not configured.');
  const requested=effectiveGeminiModel(model);
@@ -612,7 +612,10 @@ async function runScheduledCampaign(cfg,conn,expectedConfig,{key,email,password,
   processed++;collisionRetries=0;topicFailures=0;
   await onResult(result);
  }
- return {processed,complete:cfg.scheduleId?scheduleRemaining(cfg,(await readState(conn,cfg.branch)).progress)===0:false};
+ const final=cfg.scheduleId?(await readState(conn,cfg.branch)).progress:null;
+ const complete=cfg.scheduleId?scheduleRemaining(cfg,final)===0:false;
+ const currentDue=trigger?dueScheduleSlot(cfg,now()):'';
+ return {processed,complete,followUp:!!(final&&!complete&&currentDue&&final.lastSlot!==currentDue&&scheduleWindow(cfg,now())==='active')};
 }
 export {runScheduledCampaign};
 

@@ -21,11 +21,11 @@ try{
    }
   }
  });
- if(result.continuation){
-  console.log('Saved batch progress: '+result.remaining+' articles remain.');
+ if(result.continuation||result.followUp){
+  console.log(result.followUp?'Previous batch completed; today’s due batch must start.':'Saved batch progress: '+result.remaining+' articles remain.');
   try{
    if(!process.env.SCHEDULE_DISPATCH_TOKEN)throw Error('Workflow dispatch token not available.');
-   await gh({repository:conn.repository,token:process.env.SCHEDULE_DISPATCH_TOKEN},'/actions/workflows/'+paths.workflowPath.split('/').pop()+'/dispatches','POST',{ref:cfg.branch,inputs:{continuation:result.continuation}});
+   await gh({repository:conn.repository,token:process.env.SCHEDULE_DISPATCH_TOKEN},'/actions/workflows/'+paths.workflowPath.split('/').pop()+'/dispatches','POST',{ref:cfg.branch,inputs:{continuation:result.continuation||""}});
    console.log('Queued continuation workflow.');
   }catch(e){console.warn('Continuation could not be queued. The next scheduled or manual run will resume the saved batch. '+String(e.message).slice(0,200));}
  }else console.log(result.already?'Scheduled slot already completed; recovery trigger skipped.':result.deferred?'Recoverable article failures: unfinished batch will resume at the next scheduled run.':result.complete?'Campaign article limit or end date reached. No further articles will be generated.':result.upcoming?'Campaign start date has not arrived.':result.stopped?'Schedule paused or changed.':'Scheduled run completed: '+result.processed+' articles.');
