@@ -11,7 +11,7 @@
     "target": 20,
     "done": 7
   },
-  "updated": "2026-12-27T02:59:22.406Z",
+  "updated": "2026-12-27T03:00:03.114Z",
   "lastSlot": "2026-12-26T09:30",
   "rejectedTopics": [
     {
@@ -408,10 +408,10 @@
     },
     {
       "keyword": "automated digital asset metadata pipelines",
-      "slug": "automated-digital-asset-metadata-pipelines",
+      "slug": "automated-digital-asset-metadata-pipelines-guide",
       "title": "Automated Digital Asset Metadata Pipelines for 2027 Growth",
       "status": "rejected",
-      "reason": "Factual review required"
+      "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     }
   ],
   "lastDeferred": null
