@@ -11,7 +11,7 @@
     "target": 20,
     "done": 18
   },
-  "updated": "2026-12-27T16:39:16.106Z",
+  "updated": "2026-12-27T16:39:26.077Z",
   "lastSlot": "2026-12-26T09:30",
   "rejectedTopics": [
     {
@@ -431,6 +431,13 @@
       "keyword": "Digital campaign goal setting",
       "slug": "digital-campaign-goal-setting-strategic-guide",
       "title": "Digital Campaign Goal Setting: A Strategic Growth Guide",
+      "status": "rejected",
+      "reason": "Factual review required"
+    },
+    {
+      "keyword": "UX research interview planning",
+      "slug": "ux-research-interview-planning-guide",
+      "title": "UX Research Interview Planning: A Guide for US Growth",
       "status": "rejected",
       "reason": "Factual review required"
     }
