@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 111,
-  "published": 111,
+  "processed": 112,
+  "published": 112,
   "drafts": 0,
-  "pending": {
-    "slug": "web-design-discovery-questions",
-    "title": "Web Design Discovery Questions: A Guide for US Businesses",
-    "keyword": "Web design discovery questions",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "f09c6bd1-bbb0-4b03-9105-d1ce61a684c7",
     "slot": "2026-12-26T09:30",
     "target": 20,
-    "done": 11
+    "done": 12
   },
-  "updated": "2026-12-27T16:37:30.296Z",
+  "updated": "2026-12-27T16:37:34.105Z",
   "lastSlot": "2026-12-26T09:30",
   "rejectedTopics": [
     {
