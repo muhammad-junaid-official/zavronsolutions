@@ -4,14 +4,19 @@
   "processed": 116,
   "published": 116,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "local-business-service-area-pages-strategic-guide",
+    "title": "Local business service area pages: A Strategic Guide for Growth",
+    "keyword": "Local business service area pages",
+    "status": "published"
+  },
   "activeRun": {
     "id": "f09c6bd1-bbb0-4b03-9105-d1ce61a684c7",
     "slot": "2026-12-26T09:30",
     "target": 20,
     "done": 16
   },
-  "updated": "2026-12-27T16:38:38.947Z",
+  "updated": "2026-12-27T16:38:49.370Z",
   "lastSlot": "2026-12-26T09:30",
   "rejectedTopics": [
     {
