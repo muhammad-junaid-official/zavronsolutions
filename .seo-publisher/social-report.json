@@ -1,11 +1,119 @@
 {
   "owner": "github-seo-auto-publisher-v1",
-  "checkedAt": "2026-12-26T23:05:55.112Z",
-  "eligible": 224,
-  "processed": 2,
+  "checkedAt": "2026-12-27T09:20:55.229Z",
+  "eligible": 230,
+  "processed": 6,
   "pending": 9,
   "missingSecrets": 0,
   "rows": [
+    {
+      "slug": "scalable-digital-asset-metadata-management",
+      "title": "Scalable Digital Asset Metadata Management for 2027 Growth",
+      "date": "2026-12-27T03:00:34.519Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/scalable-digital-asset-metadata-management.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122141038437461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-27T09:20:52.674Z"
+    },
+    {
+      "slug": "digital-asset-metadata-governance-for-scaling-brands",
+      "title": "Digital Asset Metadata Governance for Scaling US Brands",
+      "date": "2026-12-27T02:59:22.394Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/digital-asset-metadata-governance-for-scaling-brands.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122141037879461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 400; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-27T09:20:22.793Z"
+    },
+    {
+      "slug": "digital-asset-lifecycle-documentation-guide",
+      "title": "Digital Asset Lifecycle Documentation: A Growth Guide (2027)",
+      "date": "2026-12-27T02:58:25.524Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/digital-asset-lifecycle-documentation-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122141037273461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-27T09:19:56.200Z"
+    },
+    {
+      "slug": "visual-brand-asset-optimization",
+      "title": "Visual Brand Asset Optimization for Search Engine Visibility",
+      "date": "2026-12-27T02:55:36.945Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/visual-brand-asset-optimization.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122141036289461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-27T09:19:23.100Z"
+    },
+    {
+      "slug": "digital-asset-retrieval-workflows",
+      "title": "Optimizing Digital Asset Retrieval Workflows for US Teams",
+      "date": "2026-12-27T02:52:17.254Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/digital-asset-retrieval-workflows.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122141035389461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-27T09:18:49.938Z"
+    },
+    {
+      "slug": "digital-asset-lifecycle-governance-growth-guide",
+      "title": "Digital Asset Lifecycle Governance: A Guide for US Growth",
+      "date": "2026-12-27T02:50:50.940Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/digital-asset-lifecycle-governance-growth-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122141034099461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-27T09:18:19.811Z"
+    },
     {
       "slug": "digital-asset-metadata-standards-for-us-business",
       "title": "Digital Asset Metadata Standards for US Business Growth",
@@ -617,114 +725,6 @@
         }
       },
       "updatedAt": "2026-12-25T22:11:29.209Z"
-    },
-    {
-      "slug": "digital-performance-metrics-2027-strategy-guide",
-      "title": "Digital Performance Metrics: A 2027 Strategy Guide",
-      "date": "2026-12-25T20:13:43.453Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/digital-performance-metrics-2027-strategy-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140681977461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-25T22:09:49.302Z"
-    },
-    {
-      "slug": "inclusive-web-design-audits-for-growth",
-      "title": "Inclusive Web Design Audits: A Guide for US Business Growth",
-      "date": "2026-12-25T01:41:05.998Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/inclusive-web-design-audits-for-growth.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140522599461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-25T03:26:33.967Z"
-    },
-    {
-      "slug": "digital-governance-frameworks-for-enterprise-growth",
-      "title": "Digital Governance Frameworks for Enterprise Web Growth",
-      "date": "2026-12-24T23:42:20.592Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/digital-governance-frameworks-for-enterprise-growth.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140490043461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-25T03:26:01.631Z"
-    },
-    {
-      "slug": "website-user-retention-tactics-for-service-businesses",
-      "title": "Website User Retention Tactics for US Service Businesses",
-      "date": "2026-12-24T23:45:32.200Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/website-user-retention-tactics-for-service-businesses.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140490433461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-24T23:51:15.241Z"
-    },
-    {
-      "slug": "web-accessibility-audits-compliance-guide",
-      "title": "Comprehensive Web Accessibility Audits for US Compliance",
-      "date": "2026-12-24T23:44:14.042Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/web-accessibility-audits-compliance-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140490151461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-24T23:50:40.119Z"
-    },
-    {
-      "slug": "digital-infrastructure-audits-for-sustainable-growth",
-      "title": "Digital Infrastructure Audits for Sustainable US Growth",
-      "date": "2026-12-24T20:15:43.393Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/digital-infrastructure-audits-for-sustainable-growth.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140489827461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-24T23:49:49.001Z"
     }
   ]
 }
