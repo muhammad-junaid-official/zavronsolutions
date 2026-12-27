@@ -4,14 +4,19 @@
   "processed": 125,
   "published": 125,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "answer-engine-faq-planning-guide",
+    "title": "Answer engine FAQ planning: A Strategic Guide for US Brands",
+    "keyword": "Answer engine FAQ planning",
+    "status": "published"
+  },
   "activeRun": {
     "id": "61e5522a-9958-4518-8648-75054f2ecca5",
     "slot": "2026-12-27T09:30",
     "target": 20,
     "done": 5
   },
-  "updated": "2026-12-27T16:42:13.544Z",
+  "updated": "2026-12-27T16:42:29.720Z",
   "lastSlot": "2026-12-27T09:30",
   "rejectedTopics": [
     {
