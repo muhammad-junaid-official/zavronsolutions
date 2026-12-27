@@ -11,7 +11,7 @@
     "target": 20,
     "done": 2
   },
-  "updated": "2026-12-27T02:49:39.218Z",
+  "updated": "2026-12-27T02:50:25.103Z",
   "lastSlot": "2026-12-26T09:30",
   "rejectedTopics": [
     {
@@ -386,18 +386,18 @@
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     },
     {
-      "keyword": "digital asset metadata strategy",
-      "slug": "digital-asset-metadata-strategy-for-us-growth",
-      "title": "Digital Asset Metadata Strategy for US Business Growth",
-      "status": "rejected",
-      "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
-    },
-    {
       "keyword": "digital asset taxonomy design",
       "slug": "digital-asset-taxonomy-design",
       "title": "Digital Asset Taxonomy Design for Scalable US Businesses",
       "status": "rejected",
       "reason": "Factual review required"
+    },
+    {
+      "keyword": "digital asset metadata strategy",
+      "slug": "digital-asset-metadata-strategy-for-us-growth",
+      "title": "Digital Asset Metadata Strategy for US Business Growth",
+      "status": "rejected",
+      "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     }
   ],
   "lastDeferred": null
