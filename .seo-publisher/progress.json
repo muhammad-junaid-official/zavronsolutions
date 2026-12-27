@@ -4,14 +4,19 @@
   "processed": 120,
   "published": 120,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "vite-build-optimization-guide",
+    "title": "Vite Build Optimization for Faster Web Performance in 2027",
+    "keyword": "Vite build optimization",
+    "status": "published"
+  },
   "activeRun": {
     "id": "61e5522a-9958-4518-8648-75054f2ecca5",
     "slot": "2026-12-27T09:30",
     "target": 20,
     "done": 0
   },
-  "updated": "2026-12-27T16:40:50.990Z",
+  "updated": "2026-12-27T16:41:01.837Z",
   "lastSlot": "2026-12-27T09:30",
   "rejectedTopics": [
     {
