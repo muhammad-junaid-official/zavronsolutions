@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 137,
-  "published": 137,
+  "processed": 138,
+  "published": 138,
   "drafts": 0,
-  "pending": {
-    "slug": "campaign-tracking-url-naming-guide",
-    "title": "Campaign Tracking URL Naming: Best Practices for US Brands",
-    "keyword": "Campaign tracking URL naming",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "61e5522a-9958-4518-8648-75054f2ecca5",
     "slot": "2026-12-27T09:30",
     "target": 20,
-    "done": 17
+    "done": 18
   },
-  "updated": "2026-12-27T16:46:47.990Z",
+  "updated": "2026-12-27T16:46:52.035Z",
   "lastSlot": "2026-12-27T09:30",
   "rejectedTopics": [
     {
