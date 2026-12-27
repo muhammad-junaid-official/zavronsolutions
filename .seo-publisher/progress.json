@@ -4,14 +4,19 @@
   "processed": 122,
   "published": 122,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "product-detail-page-structure-growth-guide",
+    "title": "Optimizing Your Product Detail Page Structure for Growth",
+    "keyword": "Product detail page structure",
+    "status": "published"
+  },
   "activeRun": {
     "id": "61e5522a-9958-4518-8648-75054f2ecca5",
     "slot": "2026-12-27T09:30",
     "target": 20,
     "done": 2
   },
-  "updated": "2026-12-27T16:41:22.574Z",
+  "updated": "2026-12-27T16:41:36.010Z",
   "lastSlot": "2026-12-27T09:30",
   "rejectedTopics": [
     {
