@@ -11,7 +11,7 @@
     "target": 20,
     "done": 2
   },
-  "updated": "2026-12-27T01:04:22.303Z",
+  "updated": "2026-12-27T01:04:55.471Z",
   "lastSlot": "2026-12-26T09:30",
   "rejectedTopics": [
     {
@@ -380,8 +380,8 @@
     },
     {
       "keyword": "digital asset permission workflows",
-      "slug": "digital-asset-permission-workflows-for-us-teams-guide",
-      "title": "Digital Asset Permission Workflows for US Teams: Guide",
+      "slug": "digital-asset-permission-workflows-2027-guide",
+      "title": "Digital Asset Permission Workflows: A 2027 Strategy Guide",
       "status": "rejected",
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     }
