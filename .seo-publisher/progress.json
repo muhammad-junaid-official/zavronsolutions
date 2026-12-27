@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 127,
-  "published": 127,
+  "processed": 128,
+  "published": 128,
   "drafts": 0,
-  "pending": {
-    "slug": "logo-usage-guidelines-brand-identity",
-    "title": "Logo Usage Guidelines: Protecting Your Brand Identity in 2027",
-    "keyword": "Logo usage guidelines",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "61e5522a-9958-4518-8648-75054f2ecca5",
     "slot": "2026-12-27T09:30",
     "target": 20,
-    "done": 7
+    "done": 8
   },
-  "updated": "2026-12-27T16:43:19.470Z",
+  "updated": "2026-12-27T16:43:23.774Z",
   "lastSlot": "2026-12-27T09:30",
   "rejectedTopics": [
     {
