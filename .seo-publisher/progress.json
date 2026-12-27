@@ -11,7 +11,7 @@
     "target": 20,
     "done": 2
   },
-  "updated": "2026-12-27T02:47:08.383Z",
+  "updated": "2026-12-27T02:47:49.951Z",
   "lastSlot": "2026-12-26T09:30",
   "rejectedTopics": [
     {
@@ -372,16 +372,16 @@
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     },
     {
-      "keyword": "digital asset metadata standards",
-      "slug": "digital-asset-metadata-standards-for-scalable-us-brands",
-      "title": "Digital Asset Metadata Standards for Scalable US Brands",
+      "keyword": "digital asset permission workflows",
+      "slug": "digital-asset-permission-workflows-2027-guide",
+      "title": "Digital Asset Permission Workflows for US Business Teams",
       "status": "rejected",
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     },
     {
-      "keyword": "digital asset permission workflows",
-      "slug": "digital-asset-permission-workflows-2027-guide",
-      "title": "Digital Asset Permission Workflows for US Business Teams",
+      "keyword": "digital asset metadata standards",
+      "slug": "digital-asset-metadata-standards-for-scaling-us-brands",
+      "title": "Digital Asset Metadata Standards for Scaling US Brands",
       "status": "rejected",
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     }
