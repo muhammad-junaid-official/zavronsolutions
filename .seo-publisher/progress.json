@@ -11,7 +11,7 @@
     "target": 20,
     "done": 0
   },
-  "updated": "2026-12-27T16:40:37.379Z",
+  "updated": "2026-12-27T16:40:50.990Z",
   "lastSlot": "2026-12-27T09:30",
   "rejectedTopics": [
     {
@@ -438,6 +438,13 @@
       "keyword": "UX research interview planning",
       "slug": "ux-research-interview-planning-guide",
       "title": "UX Research Interview Planning: A Guide for US Growth",
+      "status": "rejected",
+      "reason": "Factual review required"
+    },
+    {
+      "keyword": "Website redesign stakeholder interviews",
+      "slug": "website-redesign-stakeholder-interviews",
+      "title": "Website Redesign Stakeholder Interviews: A Strategic Guide",
       "status": "rejected",
       "reason": "Factual review required"
     }
