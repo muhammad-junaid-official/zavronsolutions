@@ -11,7 +11,7 @@
     "target": 20,
     "done": 8
   },
-  "updated": "2026-12-27T03:00:34.534Z",
+  "updated": "2026-12-27T03:01:06.155Z",
   "lastSlot": "2026-12-26T09:30",
   "rejectedTopics": [
     {
@@ -365,13 +365,6 @@
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     },
     {
-      "keyword": "digital asset version control systems",
-      "slug": "digital-asset-version-control-systems-guide",
-      "title": "Digital Asset Version Control Systems for US Brands",
-      "status": "rejected",
-      "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
-    },
-    {
       "keyword": "digital asset permission workflows",
       "slug": "digital-asset-permission-workflows-2027-guide",
       "title": "Digital Asset Permission Workflows for US Business Teams",
@@ -410,6 +403,13 @@
       "keyword": "automated digital asset metadata pipelines",
       "slug": "automated-digital-asset-metadata-pipelines-guide",
       "title": "Automated Digital Asset Metadata Pipelines for 2027 Growth",
+      "status": "rejected",
+      "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
+    },
+    {
+      "keyword": "digital asset version control systems",
+      "slug": "digital-asset-version-control-systems-for-us-brands",
+      "title": "Digital Asset Version Control Systems for US Brands 2027",
       "status": "rejected",
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     }
