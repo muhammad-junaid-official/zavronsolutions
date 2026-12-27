@@ -11,7 +11,7 @@
     "target": 20,
     "done": 11
   },
-  "updated": "2026-12-27T16:36:49.738Z",
+  "updated": "2026-12-27T16:37:19.128Z",
   "lastSlot": "2026-12-26T09:30",
   "rejectedTopics": [
     {
@@ -426,6 +426,13 @@
       "title": "Digital Asset Metadata Governance for Scaling US Brands",
       "status": "rejected",
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
+    },
+    {
+      "keyword": "Digital campaign goal setting",
+      "slug": "digital-campaign-goal-setting-strategic-guide",
+      "title": "Digital Campaign Goal Setting: A Strategic Growth Guide",
+      "status": "rejected",
+      "reason": "Factual review required"
     }
   ],
   "lastDeferred": null
