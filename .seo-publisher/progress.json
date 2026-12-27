@@ -4,14 +4,19 @@
   "processed": 128,
   "published": 128,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "email-newsletter-signup-design-best-practices",
+    "title": "Email newsletter signup design: Best Practices for Growth",
+    "keyword": "Email newsletter signup design",
+    "status": "published"
+  },
   "activeRun": {
     "id": "61e5522a-9958-4518-8648-75054f2ecca5",
     "slot": "2026-12-27T09:30",
     "target": 20,
     "done": 8
   },
-  "updated": "2026-12-27T16:43:23.774Z",
+  "updated": "2026-12-27T16:43:35.939Z",
   "lastSlot": "2026-12-27T09:30",
   "rejectedTopics": [
     {
