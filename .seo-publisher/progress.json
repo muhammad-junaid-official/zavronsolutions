@@ -4,14 +4,19 @@
   "processed": 133,
   "published": 133,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "local-business-citation-consistency",
+    "title": "Local business citation consistency for US growth",
+    "keyword": "Local business citation consistency",
+    "status": "published"
+  },
   "activeRun": {
     "id": "61e5522a-9958-4518-8648-75054f2ecca5",
     "slot": "2026-12-27T09:30",
     "target": 20,
     "done": 13
   },
-  "updated": "2026-12-27T16:45:26.585Z",
+  "updated": "2026-12-27T16:45:38.204Z",
   "lastSlot": "2026-12-27T09:30",
   "rejectedTopics": [
     {
