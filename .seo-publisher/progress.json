@@ -11,7 +11,7 @@
     "target": 20,
     "done": 2
   },
-  "updated": "2026-12-27T01:02:29.444Z",
+  "updated": "2026-12-27T01:03:51.398Z",
   "lastSlot": "2026-12-26T09:30",
   "rejectedTopics": [
     {
@@ -377,6 +377,13 @@
       "title": "Digital Asset Metadata Standards for Scalable US Brands",
       "status": "rejected",
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
+    },
+    {
+      "keyword": "digital asset permission workflows",
+      "slug": "digital-asset-permission-workflows-guide",
+      "title": "Digital Asset Permission Workflows: A Guide for US Teams",
+      "status": "rejected",
+      "reason": "Factual review required"
     }
   ],
   "lastDeferred": null
