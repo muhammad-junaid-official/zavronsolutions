@@ -4,14 +4,19 @@
   "processed": 135,
   "published": 135,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "ux-usability-observation-guide",
+    "title": "UX usability observation: A Strategic Guide for US Brands",
+    "keyword": "UX usability observation",
+    "status": "published"
+  },
   "activeRun": {
     "id": "61e5522a-9958-4518-8648-75054f2ecca5",
     "slot": "2026-12-27T09:30",
     "target": 20,
     "done": 15
   },
-  "updated": "2026-12-27T16:46:05.626Z",
+  "updated": "2026-12-27T16:46:16.681Z",
   "lastSlot": "2026-12-27T09:30",
   "rejectedTopics": [
     {
