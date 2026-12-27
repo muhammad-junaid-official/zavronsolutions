@@ -4,14 +4,19 @@
   "processed": 131,
   "published": 131,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "wordpress-content-editor-training-guide",
+    "title": "WordPress Content Editor Training: A Strategic Guide for Teams",
+    "keyword": "WordPress content editor training",
+    "status": "published"
+  },
   "activeRun": {
     "id": "61e5522a-9958-4518-8648-75054f2ecca5",
     "slot": "2026-12-27T09:30",
     "target": 20,
     "done": 11
   },
-  "updated": "2026-12-27T16:44:13.365Z",
+  "updated": "2026-12-27T16:44:24.995Z",
   "lastSlot": "2026-12-27T09:30",
   "rejectedTopics": [
     {
