@@ -11,7 +11,7 @@
     "target": 20,
     "done": 5
   },
-  "updated": "2026-12-27T02:56:10.180Z",
+  "updated": "2026-12-27T02:56:42.369Z",
   "lastSlot": "2026-12-26T09:30",
   "rejectedTopics": [
     {
@@ -401,8 +401,8 @@
     },
     {
       "keyword": "search engine brand asset management",
-      "slug": "search-engine-brand-asset-management-strategy",
-      "title": "Search Engine Brand Asset Management for US Businesses",
+      "slug": "search-engine-brand-asset-management-guide",
+      "title": "Optimizing Digital Asset Visibility for Search Engine Success",
       "status": "rejected",
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     }
