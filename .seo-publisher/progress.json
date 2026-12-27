@@ -11,7 +11,7 @@
     "target": 20,
     "done": 11
   },
-  "updated": "2026-12-27T16:31:38.404Z",
+  "updated": "2026-12-27T16:32:15.212Z",
   "lastSlot": "2026-12-26T09:30",
   "rejectedTopics": [
     {
@@ -414,16 +414,16 @@
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     },
     {
-      "keyword": "digital asset metadata governance",
-      "slug": "digital-asset-metadata-governance-scaling-us-brands",
-      "title": "Digital Asset Metadata Governance for Scaling US Brands",
+      "keyword": "digital asset lifecycle management",
+      "slug": "digital-asset-lifecycle-management-guide",
+      "title": "Digital Asset Lifecycle Management for US Brands in 2027",
       "status": "rejected",
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     },
     {
-      "keyword": "digital asset lifecycle management",
-      "slug": "digital-asset-lifecycle-management-guide",
-      "title": "Digital Asset Lifecycle Management for US Brands in 2027",
+      "keyword": "digital asset metadata governance",
+      "slug": "digital-asset-metadata-governance-scaling-us-brands",
+      "title": "Digital Asset Metadata Governance for Scaling US Brands",
       "status": "rejected",
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     }
