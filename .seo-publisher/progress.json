@@ -11,7 +11,7 @@
     "target": 20,
     "done": 8
   },
-  "updated": "2026-12-27T03:02:15.767Z",
+  "updated": "2026-12-27T03:02:50.246Z",
   "lastSlot": "2026-12-26T09:30",
   "rejectedTopics": [
     {
@@ -408,7 +408,7 @@
     },
     {
       "keyword": "digital asset version control systems",
-      "slug": "digital-asset-version-control-systems-for-us-brands",
+      "slug": "digital-asset-version-control-systems-for-us-brands-2027",
       "title": "Digital Asset Version Control Systems for US Brands 2027",
       "status": "rejected",
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
