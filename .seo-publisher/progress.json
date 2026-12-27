@@ -4,14 +4,19 @@
   "processed": 117,
   "published": 117,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "ai-search-content-structure-strategic-guide",
+    "title": "AI Search Content Structure: A Strategic 2027 Guide for Brands",
+    "keyword": "AI search content structure",
+    "status": "published"
+  },
   "activeRun": {
     "id": "f09c6bd1-bbb0-4b03-9105-d1ce61a684c7",
     "slot": "2026-12-26T09:30",
     "target": 20,
     "done": 17
   },
-  "updated": "2026-12-27T16:38:53.211Z",
+  "updated": "2026-12-27T16:39:11.919Z",
   "lastSlot": "2026-12-26T09:30",
   "rejectedTopics": [
     {
