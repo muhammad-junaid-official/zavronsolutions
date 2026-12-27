@@ -4,14 +4,19 @@
   "processed": 139,
   "published": 139,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "website-api-pagination-guide",
+    "title": "Website API Pagination: A Scaling Guide for US Businesses",
+    "keyword": "Website API pagination",
+    "status": "published"
+  },
   "activeRun": {
     "id": "61e5522a-9958-4518-8648-75054f2ecca5",
     "slot": "2026-12-27T09:30",
     "target": 20,
     "done": 19
   },
-  "updated": "2026-12-27T16:47:06.835Z",
+  "updated": "2026-12-27T16:47:18.052Z",
   "lastSlot": "2026-12-27T09:30",
   "rejectedTopics": [
     {
