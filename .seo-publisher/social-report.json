@@ -1,11 +1,191 @@
 {
   "owner": "github-seo-auto-publisher-v1",
-  "checkedAt": "2026-12-28T06:57:38.880Z",
-  "eligible": 262,
+  "checkedAt": "2026-12-28T17:41:46.475Z",
+  "eligible": 282,
   "processed": 10,
   "pending": 9,
   "missingSecrets": 0,
   "rows": [
+    {
+      "slug": "website-api-pagination-guide",
+      "title": "Website API Pagination: A Scaling Guide for US Businesses",
+      "date": "2026-12-27T16:47:22.406Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/website-api-pagination-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122141353113461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-28T17:41:42.847Z"
+    },
+    {
+      "slug": "website-homepage-content-planning-for-business-success",
+      "title": "Website homepage content planning for business success",
+      "date": "2026-12-27T16:47:06.772Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/website-homepage-content-planning-for-business-success.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122141352951461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-28T17:41:07.646Z"
+    },
+    {
+      "slug": "campaign-tracking-url-naming-guide",
+      "title": "Campaign Tracking URL Naming: Best Practices for US Brands",
+      "date": "2026-12-27T16:46:51.978Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/campaign-tracking-url-naming-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122141352771461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-28T17:40:37.626Z"
+    },
+    {
+      "slug": "brand-color-accessibility-guide",
+      "title": "Brand Color Accessibility: A Guide for Inclusive Web Design",
+      "date": "2026-12-27T16:46:36.728Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/brand-color-accessibility-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122141352531461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-28T17:40:04.309Z"
+    },
+    {
+      "slug": "ux-usability-observation-guide",
+      "title": "UX usability observation: A Strategic Guide for US Brands",
+      "date": "2026-12-27T16:46:21.659Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/ux-usability-observation-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122141352369461835"
+        },
+        "instagram-direct": {
+          "status": "image-hold",
+          "url": "",
+          "note": "Instagram JPEG preparation or public delivery failed before posting."
+        }
+      },
+      "updatedAt": "2026-12-28T17:39:32.528Z"
+    },
+    {
+      "slug": "ai-citation-ready-content-guide",
+      "title": "AI Citation Ready Content: Building Trust and Authority",
+      "date": "2026-12-27T16:46:05.578Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/ai-citation-ready-content-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122141352237461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-28T17:39:14.011Z"
+    },
+    {
+      "slug": "local-business-citation-consistency",
+      "title": "Local business citation consistency for US growth",
+      "date": "2026-12-27T16:45:42.247Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/local-business-citation-consistency.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122141352063461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-28T17:38:42.479Z"
+    },
+    {
+      "slug": "service-website-trust-signals-strategy-guide",
+      "title": "Service Website Trust Signals: Building Credibility in 2027",
+      "date": "2026-12-27T16:43:56.871Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/service-website-trust-signals-strategy-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122141242689461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-28T17:38:08.288Z"
+    },
+    {
+      "slug": "user-task-flow-diagrams-strategic-guide",
+      "title": "User Task Flow Diagrams: A Strategic Guide for US Web Projects",
+      "date": "2026-12-27T16:43:06.425Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/user-task-flow-diagrams-strategic-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122141190867461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-28T17:37:47.050Z"
+    },
+    {
+      "slug": "local-landing-page-copy-strategic-guide",
+      "title": "Local Landing Page Copy: A Strategic Guide for US Brands",
+      "date": "2026-12-27T16:42:13.476Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/local-landing-page-copy-strategic-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122141190351461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-28T17:37:30.861Z"
+    },
     {
       "slug": "ecommerce-product-photography-guide",
       "title": "Mastering Ecommerce Product Photography for US Online Stores",
@@ -61,24 +241,6 @@
       "updatedAt": "2026-12-28T06:56:33.729Z"
     },
     {
-      "slug": "service-website-trust-signals-strategy-guide",
-      "title": "Service Website Trust Signals: Building Credibility in 2027",
-      "date": "2026-12-27T16:43:56.871Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/service-website-trust-signals-strategy-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122141242689461835"
-        },
-        "instagram-direct": {
-          "status": "image-hold",
-          "url": "",
-          "note": "Instagram JPEG preparation or public delivery failed before posting."
-        }
-      },
-      "updatedAt": "2026-12-28T06:56:02.376Z"
-    },
-    {
       "slug": "email-newsletter-signup-design-best-practices",
       "title": "Email newsletter signup design: Best Practices for Growth",
       "date": "2026-12-27T16:43:40.061Z",
@@ -97,24 +259,6 @@
       "updatedAt": "2026-12-28T06:55:43.388Z"
     },
     {
-      "slug": "user-task-flow-diagrams-strategic-guide",
-      "title": "User Task Flow Diagrams: A Strategic Guide for US Web Projects",
-      "date": "2026-12-27T16:43:06.425Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/user-task-flow-diagrams-strategic-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122141190867461835"
-        },
-        "instagram-direct": {
-          "status": "image-hold",
-          "url": "",
-          "note": "Instagram JPEG preparation or public delivery failed before posting."
-        }
-      },
-      "updatedAt": "2026-12-28T06:55:11.637Z"
-    },
-    {
       "slug": "answer-engine-faq-planning-guide",
       "title": "Answer engine FAQ planning: A Strategic Guide for US Brands",
       "date": "2026-12-27T16:42:34.047Z",
@@ -131,24 +275,6 @@
         }
       },
       "updatedAt": "2026-12-28T06:55:05.430Z"
-    },
-    {
-      "slug": "local-landing-page-copy-strategic-guide",
-      "title": "Local Landing Page Copy: A Strategic Guide for US Brands",
-      "date": "2026-12-27T16:42:13.476Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/local-landing-page-copy-strategic-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122141190351461835"
-        },
-        "instagram-direct": {
-          "status": "image-hold",
-          "url": "",
-          "note": "Instagram JPEG preparation or public delivery failed before posting."
-        }
-      },
-      "updatedAt": "2026-12-28T06:54:46.835Z"
     },
     {
       "slug": "wordpress-reusable-content-patterns",
@@ -599,132 +725,6 @@
         }
       },
       "updatedAt": "2026-12-26T23:05:18.140Z"
-    },
-    {
-      "slug": "website-quality-assurance-plans-for-scaling",
-      "title": "Website Quality Assurance Plans: A Scaling Guide for US Brands",
-      "date": "2026-12-26T19:35:48.525Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/website-quality-assurance-plans-for-scaling.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140888305461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-26T19:40:56.738Z"
-    },
-    {
-      "slug": "automated-content-tagging-systems-growth",
-      "title": "Automated Content Tagging Systems for Digital Asset Growth",
-      "date": "2026-12-26T19:35:14.600Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/automated-content-tagging-systems-growth.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140888143461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-26T19:40:27.233Z"
-    },
-    {
-      "slug": "website-feature-documentation-standards",
-      "title": "Website Feature Documentation Standards for US Teams 2027",
-      "date": "2026-12-26T19:01:41.566Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/website-feature-documentation-standards.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140887957461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-26T19:39:56.677Z"
-    },
-    {
-      "slug": "digital-asset-governance-systems-for-us-brands",
-      "title": "Digital Asset Governance Systems for Scaling US Brands",
-      "date": "2026-12-25T23:49:38.536Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/digital-asset-governance-systems-for-us-brands.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140852029461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-26T15:39:49.563Z"
-    },
-    {
-      "slug": "digital-governance-models-web-operations-2027",
-      "title": "Scaling Web Operations with Digital Governance Models 2027",
-      "date": "2026-12-25T23:47:51.046Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/digital-governance-models-web-operations-2027.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140851705461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-26T15:39:25.158Z"
-    },
-    {
-      "slug": "digital-brand-asset-management-systems-for-us-businesses",
-      "title": "Digital Brand Asset Management Systems for US Businesses",
-      "date": "2026-12-25T23:47:11.987Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/digital-brand-asset-management-systems-for-us-businesses.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140851447461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-26T15:39:00.614Z"
-    },
-    {
-      "slug": "website-infrastructure-scalability-audits",
-      "title": "Website Infrastructure Scalability Audits for US Brands",
-      "date": "2026-12-25T23:41:54.670Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/website-infrastructure-scalability-audits.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140851021461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-26T15:38:36.305Z"
     }
   ]
 }
