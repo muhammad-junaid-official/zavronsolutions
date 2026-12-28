@@ -4,14 +4,19 @@
   "processed": 141,
   "published": 141,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "ecommerce-product-comparison-ux-for-zavron-admin",
+    "title": "Optimizing Ecommerce Product Comparison UX for Zavron Growth",
+    "keyword": "Ecommerce product comparison UX",
+    "status": "published"
+  },
   "activeRun": {
     "id": "0b5c139a-edf3-416e-8596-6e6401f1d16f",
     "slot": "2026-12-28T09:30",
     "target": 20,
     "done": 1
   },
-  "updated": "2026-12-28T23:55:03.654Z",
+  "updated": "2026-12-28T23:55:18.128Z",
   "lastSlot": "2026-12-28T09:30",
   "rejectedTopics": [
     {
