@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 151,
-  "published": 151,
+  "processed": 152,
+  "published": 152,
   "drafts": 0,
-  "pending": {
-    "slug": "pagination-seo-planning-guide",
-    "title": "Pagination SEO Planning: A Guide for US Business Websites",
-    "keyword": "Pagination SEO planning",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "0b5c139a-edf3-416e-8596-6e6401f1d16f",
     "slot": "2026-12-28T09:30",
     "target": 20,
-    "done": 11
+    "done": 12
   },
-  "updated": "2026-12-28T23:59:28.703Z",
+  "updated": "2026-12-28T23:59:31.982Z",
   "lastSlot": "2026-12-28T09:30",
   "rejectedTopics": [
     {
