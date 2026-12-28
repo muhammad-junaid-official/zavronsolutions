@@ -4,14 +4,19 @@
   "processed": 149,
   "published": 149,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "redirect-chain-troubleshooting",
+    "title": "Redirect Chain Troubleshooting: A Guide for US Web Owners",
+    "keyword": "Redirect chain troubleshooting",
+    "status": "published"
+  },
   "activeRun": {
     "id": "0b5c139a-edf3-416e-8596-6e6401f1d16f",
     "slot": "2026-12-28T09:30",
     "target": 20,
     "done": 9
   },
-  "updated": "2026-12-28T23:57:27.452Z",
+  "updated": "2026-12-28T23:58:47.792Z",
   "lastSlot": "2026-12-28T09:30",
   "rejectedTopics": [
     {
