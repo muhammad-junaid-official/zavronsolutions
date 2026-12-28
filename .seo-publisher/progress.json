@@ -4,14 +4,19 @@
   "processed": 142,
   "published": 142,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "structured-answer-paragraphs-for-search-relevance",
+    "title": "Structured Answer Paragraphs for Improved Search Relevance",
+    "keyword": "Structured answer paragraphs",
+    "status": "published"
+  },
   "activeRun": {
     "id": "0b5c139a-edf3-416e-8596-6e6401f1d16f",
     "slot": "2026-12-28T09:30",
     "target": 20,
     "done": 2
   },
-  "updated": "2026-12-28T23:55:21.869Z",
+  "updated": "2026-12-28T23:55:31.762Z",
   "lastSlot": "2026-12-28T09:30",
   "rejectedTopics": [
     {
