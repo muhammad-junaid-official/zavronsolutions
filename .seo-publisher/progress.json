@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 142,
-  "published": 142,
+  "processed": 143,
+  "published": 143,
   "drafts": 0,
-  "pending": {
-    "slug": "structured-answer-paragraphs-for-search-relevance",
-    "title": "Structured Answer Paragraphs for Improved Search Relevance",
-    "keyword": "Structured answer paragraphs",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "0b5c139a-edf3-416e-8596-6e6401f1d16f",
     "slot": "2026-12-28T09:30",
     "target": 20,
-    "done": 2
+    "done": 3
   },
-  "updated": "2026-12-28T23:55:31.762Z",
+  "updated": "2026-12-28T23:55:35.547Z",
   "lastSlot": "2026-12-28T09:30",
   "rejectedTopics": [
     {
