@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 145,
-  "published": 145,
+  "processed": 146,
+  "published": 146,
   "drafts": 0,
-  "pending": {
-    "slug": "graphic-design-project-briefs-guide",
-    "title": "Graphic design project briefs: A Guide for US Businesses",
-    "keyword": "Graphic design project briefs",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "0b5c139a-edf3-416e-8596-6e6401f1d16f",
     "slot": "2026-12-28T09:30",
     "target": 20,
-    "done": 5
+    "done": 6
   },
-  "updated": "2026-12-28T23:56:25.941Z",
+  "updated": "2026-12-28T23:56:29.182Z",
   "lastSlot": "2026-12-28T09:30",
   "rejectedTopics": [
     {
