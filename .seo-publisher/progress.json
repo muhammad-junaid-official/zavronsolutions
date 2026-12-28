@@ -4,14 +4,19 @@
   "processed": 140,
   "published": 140,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "social-media-graphic-systems-scaling-visual-brand",
+    "title": "Social Media Graphic Systems: Scaling Your Visual Brand Identity",
+    "keyword": "Social media graphic systems",
+    "status": "published"
+  },
   "activeRun": {
     "id": "0b5c139a-edf3-416e-8596-6e6401f1d16f",
     "slot": "2026-12-28T09:30",
     "target": 20,
     "done": 0
   },
-  "updated": "2026-12-28T23:54:49.046Z",
+  "updated": "2026-12-28T23:55:00.123Z",
   "lastSlot": "2026-12-28T09:30",
   "rejectedTopics": [
     {
