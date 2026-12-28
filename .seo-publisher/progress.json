@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 150,
-  "published": 150,
+  "processed": 151,
+  "published": 151,
   "drafts": 0,
-  "pending": {
-    "slug": "local-website-contact-details",
-    "title": "Local Website Contact Details: Building Trust and Rankings",
-    "keyword": "Local website contact details",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "0b5c139a-edf3-416e-8596-6e6401f1d16f",
     "slot": "2026-12-28T09:30",
     "target": 20,
-    "done": 10
+    "done": 11
   },
-  "updated": "2026-12-28T23:59:09.268Z",
+  "updated": "2026-12-28T23:59:12.921Z",
   "lastSlot": "2026-12-28T09:30",
   "rejectedTopics": [
     {
