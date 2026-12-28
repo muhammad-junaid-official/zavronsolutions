@@ -4,14 +4,19 @@
   "processed": 153,
   "published": 153,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "website-source-attribution-guide",
+    "title": "Website Source Attribution: Essential Guide for US Businesses",
+    "keyword": "Website source attribution",
+    "status": "published"
+  },
   "activeRun": {
     "id": "0b5c139a-edf3-416e-8596-6e6401f1d16f",
     "slot": "2026-12-28T09:30",
     "target": 20,
     "done": 13
   },
-  "updated": "2026-12-28T23:59:45.991Z",
+  "updated": "2026-12-28T23:59:58.173Z",
   "lastSlot": "2026-12-28T09:30",
   "rejectedTopics": [
     {
