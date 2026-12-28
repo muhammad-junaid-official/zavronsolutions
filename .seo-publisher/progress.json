@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 144,
-  "published": 144,
+  "processed": 145,
+  "published": 145,
   "drafts": 0,
-  "pending": {
-    "slug": "ux-mobile-interaction-patterns-design-guide",
-    "title": "UX Mobile Interaction Patterns: A Design Guide for 2027",
-    "keyword": "UX mobile interaction patterns",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "0b5c139a-edf3-416e-8596-6e6401f1d16f",
     "slot": "2026-12-28T09:30",
     "target": 20,
-    "done": 4
+    "done": 5
   },
-  "updated": "2026-12-28T23:56:11.934Z",
+  "updated": "2026-12-28T23:56:15.759Z",
   "lastSlot": "2026-12-28T09:30",
   "rejectedTopics": [
     {
