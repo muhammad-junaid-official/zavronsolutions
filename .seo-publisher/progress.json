@@ -4,14 +4,19 @@
   "processed": 143,
   "published": 143,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "ai-search-brand-consistency",
+    "title": "AI Search Brand Consistency: A Guide for US Businesses",
+    "keyword": "AI search brand consistency",
+    "status": "published"
+  },
   "activeRun": {
     "id": "0b5c139a-edf3-416e-8596-6e6401f1d16f",
     "slot": "2026-12-28T09:30",
     "target": 20,
     "done": 3
   },
-  "updated": "2026-12-28T23:55:46.443Z",
+  "updated": "2026-12-28T23:55:57.886Z",
   "lastSlot": "2026-12-28T09:30",
   "rejectedTopics": [
     {
