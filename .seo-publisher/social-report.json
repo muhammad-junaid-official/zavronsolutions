@@ -1,20 +1,20 @@
 {
   "owner": "github-seo-auto-publisher-v1",
-  "checkedAt": "2026-12-28T00:24:17.665Z",
+  "checkedAt": "2026-12-28T06:57:38.880Z",
   "eligible": 262,
   "processed": 10,
   "pending": 9,
   "missingSecrets": 0,
   "rows": [
     {
-      "slug": "logo-usage-guidelines-brand-identity",
-      "title": "Logo Usage Guidelines: Protecting Your Brand Identity in 2027",
-      "date": "2026-12-27T16:43:23.716Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/logo-usage-guidelines-brand-identity.png",
+      "slug": "ecommerce-product-photography-guide",
+      "title": "Mastering Ecommerce Product Photography for US Online Stores",
+      "date": "2026-12-27T16:44:55.233Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/ecommerce-product-photography-guide.png",
       "deliveries": {
         "facebook-direct": {
           "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122141191041461835"
+          "url": "https://www.facebook.com/1311009522100278_122141243211461835"
         },
         "instagram-direct": {
           "status": "failed",
@@ -22,7 +22,79 @@
           "note": "Platform HTTP 403; review connection and account."
         }
       },
-      "updatedAt": "2026-12-28T00:24:13.862Z"
+      "updatedAt": "2026-12-28T06:57:35.381Z"
+    },
+    {
+      "slug": "wordpress-content-editor-training-guide",
+      "title": "WordPress Content Editor Training: A Strategic Guide for Teams",
+      "date": "2026-12-27T16:44:29.081Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/wordpress-content-editor-training-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122141243007461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-28T06:57:03.072Z"
+    },
+    {
+      "slug": "javascript-loading-strategy-for-peak-performance",
+      "title": "Optimizing JavaScript Loading Strategy for Peak Performance",
+      "date": "2026-12-27T16:44:13.306Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/javascript-loading-strategy-for-peak-performance.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122141242773461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-28T06:56:33.729Z"
+    },
+    {
+      "slug": "service-website-trust-signals-strategy-guide",
+      "title": "Service Website Trust Signals: Building Credibility in 2027",
+      "date": "2026-12-27T16:43:56.871Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/service-website-trust-signals-strategy-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122141242689461835"
+        },
+        "instagram-direct": {
+          "status": "image-hold",
+          "url": "",
+          "note": "Instagram JPEG preparation or public delivery failed before posting."
+        }
+      },
+      "updatedAt": "2026-12-28T06:56:02.376Z"
+    },
+    {
+      "slug": "email-newsletter-signup-design-best-practices",
+      "title": "Email newsletter signup design: Best Practices for Growth",
+      "date": "2026-12-27T16:43:40.061Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/email-newsletter-signup-design-best-practices.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122141242533461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-28T06:55:43.388Z"
     },
     {
       "slug": "user-task-flow-diagrams-strategic-guide",
@@ -40,7 +112,7 @@
           "note": "Instagram JPEG preparation or public delivery failed before posting."
         }
       },
-      "updatedAt": "2026-12-28T00:23:45.343Z"
+      "updatedAt": "2026-12-28T06:55:11.637Z"
     },
     {
       "slug": "answer-engine-faq-planning-guide",
@@ -53,12 +125,12 @@
           "url": "https://www.facebook.com/1311009522100278_122141190603461835"
         },
         "instagram-direct": {
-          "status": "image-hold",
+          "status": "failed",
           "url": "",
-          "note": "Instagram JPEG preparation or public delivery failed before posting."
+          "note": "Platform HTTP 403; review connection and account."
         }
       },
-      "updatedAt": "2026-12-28T00:23:27.321Z"
+      "updatedAt": "2026-12-28T06:55:05.430Z"
     },
     {
       "slug": "local-landing-page-copy-strategic-guide",
@@ -76,7 +148,61 @@
           "note": "Instagram JPEG preparation or public delivery failed before posting."
         }
       },
-      "updatedAt": "2026-12-28T00:23:08.949Z"
+      "updatedAt": "2026-12-28T06:54:46.835Z"
+    },
+    {
+      "slug": "wordpress-reusable-content-patterns",
+      "title": "WordPress Reusable Content Patterns for Efficient Web Design",
+      "date": "2026-12-27T16:41:22.507Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/wordpress-reusable-content-patterns.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122141189655461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-28T06:54:40.616Z"
+    },
+    {
+      "slug": "vite-build-optimization-guide",
+      "title": "Vite Build Optimization for Faster Web Performance in 2027",
+      "date": "2026-12-27T16:41:06.196Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/vite-build-optimization-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122141189547461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-28T06:54:21.661Z"
+    },
+    {
+      "slug": "logo-usage-guidelines-brand-identity",
+      "title": "Logo Usage Guidelines: Protecting Your Brand Identity in 2027",
+      "date": "2026-12-27T16:43:23.716Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/logo-usage-guidelines-brand-identity.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122141191041461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-28T00:24:13.862Z"
     },
     {
       "slug": "search-console-query-analysis-growth-guide",
@@ -113,42 +239,6 @@
         }
       },
       "updatedAt": "2026-12-28T00:22:14.844Z"
-    },
-    {
-      "slug": "wordpress-reusable-content-patterns",
-      "title": "WordPress Reusable Content Patterns for Efficient Web Design",
-      "date": "2026-12-27T16:41:22.507Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/wordpress-reusable-content-patterns.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122141189655461835"
-        },
-        "instagram-direct": {
-          "status": "image-hold",
-          "url": "",
-          "note": "Instagram JPEG preparation or public delivery failed before posting."
-        }
-      },
-      "updatedAt": "2026-12-28T00:21:38.653Z"
-    },
-    {
-      "slug": "vite-build-optimization-guide",
-      "title": "Vite Build Optimization for Faster Web Performance in 2027",
-      "date": "2026-12-27T16:41:06.196Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/vite-build-optimization-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122141189547461835"
-        },
-        "instagram-direct": {
-          "status": "image-hold",
-          "url": "",
-          "note": "Instagram JPEG preparation or public delivery failed before posting."
-        }
-      },
-      "updatedAt": "2026-12-28T00:21:21.496Z"
     },
     {
       "slug": "lead-generation-landing-page-copy-for-zavron",
@@ -635,96 +725,6 @@
         }
       },
       "updatedAt": "2026-12-26T15:38:36.305Z"
-    },
-    {
-      "slug": "website-architecture-audits-for-modern-scalability",
-      "title": "Website Architecture Audits for Modern Scalability",
-      "date": "2026-12-25T23:41:32.346Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/website-architecture-audits-for-modern-scalability.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140850661461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-26T15:38:09.512Z"
-    },
-    {
-      "slug": "website-architecture-redundancy-uptime",
-      "title": "Website Architecture Redundancy: Ensuring Uptime for Growth",
-      "date": "2026-12-25T23:40:45.615Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/website-architecture-redundancy-uptime.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140850325461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-26T15:37:37.813Z"
-    },
-    {
-      "slug": "scalable-digital-systems-architecture-guide",
-      "title": "Scalable Digital Systems Architecture for Enterprise Growth",
-      "date": "2026-12-25T23:39:52.634Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/scalable-digital-systems-architecture-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140850127461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-26T15:37:05.529Z"
-    },
-    {
-      "slug": "website-feature-documentation-for-scalable-teams",
-      "title": "Website Feature Documentation for Scalable US Teams",
-      "date": "2026-12-25T23:39:29.937Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/website-feature-documentation-for-scalable-teams.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140774983461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-26T09:01:43.583Z"
-    },
-    {
-      "slug": "website-load-speed-benchmarking-guide",
-      "title": "Website Load Speed Benchmarking for US Growth Businesses",
-      "date": "2026-12-25T23:38:55.709Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/website-load-speed-benchmarking-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122140774791461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-26T09:01:15.512Z"
     }
   ]
 }
