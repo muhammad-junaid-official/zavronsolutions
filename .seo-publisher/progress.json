@@ -11,7 +11,7 @@
     "target": 20,
     "done": 3
   },
-  "updated": "2026-12-28T23:55:35.547Z",
+  "updated": "2026-12-28T23:55:46.443Z",
   "lastSlot": "2026-12-28T09:30",
   "rejectedTopics": [
     {
@@ -454,6 +454,13 @@
       "title": "Content Cannibalization Audits for Better Search Rankings",
       "status": "rejected",
       "reason": "SEO checklist below 99"
+    },
+    {
+      "keyword": "WordPress taxonomy organization",
+      "slug": "wordpress-taxonomy-organization",
+      "title": "WordPress Taxonomy Organization for Scalable Website Growth",
+      "status": "rejected",
+      "reason": "Factual review required"
     }
   ],
   "lastDeferred": null
