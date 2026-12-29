@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 159,
-  "published": 159,
+  "processed": 160,
+  "published": 160,
   "drafts": 0,
-  "pending": {
-    "slug": "wordpress-media-cleanup-guide",
-    "title": "WordPress Media Cleanup: A Guide to Site Performance",
-    "keyword": "WordPress media cleanup",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "0b5c139a-edf3-416e-8596-6e6401f1d16f",
     "slot": "2026-12-28T09:30",
     "target": 20,
-    "done": 19
+    "done": 20
   },
-  "updated": "2026-12-29T00:01:39.375Z",
+  "updated": "2026-12-29T00:01:42.833Z",
   "lastSlot": "2026-12-28T09:30",
   "rejectedTopics": [
     {
