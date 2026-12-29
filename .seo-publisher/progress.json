@@ -4,14 +4,19 @@
   "processed": 166,
   "published": 166,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "website-browser-compatibility-guide",
+    "title": "Website Browser Compatibility: A Guide for US Growth",
+    "keyword": "Website browser compatibility",
+    "status": "published"
+  },
   "activeRun": {
     "id": "24a3c3e9-3760-4616-90d7-5c93b9b2fec8",
     "slot": "2026-12-29T09:30",
     "target": 20,
     "done": 6
   },
-  "updated": "2026-12-29T21:29:20.576Z",
+  "updated": "2026-12-29T21:29:34.316Z",
   "lastSlot": "2026-12-29T09:30",
   "rejectedTopics": [
     {
