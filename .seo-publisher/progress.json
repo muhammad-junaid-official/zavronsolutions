@@ -4,14 +4,19 @@
   "processed": 157,
   "published": 157,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "website-page-hierarchy-strategic-guide",
+    "title": "Website page hierarchy: A Strategic Guide for US Brands",
+    "keyword": "Website page hierarchy",
+    "status": "published"
+  },
   "activeRun": {
     "id": "0b5c139a-edf3-416e-8596-6e6401f1d16f",
     "slot": "2026-12-28T09:30",
     "target": 20,
     "done": 17
   },
-  "updated": "2026-12-29T00:00:58.627Z",
+  "updated": "2026-12-29T00:01:09.885Z",
   "lastSlot": "2026-12-28T09:30",
   "rejectedTopics": [
     {
