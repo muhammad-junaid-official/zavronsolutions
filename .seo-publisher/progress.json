@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 177,
-  "published": 177,
+  "processed": 178,
+  "published": 178,
   "drafts": 0,
-  "pending": {
-    "slug": "wordpress-multisite-planning-framework",
-    "title": "WordPress Multisite Planning: A Strategic Framework for Scaling",
-    "keyword": "WordPress multisite planning",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "24a3c3e9-3760-4616-90d7-5c93b9b2fec8",
     "slot": "2026-12-29T09:30",
     "target": 20,
-    "done": 17
+    "done": 18
   },
-  "updated": "2026-12-29T21:35:20.866Z",
+  "updated": "2026-12-29T21:35:25.796Z",
   "lastSlot": "2026-12-29T09:30",
   "rejectedTopics": [
     {
