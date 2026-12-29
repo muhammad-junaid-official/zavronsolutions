@@ -6,13 +6,13 @@
   "drafts": 0,
   "pending": null,
   "activeRun": {
-    "id": "0b5c139a-edf3-416e-8596-6e6401f1d16f",
-    "slot": "2026-12-28T09:30",
+    "id": "24a3c3e9-3760-4616-90d7-5c93b9b2fec8",
+    "slot": "2026-12-29T09:30",
     "target": 20,
-    "done": 20
+    "done": 0
   },
-  "updated": "2026-12-29T00:01:42.833Z",
-  "lastSlot": "2026-12-28T09:30",
+  "updated": "2026-12-29T21:25:06.837Z",
+  "lastSlot": "2026-12-29T09:30",
   "rejectedTopics": [
     {
       "keyword": "Digital marketing budget for small businesses",
