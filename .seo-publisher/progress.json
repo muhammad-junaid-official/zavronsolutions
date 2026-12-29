@@ -4,14 +4,19 @@
   "processed": 178,
   "published": 178,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "ecommerce-stock-messaging-guide",
+    "title": "Ecommerce Stock Messaging: A Strategic Guide for 2027",
+    "keyword": "Ecommerce stock messaging",
+    "status": "published"
+  },
   "activeRun": {
     "id": "24a3c3e9-3760-4616-90d7-5c93b9b2fec8",
     "slot": "2026-12-29T09:30",
     "target": 20,
     "done": 18
   },
-  "updated": "2026-12-29T21:35:25.796Z",
+  "updated": "2026-12-29T21:35:50.421Z",
   "lastSlot": "2026-12-29T09:30",
   "rejectedTopics": [
     {
