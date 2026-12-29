@@ -11,7 +11,7 @@
     "target": 20,
     "done": 5
   },
-  "updated": "2026-12-29T21:27:12.478Z",
+  "updated": "2026-12-29T21:29:00.076Z",
   "lastSlot": "2026-12-29T09:30",
   "rejectedTopics": [
     {
@@ -468,6 +468,13 @@
       "title": "Faceted Navigation SEO For Zavron Admin: Best Practices",
       "status": "rejected",
       "reason": "SEO checklist below 99"
+    },
+    {
+      "keyword": "Marketing attribution overview",
+      "slug": "marketing-attribution-overview",
+      "title": "Marketing Attribution Overview: A Strategic Guide for US Brands",
+      "status": "rejected",
+      "reason": "Factual review required"
     }
   ],
   "lastDeferred": null
