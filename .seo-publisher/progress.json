@@ -4,14 +4,19 @@
   "processed": 170,
   "published": 170,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "local-seo-content-calendars",
+    "title": "Local SEO Content Calendars: A Guide for US Growth",
+    "keyword": "Local SEO content calendars",
+    "status": "published"
+  },
   "activeRun": {
     "id": "24a3c3e9-3760-4616-90d7-5c93b9b2fec8",
     "slot": "2026-12-29T09:30",
     "target": 20,
     "done": 10
   },
-  "updated": "2026-12-29T21:30:44.969Z",
+  "updated": "2026-12-29T21:31:01.439Z",
   "lastSlot": "2026-12-29T09:30",
   "rejectedTopics": [
     {
