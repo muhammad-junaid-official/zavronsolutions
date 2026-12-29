@@ -4,14 +4,19 @@
   "processed": 159,
   "published": 159,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "wordpress-media-cleanup-guide",
+    "title": "WordPress Media Cleanup: A Guide to Site Performance",
+    "keyword": "WordPress media cleanup",
+    "status": "published"
+  },
   "activeRun": {
     "id": "0b5c139a-edf3-416e-8596-6e6401f1d16f",
     "slot": "2026-12-28T09:30",
     "target": 20,
     "done": 19
   },
-  "updated": "2026-12-29T00:01:27.253Z",
+  "updated": "2026-12-29T00:01:39.375Z",
   "lastSlot": "2026-12-28T09:30",
   "rejectedTopics": [
     {
