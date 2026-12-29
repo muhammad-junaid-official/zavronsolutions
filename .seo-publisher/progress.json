@@ -4,14 +4,19 @@
   "processed": 154,
   "published": 154,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "website-keyboard-navigation-guide",
+    "title": "Website keyboard navigation: A Strategic Accessibility Guide",
+    "keyword": "Website keyboard navigation",
+    "status": "published"
+  },
   "activeRun": {
     "id": "0b5c139a-edf3-416e-8596-6e6401f1d16f",
     "slot": "2026-12-28T09:30",
     "target": 20,
     "done": 14
   },
-  "updated": "2026-12-29T00:00:02.728Z",
+  "updated": "2026-12-29T00:00:19.335Z",
   "lastSlot": "2026-12-28T09:30",
   "rejectedTopics": [
     {
