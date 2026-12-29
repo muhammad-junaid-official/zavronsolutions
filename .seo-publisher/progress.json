@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 157,
-  "published": 157,
+  "processed": 158,
+  "published": 158,
   "drafts": 0,
-  "pending": {
-    "slug": "website-page-hierarchy-strategic-guide",
-    "title": "Website page hierarchy: A Strategic Guide for US Brands",
-    "keyword": "Website page hierarchy",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "0b5c139a-edf3-416e-8596-6e6401f1d16f",
     "slot": "2026-12-28T09:30",
     "target": 20,
-    "done": 17
+    "done": 18
   },
-  "updated": "2026-12-29T00:01:09.885Z",
+  "updated": "2026-12-29T00:01:13.392Z",
   "lastSlot": "2026-12-28T09:30",
   "rejectedTopics": [
     {
