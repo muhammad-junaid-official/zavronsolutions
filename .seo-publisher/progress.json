@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 165,
-  "published": 165,
+  "processed": 166,
+  "published": 166,
   "drafts": 0,
-  "pending": {
-    "slug": "web-design-mood-boards-strategic-guide",
-    "title": "Web design mood boards: A strategic guide for US projects",
-    "keyword": "Web design mood boards",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "24a3c3e9-3760-4616-90d7-5c93b9b2fec8",
     "slot": "2026-12-29T09:30",
     "target": 20,
-    "done": 5
+    "done": 6
   },
-  "updated": "2026-12-29T21:29:15.213Z",
+  "updated": "2026-12-29T21:29:20.576Z",
   "lastSlot": "2026-12-29T09:30",
   "rejectedTopics": [
     {
