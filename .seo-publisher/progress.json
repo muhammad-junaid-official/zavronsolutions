@@ -4,14 +4,19 @@
   "processed": 163,
   "published": 163,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "homepage-information-hierarchy-strategy",
+    "title": "Homepage Information Hierarchy: A Strategy for User Growth",
+    "keyword": "Homepage information hierarchy",
+    "status": "published"
+  },
   "activeRun": {
     "id": "24a3c3e9-3760-4616-90d7-5c93b9b2fec8",
     "slot": "2026-12-29T09:30",
     "target": 20,
     "done": 3
   },
-  "updated": "2026-12-29T21:26:26.336Z",
+  "updated": "2026-12-29T21:26:46.068Z",
   "lastSlot": "2026-12-29T09:30",
   "rejectedTopics": [
     {
