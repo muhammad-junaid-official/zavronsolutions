@@ -4,14 +4,19 @@
   "processed": 156,
   "published": 156,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "campaign-reporting-structure-strategic-guide",
+    "title": "Campaign reporting structure: A Strategic Guide for US Brands",
+    "keyword": "Campaign reporting structure",
+    "status": "published"
+  },
   "activeRun": {
     "id": "0b5c139a-edf3-416e-8596-6e6401f1d16f",
     "slot": "2026-12-28T09:30",
     "target": 20,
     "done": 16
   },
-  "updated": "2026-12-29T00:00:40.359Z",
+  "updated": "2026-12-29T00:00:55.283Z",
   "lastSlot": "2026-12-28T09:30",
   "rejectedTopics": [
     {
