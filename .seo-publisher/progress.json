@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 170,
-  "published": 170,
+  "processed": 171,
+  "published": 171,
   "drafts": 0,
-  "pending": {
-    "slug": "local-seo-content-calendars",
-    "title": "Local SEO Content Calendars: A Guide for US Growth",
-    "keyword": "Local SEO content calendars",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "24a3c3e9-3760-4616-90d7-5c93b9b2fec8",
     "slot": "2026-12-29T09:30",
     "target": 20,
-    "done": 10
+    "done": 11
   },
-  "updated": "2026-12-29T21:31:01.439Z",
+  "updated": "2026-12-29T21:31:06.715Z",
   "lastSlot": "2026-12-29T09:30",
   "rejectedTopics": [
     {
