@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 167,
-  "published": 167,
+  "processed": 168,
+  "published": 168,
   "drafts": 0,
-  "pending": {
-    "slug": "wordpress-template-hierarchy-guide",
-    "title": "Understanding the WordPress Template Hierarchy Guide",
-    "keyword": "WordPress template hierarchy",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "24a3c3e9-3760-4616-90d7-5c93b9b2fec8",
     "slot": "2026-12-29T09:30",
     "target": 20,
-    "done": 7
+    "done": 8
   },
-  "updated": "2026-12-29T21:29:58.698Z",
+  "updated": "2026-12-29T21:30:04.167Z",
   "lastSlot": "2026-12-29T09:30",
   "rejectedTopics": [
     {
