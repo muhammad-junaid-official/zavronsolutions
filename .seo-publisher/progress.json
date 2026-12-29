@@ -4,14 +4,19 @@
   "processed": 167,
   "published": 167,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "wordpress-template-hierarchy-guide",
+    "title": "Understanding the WordPress Template Hierarchy Guide",
+    "keyword": "WordPress template hierarchy",
+    "status": "published"
+  },
   "activeRun": {
     "id": "24a3c3e9-3760-4616-90d7-5c93b9b2fec8",
     "slot": "2026-12-29T09:30",
     "target": 20,
     "done": 7
   },
-  "updated": "2026-12-29T21:29:39.828Z",
+  "updated": "2026-12-29T21:29:58.698Z",
   "lastSlot": "2026-12-29T09:30",
   "rejectedTopics": [
     {
