@@ -4,14 +4,19 @@
   "processed": 164,
   "published": 164,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "brand-image-selection-strategic-guide",
+    "title": "Brand image selection: A Strategic Guide for US Businesses",
+    "keyword": "Brand image selection",
+    "status": "published"
+  },
   "activeRun": {
     "id": "24a3c3e9-3760-4616-90d7-5c93b9b2fec8",
     "slot": "2026-12-29T09:30",
     "target": 20,
     "done": 4
   },
-  "updated": "2026-12-29T21:26:51.411Z",
+  "updated": "2026-12-29T21:27:06.690Z",
   "lastSlot": "2026-12-29T09:30",
   "rejectedTopics": [
     {
