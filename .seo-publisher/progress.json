@@ -4,14 +4,19 @@
   "processed": 169,
   "published": 169,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "seo-content-update-workflow",
+    "title": "SEO Content Update Workflow: A Guide for US Businesses",
+    "keyword": "SEO content update workflow",
+    "status": "published"
+  },
   "activeRun": {
     "id": "24a3c3e9-3760-4616-90d7-5c93b9b2fec8",
     "slot": "2026-12-29T09:30",
     "target": 20,
     "done": 9
   },
-  "updated": "2026-12-29T21:30:24.524Z",
+  "updated": "2026-12-29T21:30:37.505Z",
   "lastSlot": "2026-12-29T09:30",
   "rejectedTopics": [
     {
