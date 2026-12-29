@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 169,
-  "published": 169,
+  "processed": 170,
+  "published": 170,
   "drafts": 0,
-  "pending": {
-    "slug": "seo-content-update-workflow",
-    "title": "SEO Content Update Workflow: A Guide for US Businesses",
-    "keyword": "SEO content update workflow",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "24a3c3e9-3760-4616-90d7-5c93b9b2fec8",
     "slot": "2026-12-29T09:30",
     "target": 20,
-    "done": 9
+    "done": 10
   },
-  "updated": "2026-12-29T21:30:37.505Z",
+  "updated": "2026-12-29T21:30:44.969Z",
   "lastSlot": "2026-12-29T09:30",
   "rejectedTopics": [
     {
