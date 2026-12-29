@@ -4,14 +4,19 @@
   "processed": 173,
   "published": 173,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "marketing-campaign-visual-identity",
+    "title": "Marketing Campaign Visual Identity: A Strategic Guide for 2027",
+    "keyword": "Marketing campaign visual identity",
+    "status": "published"
+  },
   "activeRun": {
     "id": "24a3c3e9-3760-4616-90d7-5c93b9b2fec8",
     "slot": "2026-12-29T09:30",
     "target": 20,
     "done": 13
   },
-  "updated": "2026-12-29T21:31:42.237Z",
+  "updated": "2026-12-29T21:31:53.990Z",
   "lastSlot": "2026-12-29T09:30",
   "rejectedTopics": [
     {
