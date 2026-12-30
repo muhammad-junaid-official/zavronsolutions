@@ -4,14 +4,19 @@
   "processed": 197,
   "published": 197,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "website-empty-state-design-best-practices",
+    "title": "Website Empty State Design: Best Practices for US Business",
+    "keyword": "Website empty state design",
+    "status": "published"
+  },
   "activeRun": {
     "id": "39e81e07-f425-4166-aa5a-7cffe908c602",
     "slot": "2026-12-30T09:30",
     "target": 20,
     "done": 17
   },
-  "updated": "2026-12-30T21:41:36.292Z",
+  "updated": "2026-12-30T21:41:53.334Z",
   "lastSlot": "2026-12-30T09:30",
   "rejectedTopics": [
     {
