@@ -4,14 +4,19 @@
   "processed": 181,
   "published": 181,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "mobile-page-layout-planning-a-strategic-guide",
+    "title": "Mobile Page Layout Planning: A Strategic Guide for US Brands",
+    "keyword": "Mobile page layout planning",
+    "status": "published"
+  },
   "activeRun": {
     "id": "39e81e07-f425-4166-aa5a-7cffe908c602",
     "slot": "2026-12-30T09:30",
     "target": 20,
     "done": 1
   },
-  "updated": "2026-12-30T21:36:03.935Z",
+  "updated": "2026-12-30T21:36:24.826Z",
   "lastSlot": "2026-12-30T09:30",
   "rejectedTopics": [
     {
