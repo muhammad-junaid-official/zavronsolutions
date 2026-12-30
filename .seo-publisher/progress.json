@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 192,
-  "published": 192,
+  "processed": 193,
+  "published": 193,
   "drafts": 0,
-  "pending": {
-    "slug": "website-database-query-optimization-guide",
-    "title": "Website Database Query Optimization: A Guide for US Growth",
-    "keyword": "Website database query optimization",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "39e81e07-f425-4166-aa5a-7cffe908c602",
     "slot": "2026-12-30T09:30",
     "target": 20,
-    "done": 12
+    "done": 13
   },
-  "updated": "2026-12-30T21:39:59.779Z",
+  "updated": "2026-12-30T21:40:04.996Z",
   "lastSlot": "2026-12-30T09:30",
   "rejectedTopics": [
     {
