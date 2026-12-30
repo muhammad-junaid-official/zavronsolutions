@@ -4,14 +4,19 @@
   "processed": 191,
   "published": 191,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "website-content-migration-mapping-guide",
+    "title": "Website Content Migration Mapping: A Strategic Guide",
+    "keyword": "Website content migration mapping",
+    "status": "published"
+  },
   "activeRun": {
     "id": "39e81e07-f425-4166-aa5a-7cffe908c602",
     "slot": "2026-12-30T09:30",
     "target": 20,
     "done": 11
   },
-  "updated": "2026-12-30T21:39:19.678Z",
+  "updated": "2026-12-30T21:39:38.510Z",
   "lastSlot": "2026-12-30T09:30",
   "rejectedTopics": [
     {
