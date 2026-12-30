@@ -4,14 +4,19 @@
   "processed": 186,
   "published": 186,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "original-research-page-structure-for-digital-growth",
+    "title": "Original Research Page Structure for Digital Growth",
+    "keyword": "Original research page structure",
+    "status": "published"
+  },
   "activeRun": {
     "id": "39e81e07-f425-4166-aa5a-7cffe908c602",
     "slot": "2026-12-30T09:30",
     "target": 20,
     "done": 6
   },
-  "updated": "2026-12-30T21:37:57.238Z",
+  "updated": "2026-12-30T21:38:08.495Z",
   "lastSlot": "2026-12-30T09:30",
   "rejectedTopics": [
     {
