@@ -1,11 +1,83 @@
 {
   "owner": "github-seo-auto-publisher-v1",
-  "checkedAt": "2026-12-30T10:34:18.072Z",
-  "eligible": 322,
-  "processed": 10,
+  "checkedAt": "2026-12-30T21:27:34.806Z",
+  "eligible": 324,
+  "processed": 4,
   "pending": 9,
   "missingSecrets": 0,
   "rows": [
+    {
+      "slug": "grow-your-business-online-with-zavron-solutions",
+      "title": "Grow Your Business Online with Zavron Solutions: A Guide",
+      "date": "2026-12-30T20:02:44.575Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/grow-your-business-online-with-zavron-solutions.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122141859915461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-30T21:27:30.979Z"
+    },
+    {
+      "slug": "seo-and-marketing-for-zavron",
+      "title": "SEO and Marketing For Zavron: A Strategic Digital Guide",
+      "date": "2026-12-30T20:01:29.851Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/seo-and-marketing-for-zavron.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122141859687461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-30T21:27:02.048Z"
+    },
+    {
+      "slug": "seo-internal-link-audits",
+      "title": "SEO Internal Link Audits: A Strategic Guide for US Websites",
+      "date": "2026-12-29T21:36:12.143Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/seo-internal-link-audits.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122141859555461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-30T21:26:30.308Z"
+    },
+    {
+      "slug": "ecommerce-stock-messaging-guide",
+      "title": "Ecommerce Stock Messaging: A Strategic Guide for 2027",
+      "date": "2026-12-29T21:35:55.253Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/ecommerce-stock-messaging-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122141859315461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2026-12-30T21:25:54.869Z"
+    },
     {
       "slug": "wordpress-multisite-planning-framework",
       "title": "WordPress Multisite Planning: A Strategic Framework for Scaling",
@@ -653,78 +725,6 @@
         }
       },
       "updatedAt": "2026-12-29T16:45:55.949Z"
-    },
-    {
-      "slug": "ecommerce-product-comparison-ux-for-zavron-admin",
-      "title": "Optimizing Ecommerce Product Comparison UX for Zavron Growth",
-      "date": "2026-12-28T23:55:21.850Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/ecommerce-product-comparison-ux-for-zavron-admin.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122141579883461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-29T16:45:20.142Z"
-    },
-    {
-      "slug": "social-media-graphic-systems-scaling-visual-brand",
-      "title": "Social Media Graphic Systems: Scaling Your Visual Brand Identity",
-      "date": "2026-12-28T23:55:03.635Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/social-media-graphic-systems-scaling-visual-brand.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122141579541461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-29T16:44:44.372Z"
-    },
-    {
-      "slug": "web-component-accessibility-guide",
-      "title": "Web Component Accessibility: A Practical Guide for US Growth",
-      "date": "2026-12-28T16:06:07.248Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/web-component-accessibility-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122141579241461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-29T16:44:12.983Z"
-    },
-    {
-      "slug": "website-project-acceptance-criteria-guide",
-      "title": "Website project acceptance criteria: Handling Scope Evolution",
-      "date": "2026-12-28T16:05:49.660Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/website-project-acceptance-criteria-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122141481177461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-29T08:28:12.566Z"
     }
   ]
 }
