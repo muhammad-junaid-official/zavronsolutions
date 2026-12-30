@@ -4,14 +4,19 @@
   "processed": 198,
   "published": 198,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "social-content-visual-planning-strategic-guide",
+    "title": "Social Content Visual Planning: A Strategic Guide for 2027",
+    "keyword": "Social content visual planning",
+    "status": "published"
+  },
   "activeRun": {
     "id": "39e81e07-f425-4166-aa5a-7cffe908c602",
     "slot": "2026-12-30T09:30",
     "target": 20,
     "done": 18
   },
-  "updated": "2026-12-30T21:41:58.263Z",
+  "updated": "2026-12-30T21:42:13.951Z",
   "lastSlot": "2026-12-30T09:30",
   "rejectedTopics": [
     {
