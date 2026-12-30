@@ -4,14 +4,19 @@
   "processed": 192,
   "published": 192,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "website-database-query-optimization-guide",
+    "title": "Website Database Query Optimization: A Guide for US Growth",
+    "keyword": "Website database query optimization",
+    "status": "published"
+  },
   "activeRun": {
     "id": "39e81e07-f425-4166-aa5a-7cffe908c602",
     "slot": "2026-12-30T09:30",
     "target": 20,
     "done": 12
   },
-  "updated": "2026-12-30T21:39:43.358Z",
+  "updated": "2026-12-30T21:39:59.779Z",
   "lastSlot": "2026-12-30T09:30",
   "rejectedTopics": [
     {
