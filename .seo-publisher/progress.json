@@ -11,7 +11,7 @@
     "target": 20,
     "done": 1
   },
-  "updated": "2026-12-30T21:35:49.235Z",
+  "updated": "2026-12-30T21:36:03.935Z",
   "lastSlot": "2026-12-30T09:30",
   "rejectedTopics": [
     {
@@ -480,6 +480,13 @@
       "keyword": "Graphic design feedback workflow",
       "slug": "graphic-design-feedback-workflow",
       "title": "Graphic design feedback workflow: Streamlining Team Collaboration",
+      "status": "rejected",
+      "reason": "Factual review required"
+    },
+    {
+      "keyword": "Website lead form followup",
+      "slug": "website-lead-form-followup-strategy",
+      "title": "Mastering Website Lead Form Followup for Growth and Trust",
       "status": "rejected",
       "reason": "Factual review required"
     }
