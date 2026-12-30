@@ -4,14 +4,19 @@
   "processed": 193,
   "published": 193,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "wordpress-update-testing-guide",
+    "title": "WordPress Update Testing: A Guide for US Business Growth",
+    "keyword": "WordPress update testing",
+    "status": "published"
+  },
   "activeRun": {
     "id": "39e81e07-f425-4166-aa5a-7cffe908c602",
     "slot": "2026-12-30T09:30",
     "target": 20,
     "done": 13
   },
-  "updated": "2026-12-30T21:40:04.996Z",
+  "updated": "2026-12-30T21:40:15.905Z",
   "lastSlot": "2026-12-30T09:30",
   "rejectedTopics": [
     {
