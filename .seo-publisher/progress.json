@@ -4,14 +4,19 @@
   "processed": 190,
   "published": 190,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "content-distribution-planning-growth-guide",
+    "title": "Content Distribution Planning: A Guide for US Business Growth",
+    "keyword": "Content distribution planning",
+    "status": "published"
+  },
   "activeRun": {
     "id": "39e81e07-f425-4166-aa5a-7cffe908c602",
     "slot": "2026-12-30T09:30",
     "target": 20,
     "done": 10
   },
-  "updated": "2026-12-30T21:39:03.617Z",
+  "updated": "2026-12-30T21:39:14.885Z",
   "lastSlot": "2026-12-30T09:30",
   "rejectedTopics": [
     {
