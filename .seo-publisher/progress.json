@@ -11,7 +11,7 @@
     "target": 20,
     "done": 16
   },
-  "updated": "2026-12-30T21:40:59.714Z",
+  "updated": "2026-12-30T21:41:12.993Z",
   "lastSlot": "2026-12-30T09:30",
   "rejectedTopics": [
     {
@@ -487,6 +487,13 @@
       "keyword": "Website lead form followup",
       "slug": "website-lead-form-followup-strategy",
       "title": "Mastering Website Lead Form Followup for Growth and Trust",
+      "status": "rejected",
+      "reason": "Factual review required"
+    },
+    {
+      "keyword": "Local business case studies",
+      "slug": "local-business-case-studies-for-growth",
+      "title": "Local Business Case Studies: Strategies for US Brand Growth",
       "status": "rejected",
       "reason": "Factual review required"
     }
