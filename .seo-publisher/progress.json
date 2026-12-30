@@ -11,7 +11,7 @@
     "target": 20,
     "done": 1
   },
-  "updated": "2026-12-30T21:35:36.724Z",
+  "updated": "2026-12-30T21:35:49.235Z",
   "lastSlot": "2026-12-30T09:30",
   "rejectedTopics": [
     {
@@ -473,6 +473,13 @@
       "keyword": "Marketing attribution overview",
       "slug": "marketing-attribution-overview",
       "title": "Marketing Attribution Overview: A Strategic Guide for US Brands",
+      "status": "rejected",
+      "reason": "Factual review required"
+    },
+    {
+      "keyword": "Graphic design feedback workflow",
+      "slug": "graphic-design-feedback-workflow",
+      "title": "Graphic design feedback workflow: Streamlining Team Collaboration",
       "status": "rejected",
       "reason": "Factual review required"
     }
