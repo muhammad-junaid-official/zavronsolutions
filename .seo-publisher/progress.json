@@ -4,14 +4,19 @@
   "processed": 188,
   "published": 188,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "ui-interaction-feedback-best-practices",
+    "title": "UI interaction feedback: Essential Strategies for Usability",
+    "keyword": "UI interaction feedback",
+    "status": "published"
+  },
   "activeRun": {
     "id": "39e81e07-f425-4166-aa5a-7cffe908c602",
     "slot": "2026-12-30T09:30",
     "target": 20,
     "done": 8
   },
-  "updated": "2026-12-30T21:38:29.292Z",
+  "updated": "2026-12-30T21:38:40.637Z",
   "lastSlot": "2026-12-30T09:30",
   "rejectedTopics": [
     {
