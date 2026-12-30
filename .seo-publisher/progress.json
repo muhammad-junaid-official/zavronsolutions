@@ -4,14 +4,19 @@
   "processed": 187,
   "published": 187,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "website-glossary-architecture-guide",
+    "title": "Website Glossary Architecture: A Guide for US Business Sites",
+    "keyword": "Website glossary architecture",
+    "status": "published"
+  },
   "activeRun": {
     "id": "39e81e07-f425-4166-aa5a-7cffe908c602",
     "slot": "2026-12-30T09:30",
     "target": 20,
     "done": 7
   },
-  "updated": "2026-12-30T21:38:13.528Z",
+  "updated": "2026-12-30T21:38:24.228Z",
   "lastSlot": "2026-12-30T09:30",
   "rejectedTopics": [
     {
