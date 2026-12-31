@@ -4,14 +4,19 @@
   "processed": 205,
   "published": 205,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "marketing-campaign-creative-testing-strategy",
+    "title": "Marketing Campaign Creative Testing: A Strategic Guide for Growth",
+    "keyword": "Marketing campaign creative testing",
+    "status": "published"
+  },
   "activeRun": {
     "id": "1ad07982-7219-4a54-835b-e2a00b5259c6",
     "slot": "2026-12-31T09:30",
     "target": 20,
     "done": 5
   },
-  "updated": "2026-12-31T21:00:45.409Z",
+  "updated": "2026-12-31T21:01:00.339Z",
   "lastSlot": "2026-12-31T09:30",
   "rejectedTopics": [
     {
