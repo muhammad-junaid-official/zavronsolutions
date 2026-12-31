@@ -4,14 +4,19 @@
   "processed": 210,
   "published": 210,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "wordpress-staging-deployment-guide",
+    "title": "WordPress Staging Deployment: A Guide for US Business Growth",
+    "keyword": "WordPress staging deployment",
+    "status": "published"
+  },
   "activeRun": {
     "id": "1ad07982-7219-4a54-835b-e2a00b5259c6",
     "slot": "2026-12-31T09:30",
     "target": 20,
     "done": 10
   },
-  "updated": "2026-12-31T21:02:53.000Z",
+  "updated": "2026-12-31T21:03:03.486Z",
   "lastSlot": "2026-12-31T09:30",
   "rejectedTopics": [
     {
