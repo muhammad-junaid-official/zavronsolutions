@@ -4,14 +4,19 @@
   "processed": 208,
   "published": 208,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "website-visitor-journey-analysis-guide",
+    "title": "Website Visitor Journey Analysis: A Guide for US Growth",
+    "keyword": "Website visitor journey analysis",
+    "status": "published"
+  },
   "activeRun": {
     "id": "1ad07982-7219-4a54-835b-e2a00b5259c6",
     "slot": "2026-12-31T09:30",
     "target": 20,
     "done": 8
   },
-  "updated": "2026-12-31T21:01:55.202Z",
+  "updated": "2026-12-31T21:02:11.656Z",
   "lastSlot": "2026-12-31T09:30",
   "rejectedTopics": [
     {
