@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 202,
-  "published": 202,
+  "processed": 203,
+  "published": 203,
   "drafts": 0,
-  "pending": {
-    "slug": "seo-snippet-testing-strategic-guide",
-    "title": "SEO Snippet Testing: A Strategic Guide for US Businesses",
-    "keyword": "SEO snippet testing",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "1ad07982-7219-4a54-835b-e2a00b5259c6",
     "slot": "2026-12-31T09:30",
     "target": 20,
-    "done": 2
+    "done": 3
   },
-  "updated": "2026-12-31T20:59:47.412Z",
+  "updated": "2026-12-31T20:59:52.187Z",
   "lastSlot": "2026-12-31T09:30",
   "rejectedTopics": [
     {
