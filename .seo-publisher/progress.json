@@ -4,14 +4,19 @@
   "processed": 216,
   "published": 216,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "short-form-video-storyboards-for-brand-storytelling",
+    "title": "Short form video storyboards for effective brand storytelling",
+    "keyword": "Short form video storyboards",
+    "status": "published"
+  },
   "activeRun": {
     "id": "1ad07982-7219-4a54-835b-e2a00b5259c6",
     "slot": "2026-12-31T09:30",
     "target": 20,
     "done": 16
   },
-  "updated": "2026-12-31T21:05:00.074Z",
+  "updated": "2026-12-31T21:05:13.772Z",
   "lastSlot": "2026-12-31T09:30",
   "rejectedTopics": [
     {
