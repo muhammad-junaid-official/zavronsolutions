@@ -11,7 +11,7 @@
     "target": 20,
     "done": 9
   },
-  "updated": "2026-12-31T21:02:16.145Z",
+  "updated": "2026-12-31T21:02:31.256Z",
   "lastSlot": "2026-12-31T09:30",
   "rejectedTopics": [
     {
@@ -510,6 +510,13 @@
       "title": "",
       "status": "rejected",
       "reason": "Gemini output was incomplete or not valid JSON."
+    },
+    {
+      "keyword": "Website contact page design",
+      "slug": "website-contact-page-design-strategic-guide",
+      "title": "Website contact page design: A Strategic Guide for US Brands",
+      "status": "rejected",
+      "reason": "SEO checklist below 99"
     }
   ],
   "lastDeferred": null
