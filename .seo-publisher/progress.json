@@ -4,14 +4,19 @@
   "processed": 202,
   "published": 202,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "seo-snippet-testing-strategic-guide",
+    "title": "SEO Snippet Testing: A Strategic Guide for US Businesses",
+    "keyword": "SEO snippet testing",
+    "status": "published"
+  },
   "activeRun": {
     "id": "1ad07982-7219-4a54-835b-e2a00b5259c6",
     "slot": "2026-12-31T09:30",
     "target": 20,
     "done": 2
   },
-  "updated": "2026-12-31T20:59:28.312Z",
+  "updated": "2026-12-31T20:59:47.412Z",
   "lastSlot": "2026-12-31T09:30",
   "rejectedTopics": [
     {
