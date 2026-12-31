@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 207,
-  "published": 207,
+  "processed": 208,
+  "published": 208,
   "drafts": 0,
-  "pending": {
-    "slug": "local-business-website-testimonials-guide",
-    "title": "Local business website testimonials: A Guide for US Growth",
-    "keyword": "Local business website testimonials",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "1ad07982-7219-4a54-835b-e2a00b5259c6",
     "slot": "2026-12-31T09:30",
     "target": 20,
-    "done": 7
+    "done": 8
   },
-  "updated": "2026-12-31T21:01:50.801Z",
+  "updated": "2026-12-31T21:01:55.202Z",
   "lastSlot": "2026-12-31T09:30",
   "rejectedTopics": [
     {
