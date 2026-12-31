@@ -4,14 +4,19 @@
   "processed": 211,
   "published": 211,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "ui-design-handoff-notes",
+    "title": "UI design handoff notes: A Guide for Efficient Development",
+    "keyword": "UI design handoff notes",
+    "status": "published"
+  },
   "activeRun": {
     "id": "1ad07982-7219-4a54-835b-e2a00b5259c6",
     "slot": "2026-12-31T09:30",
     "target": 20,
     "done": 11
   },
-  "updated": "2026-12-31T21:03:08.051Z",
+  "updated": "2026-12-31T21:03:20.949Z",
   "lastSlot": "2026-12-31T09:30",
   "rejectedTopics": [
     {
