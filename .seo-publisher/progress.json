@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 204,
-  "published": 204,
+  "processed": 205,
+  "published": 205,
   "drafts": 0,
-  "pending": {
-    "slug": "checkout-accessibility-testing",
-    "title": "Checkout Accessibility Testing: A Guide for US E-Commerce",
-    "keyword": "Checkout accessibility testing",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "1ad07982-7219-4a54-835b-e2a00b5259c6",
     "slot": "2026-12-31T09:30",
     "target": 20,
-    "done": 4
+    "done": 5
   },
-  "updated": "2026-12-31T21:00:40.443Z",
+  "updated": "2026-12-31T21:00:45.409Z",
   "lastSlot": "2026-12-31T09:30",
   "rejectedTopics": [
     {
