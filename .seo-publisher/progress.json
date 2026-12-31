@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 212,
-  "published": 212,
+  "processed": 213,
+  "published": 213,
   "drafts": 0,
-  "pending": {
-    "slug": "woocommerce-shipping-page-design-best-practices",
-    "title": "WooCommerce Shipping Page Design: Best Practices for US Stores",
-    "keyword": "WooCommerce shipping page design",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "1ad07982-7219-4a54-835b-e2a00b5259c6",
     "slot": "2026-12-31T09:30",
     "target": 20,
-    "done": 12
+    "done": 13
   },
-  "updated": "2026-12-31T21:03:43.585Z",
+  "updated": "2026-12-31T21:03:47.983Z",
   "lastSlot": "2026-12-31T09:30",
   "rejectedTopics": [
     {
