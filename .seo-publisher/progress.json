@@ -11,7 +11,7 @@
     "target": 20,
     "done": 6
   },
-  "updated": "2026-12-31T21:01:04.992Z",
+  "updated": "2026-12-31T21:01:17.094Z",
   "lastSlot": "2026-12-31T09:30",
   "rejectedTopics": [
     {
@@ -503,6 +503,13 @@
       "title": "",
       "status": "rejected",
       "reason": "Gemini did not return the requested JSON object."
+    },
+    {
+      "keyword": "Website design approval workflow",
+      "slug": "",
+      "title": "",
+      "status": "rejected",
+      "reason": "Gemini output was incomplete or not valid JSON."
     }
   ],
   "lastDeferred": null
