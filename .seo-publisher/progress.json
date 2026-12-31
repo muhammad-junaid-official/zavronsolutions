@@ -4,14 +4,19 @@
   "processed": 207,
   "published": 207,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "local-business-website-testimonials-guide",
+    "title": "Local business website testimonials: A Guide for US Growth",
+    "keyword": "Local business website testimonials",
+    "status": "published"
+  },
   "activeRun": {
     "id": "1ad07982-7219-4a54-835b-e2a00b5259c6",
     "slot": "2026-12-31T09:30",
     "target": 20,
     "done": 7
   },
-  "updated": "2026-12-31T21:01:39.248Z",
+  "updated": "2026-12-31T21:01:50.801Z",
   "lastSlot": "2026-12-31T09:30",
   "rejectedTopics": [
     {
