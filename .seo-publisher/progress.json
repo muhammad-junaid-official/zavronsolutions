@@ -4,14 +4,19 @@
   "processed": 217,
   "published": 217,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "marketing-channel-landing-pages-best-practices",
+    "title": "Marketing channel landing pages: Best Practices for US Growth",
+    "keyword": "Marketing channel landing pages",
+    "status": "published"
+  },
   "activeRun": {
     "id": "1ad07982-7219-4a54-835b-e2a00b5259c6",
     "slot": "2026-12-31T09:30",
     "target": 20,
     "done": 17
   },
-  "updated": "2026-12-31T21:05:20.247Z",
+  "updated": "2026-12-31T21:05:31.559Z",
   "lastSlot": "2026-12-31T09:30",
   "rejectedTopics": [
     {
