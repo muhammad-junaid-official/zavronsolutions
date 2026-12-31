@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 219,
-  "published": 219,
+  "processed": 220,
+  "published": 220,
   "drafts": 0,
-  "pending": {
-    "slug": "website-content-delivery-networks-guide",
-    "title": "Website Content Delivery Networks: A Guide for US Performance",
-    "keyword": "Website content delivery networks",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "1ad07982-7219-4a54-835b-e2a00b5259c6",
     "slot": "2026-12-31T09:30",
     "target": 20,
-    "done": 19
+    "done": 20
   },
-  "updated": "2026-12-31T21:06:03.551Z",
+  "updated": "2026-12-31T21:06:09.282Z",
   "lastSlot": "2026-12-31T09:30",
   "rejectedTopics": [
     {
