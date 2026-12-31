@@ -4,14 +4,19 @@
   "processed": 215,
   "published": 215,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "website-terminology-consistency-strategic-guide",
+    "title": "Website Terminology Consistency: A Strategic Guide for Brands",
+    "keyword": "Website terminology consistency",
+    "status": "published"
+  },
   "activeRun": {
     "id": "1ad07982-7219-4a54-835b-e2a00b5259c6",
     "slot": "2026-12-31T09:30",
     "target": 20,
     "done": 15
   },
-  "updated": "2026-12-31T21:04:22.618Z",
+  "updated": "2026-12-31T21:04:39.449Z",
   "lastSlot": "2026-12-31T09:30",
   "rejectedTopics": [
     {
