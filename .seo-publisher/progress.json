@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 203,
-  "published": 203,
+  "processed": 204,
+  "published": 204,
   "drafts": 0,
-  "pending": {
-    "slug": "wordpress-menu-organization-guide",
-    "title": "Mastering WordPress Menu Organization: A Strategic Guide",
-    "keyword": "WordPress menu organization",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "1ad07982-7219-4a54-835b-e2a00b5259c6",
     "slot": "2026-12-31T09:30",
     "target": 20,
-    "done": 3
+    "done": 4
   },
-  "updated": "2026-12-31T21:00:12.393Z",
+  "updated": "2026-12-31T21:00:17.475Z",
   "lastSlot": "2026-12-31T09:30",
   "rejectedTopics": [
     {
