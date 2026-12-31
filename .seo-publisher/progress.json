@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 213,
-  "published": 213,
+  "processed": 214,
+  "published": 214,
   "drafts": 0,
-  "pending": {
-    "slug": "website-sitemap-index-planning-guide",
-    "title": "Website Sitemap Index Planning: A Guide for US Business Growth",
-    "keyword": "Website sitemap index planning",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "1ad07982-7219-4a54-835b-e2a00b5259c6",
     "slot": "2026-12-31T09:30",
     "target": 20,
-    "done": 13
+    "done": 14
   },
-  "updated": "2026-12-31T21:04:03.616Z",
+  "updated": "2026-12-31T21:04:08.086Z",
   "lastSlot": "2026-12-31T09:30",
   "rejectedTopics": [
     {
