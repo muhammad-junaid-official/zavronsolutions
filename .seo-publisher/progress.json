@@ -4,14 +4,19 @@
   "processed": 209,
   "published": 209,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "website-environment-configuration-guide",
+    "title": "Website Environment Configuration: A Guide for US Growth",
+    "keyword": "Website environment configuration",
+    "status": "published"
+  },
   "activeRun": {
     "id": "1ad07982-7219-4a54-835b-e2a00b5259c6",
     "slot": "2026-12-31T09:30",
     "target": 20,
     "done": 9
   },
-  "updated": "2026-12-31T21:02:31.256Z",
+  "updated": "2026-12-31T21:02:48.496Z",
   "lastSlot": "2026-12-31T09:30",
   "rejectedTopics": [
     {
