@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 201,
-  "published": 201,
+  "processed": 202,
+  "published": 202,
   "drafts": 0,
-  "pending": {
-    "slug": "wordpress-image-compression-guide",
-    "title": "WordPress Image Compression: A Guide for Faster Websites",
-    "keyword": "WordPress image compression",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "1ad07982-7219-4a54-835b-e2a00b5259c6",
     "slot": "2026-12-31T09:30",
     "target": 20,
-    "done": 1
+    "done": 2
   },
-  "updated": "2026-12-31T20:59:23.069Z",
+  "updated": "2026-12-31T20:59:28.312Z",
   "lastSlot": "2026-12-31T09:30",
   "rejectedTopics": [
     {
