@@ -11,7 +11,7 @@
     "target": 20,
     "done": 16
   },
-  "updated": "2026-12-31T21:04:43.686Z",
+  "updated": "2026-12-31T21:05:00.074Z",
   "lastSlot": "2026-12-31T09:30",
   "rejectedTopics": [
     {
@@ -517,6 +517,13 @@
       "title": "Website contact page design: A Strategic Guide for US Brands",
       "status": "rejected",
       "reason": "SEO checklist below 99"
+    },
+    {
+      "keyword": "Website progressive disclosure patterns",
+      "slug": "website-progressive-disclosure-patterns-guide",
+      "title": "Website Progressive Disclosure Patterns: A Guide for US Brands",
+      "status": "rejected",
+      "reason": "Factual review required"
     }
   ],
   "lastDeferred": null
