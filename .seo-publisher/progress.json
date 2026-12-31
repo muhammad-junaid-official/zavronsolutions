@@ -4,14 +4,19 @@
   "processed": 212,
   "published": 212,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "woocommerce-shipping-page-design-best-practices",
+    "title": "WooCommerce Shipping Page Design: Best Practices for US Stores",
+    "keyword": "WooCommerce shipping page design",
+    "status": "published"
+  },
   "activeRun": {
     "id": "1ad07982-7219-4a54-835b-e2a00b5259c6",
     "slot": "2026-12-31T09:30",
     "target": 20,
     "done": 12
   },
-  "updated": "2026-12-31T21:03:25.569Z",
+  "updated": "2026-12-31T21:03:43.585Z",
   "lastSlot": "2026-12-31T09:30",
   "rejectedTopics": [
     {
