@@ -4,14 +4,19 @@
   "processed": 218,
   "published": 218,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "website-search-result-layouts-strategies",
+    "title": "Website search result layouts: Strategies for US Brands",
+    "keyword": "Website search result layouts",
+    "status": "published"
+  },
   "activeRun": {
     "id": "1ad07982-7219-4a54-835b-e2a00b5259c6",
     "slot": "2026-12-31T09:30",
     "target": 20,
     "done": 18
   },
-  "updated": "2026-12-31T21:05:35.986Z",
+  "updated": "2026-12-31T21:05:47.303Z",
   "lastSlot": "2026-12-31T09:30",
   "rejectedTopics": [
     {
