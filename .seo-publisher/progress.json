@@ -11,7 +11,7 @@
     "target": 20,
     "done": 0
   },
-  "updated": "2027-01-01T21:26:59.619Z",
+  "updated": "2027-01-01T21:27:34.587Z",
   "lastSlot": "2027-01-01T09:30",
   "rejectedTopics": [
     {
@@ -521,7 +521,7 @@
     {
       "keyword": "website progressive disclosure patterns",
       "slug": "website-progressive-disclosure-patterns-for-ux-growth",
-      "title": "Applying Website Progressive Disclosure Patterns for Growth",
+      "title": "Website Progressive Disclosure Patterns for UX Growth",
       "status": "rejected",
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     }
