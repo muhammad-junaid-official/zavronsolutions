@@ -1,22 +1,17 @@
 {
   "owner": "github-seo-auto-publisher-v1",
   "scheduleId": "614f8c53-97be-412d-89b8-6761e0ddfa70",
-  "processed": 220,
-  "published": 220,
+  "processed": 221,
+  "published": 221,
   "drafts": 0,
-  "pending": {
-    "slug": "interactive-website-content-filtering-strategy",
-    "title": "Interactive Website Content Filtering for US Businesses",
-    "keyword": "interactive website content filtering",
-    "status": "published"
-  },
+  "pending": null,
   "activeRun": {
     "id": "8b41f0a7-b72a-439f-b251-5a8c291585e8",
     "slot": "2027-01-01T09:30",
     "target": 20,
-    "done": 0
+    "done": 1
   },
-  "updated": "2027-01-01T21:28:09.295Z",
+  "updated": "2027-01-01T21:28:14.606Z",
   "lastSlot": "2027-01-01T09:30",
   "rejectedTopics": [
     {
