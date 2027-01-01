@@ -11,7 +11,7 @@
     "target": 20,
     "done": 2
   },
-  "updated": "2027-01-01T21:29:01.198Z",
+  "updated": "2027-01-01T21:29:35.035Z",
   "lastSlot": "2027-01-01T09:30",
   "rejectedTopics": [
     {
@@ -330,13 +330,6 @@
       "reason": "Factual review required"
     },
     {
-      "keyword": "website feature documentation",
-      "slug": "website-feature-documentation-for-scalable-businesses",
-      "title": "Website Feature Documentation for Scalable US Businesses",
-      "status": "rejected",
-      "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
-    },
-    {
       "keyword": "digital asset governance systems",
       "slug": "digital-asset-governance-systems-scaling-growth",
       "title": "Digital Asset Governance Systems for Scaling Business Growth",
@@ -522,6 +515,13 @@
       "keyword": "website progressive disclosure patterns",
       "slug": "website-progressive-disclosure-patterns-for-ux-growth",
       "title": "Website Progressive Disclosure Patterns for UX Growth",
+      "status": "rejected",
+      "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
+    },
+    {
+      "keyword": "website feature documentation",
+      "slug": "website-feature-documentation-for-scalable-businesses",
+      "title": "Website Feature Documentation for Scalable US Businesses",
       "status": "rejected",
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     }
