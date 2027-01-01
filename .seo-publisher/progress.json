@@ -11,7 +11,7 @@
     "target": 20,
     "done": 0
   },
-  "updated": "2027-01-01T21:24:38.762Z",
+  "updated": "2027-01-01T21:25:17.595Z",
   "lastSlot": "2027-01-01T09:30",
   "rejectedTopics": [
     {
@@ -519,11 +519,11 @@
       "reason": "SEO checklist below 99"
     },
     {
-      "keyword": "Website progressive disclosure patterns",
-      "slug": "website-progressive-disclosure-patterns-guide",
-      "title": "Website Progressive Disclosure Patterns: A Guide for US Brands",
+      "keyword": "website progressive disclosure patterns",
+      "slug": "website-progressive-disclosure-patterns",
+      "title": "Website Progressive Disclosure Patterns for US Brands",
       "status": "rejected",
-      "reason": "Factual review required"
+      "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     }
   ],
   "lastDeferred": null
