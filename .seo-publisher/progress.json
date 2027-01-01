@@ -4,14 +4,19 @@
   "processed": 222,
   "published": 222,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "technical-seo-audits-scaling-us-business-websites",
+    "title": "Technical SEO Audits for Scaling US Business Websites",
+    "keyword": "technical SEO audits",
+    "status": "published"
+  },
   "activeRun": {
     "id": "8b41f0a7-b72a-439f-b251-5a8c291585e8",
     "slot": "2027-01-01T09:30",
     "target": 20,
     "done": 2
   },
-  "updated": "2027-01-01T21:32:06.811Z",
+  "updated": "2027-01-01T21:32:41.377Z",
   "lastSlot": "2027-01-01T09:30",
   "rejectedTopics": [
     {
