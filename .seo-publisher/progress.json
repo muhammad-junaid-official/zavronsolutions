@@ -11,7 +11,7 @@
     "target": 20,
     "done": 3
   },
-  "updated": "2027-01-01T21:36:35.525Z",
+  "updated": "2027-01-01T21:37:06.986Z",
   "lastSlot": "2027-01-01T09:30",
   "rejectedTopics": [
     {
@@ -526,5 +526,8 @@
       "reason": "Duplicate title, keyword or slug detected. Trying a different topic is required."
     }
   ],
-  "lastDeferred": null
+  "lastDeferred": {
+    "reason": "Gemini quota or rate limit reached (HTTP 429). Unfinished articles retained; retry at the next recovery slot.",
+    "at": "2027-01-01T21:37:06.986Z"
+  }
 }
