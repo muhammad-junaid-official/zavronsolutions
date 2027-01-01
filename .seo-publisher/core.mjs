@@ -696,7 +696,7 @@ function backlinkSchedule(input={}){
  return {frequency,timezone,time:times[0],perRun,importSocial:input.importSocial===true,maintainReadme:input.maintainReadme===true};
 }
 function backlinkSocialSources(report){
- const hosts={facebook:['facebook.com','fb.com'],instagram:['instagram.com'],linkedin:['linkedin.com'],x:['x.com','twitter.com'],pinterest:['pinterest.com'],tiktok:['tiktok.com'],youtube:['youtube.com','youtu.be'],threads:['threads.net','threads.com'],bluesky:['bsky.app'],telegram:['t.me']};
+ const hosts={facebook:['facebook.com','fb.com'],instagram:['instagram.com'],linkedin:['linkedin.com'],x:['x.com','twitter.com'],pinterest:['pinterest.com'],tiktok:['tiktok.com'],youtube:['youtube.com','youtu.be'],threads:['threads.net','threads.com'],bluesky:['bsky.app'],telegram:['t.me'],blogger:['blogspot.com','blogger.com']};
  const items=new Map();
  for(const row of (report?.rows||[]).slice(0,250)){
   for(const [platform,delivery] of Object.entries(row.deliveries||{})){
@@ -776,7 +776,7 @@ export {safeBacklinkSource,hostKey,isPublicAddress,findBacklinks,verifyBacklink,
 // The GitHub ledger records only public article data and delivery status, never keys.
 const socialConfigPath='.seo-publisher/social-config.json',socialReportPath='.seo-publisher/social-report.json';
 const SOCIAL_PLATFORMS=['facebook','instagram','linkedin','x','threads','pinterest','bluesky','telegram','discord','google_business','mastodon','tiktok'];
-const SOCIAL_DIRECT=['facebook-direct','instagram-direct','telegram-direct'];
+const SOCIAL_DIRECT=['facebook-direct','instagram-direct','telegram-direct','pinterest-direct','blogger-direct'];
 const ZAVRON_FACEBOOK_PAGE='1311009522100278',ZAVRON_INSTAGRAM_USERNAME='zavronsolutions_official';
 function socialProfileName(v){v=String(v||'').trim();if(!/^[a-zA-Z0-9_@-]{1,100}$/.test(v))throw Error('Enter your exact Upload-Post profile username.');return v;}
 function socialToken(v){v=String(v||'').trim();if(!v||v.length>1500||/[\r\n]/.test(v))throw Error('Enter a valid API token.');return v;}
@@ -856,31 +856,141 @@ async function telegramDirectProfile(token,channel){
  if(member.result?.status!=='creator'&&!(member.result?.status==='administrator'&&member.result?.can_post_messages===true))throw Error('Add the bot as a channel administrator with permission to post messages.');
  return {id:channel,name:safeText(chat.result.title||channel,100),checkedAt:new Date().toISOString()};
 }
+const PINTEREST_SCOPES=['user_accounts:read','boards:read','pins:read','pins:write'];
+function pinterestHttpError(error,label){
+ if(error.status===401)error.message=label+' HTTP 401 — use a current production OAuth user token. Sandbox tokens do not work here; App ID and App Secret are not access tokens.';
+ else if(error.status===403)error.message=label+' HTTP 403 — authorize the required scopes and check the app access tier.';
+ else if(error.status===404&&label==='Pinterest board')error.message='Pinterest board HTTP 404 — App ID is not a board ID. Use Find my boards to select an existing public board owned by @zavronsolutions.';
+ return error;
+}
+async function pinterestRead(token,path,label){
+ try{return await socialRequest('https://api.pinterest.com/v5'+path,{headers:{Authorization:'Bearer '+socialToken(token)}},label);}
+ catch(e){throw pinterestHttpError(e,label);}
+}
+function pinterestOAuthUrl(appId,redirect,state){
+ const uri=new URL('https://www.pinterest.com/oauth/');
+ uri.search=new URLSearchParams({client_id:appId,redirect_uri:redirect,response_type:'code',scope:PINTEREST_SCOPES.join(','),state}).toString();
+ return uri.href;
+}
+async function pinterestOAuthToken(appId,secret,redirect,code){
+ const auth=btoa(appId+':'+secret);
+ const result=await socialRequest('https://api.pinterest.com/v5/oauth/token',{method:'POST',headers:{Authorization:'Basic '+auth,'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams({grant_type:'authorization_code',code,redirect_uri:redirect,continuous_refresh:'true'}).toString()},'Pinterest OAuth token exchange');
+ const scopes=String(result.scope||'').split(/[ ,]+/);
+ if(!PINTEREST_SCOPES.every(scope=>scopes.includes(scope)))throw Error('Pinterest did not grant all required scopes, including pins:write. Reauthorize and check Standard app access.');
+ return {token:socialToken(result.access_token),expiresIn:Number(result.expires_in)||0};
+}
+// Pinterest uses its official API, not Upload-Post. Scope the account and board
+// to the verified brand. Read verification never creates a Pin.
+async function pinterestDirectBoards(token){
+ const account=await pinterestRead(token,'/user_account','Pinterest account');
+ if(String(account.username||'').toLowerCase()!=='zavronsolutions')throw Error('Authorize the Zavron Solutions Pinterest account (@zavronsolutions).');
+ const boards=[];let bookmark='';
+ for(let i=0;i<4;i++){
+  const q=new URLSearchParams({page_size:'100',privacy:'PUBLIC'});if(bookmark)q.set('bookmark',bookmark);
+  const result=await pinterestRead(token,'/boards?'+q,'Pinterest boards');
+  for(const b of result.items||[])if(/^\d+$/.test(String(b.id))&&b.privacy==='PUBLIC'&&!b.is_ads_only&&String(b.owner?.username||'').toLowerCase()==='zavronsolutions')boards.push({id:String(b.id),name:safeText(b.name,100)});
+  if(!result.bookmark||result.bookmark===bookmark)break;bookmark=String(result.bookmark);
+ }
+ return boards;
+}
+async function pinterestDirectProfile(token,board){
+ board=socialId(board,'pinterest');if(!board)throw Error('Enter the Pinterest board ID.');
+ const account=await pinterestRead(token,'/user_account','Pinterest account');
+ if(String(account.username||'').toLowerCase()!=='zavronsolutions')throw Error('Authorize the Zavron Solutions Pinterest account (@zavronsolutions).');
+ const destination=await pinterestRead(token,'/boards/'+board,'Pinterest board');
+ if(String(destination.id)!==board||String(destination.owner?.username||'').toLowerCase()!=='zavronsolutions'||destination.privacy!=='PUBLIC'||destination.is_ads_only===true)throw Error('Select a public board owned by @zavronsolutions.');
+ return {id:board,name:safeText(destination.name,100),username:'zavronsolutions',checkedAt:new Date().toISOString()};
+}
+async function pinterestDirectPost(token,board,record,image,extra=''){
+ await pinterestDirectProfile(token,board);
+ const url=ZAVRON_SITE+'/blog/'+encodeURIComponent(record.slug)+'/',title=safeText(record.title,100);
+ const description=safeText(safeText(record.description,380)+' '+socialHashtags(record,extra,'pinterest').join(' '),500);
+ const j=await socialRequest('https://api.pinterest.com/v5/pins',{method:'POST',headers:{Authorization:'Bearer '+socialToken(token),'Content-Type':'application/json'},body:JSON.stringify({board_id:board,title,description,link:url,alt_text:safeText(record.title,500),media_source:{source_type:'image_url',url:image}})},'Pinterest');
+ if(!/^\d+$/.test(String(j.id||'')))throw Error('Pinterest did not confirm the Pin ID.');
+ return {status:'published',url:'https://www.pinterest.com/pin/'+j.id+'/'};
+}
 function socialImage(record){
  if(!record.featuredImage)throw Error('Article has no featured image; social sharing held.');
  let u;try{u=new URL(record.featuredImage,ZAVRON_SITE+'/');}catch{throw Error('Invalid featured image URL.');}
  if(u.origin!==ZAVRON_SITE||u.username||u.password||!/^\/(assets|images|uploads)\//.test(u.pathname))throw Error('Social sharing supports public images hosted by the verified Zavron website. Other image sources are held for review.');
  return u.href;
 }
-function socialHashtags(record,extra=''){
+// Rank topic-relevant phrases (not invented search volume). A stable article seed
+// rotates secondary and intent tags without changing a retry's caption.
+function socialHashtags(record,extra='',platform=''){
+ const stop=new Set('a an the and or for to in on of by from with how what why when is are best guide complete comprehensive strategic mastering optimizing improve growth business businesses us usa'.split(' '));
  const clean=x=>String(x||'').normalize('NFKD').replace(/[^\p{L}\p{N}]+/gu,' ').trim().split(/\s+/).filter(Boolean).map(w=>w.charAt(0).toUpperCase()+w.slice(1)).join('').slice(0,38);
- const tags=[clean(record.keyword),clean(ZAVRON_CATEGORIES[record.category]?.[0]||'Digital Marketing'),'ZavronSolutions',...String(extra).split(/[\s,]+/).map(clean)].filter(x=>x&&x.length>=3);
- return [...new Map(tags.map(x=>[x.toLowerCase(),'#'+x])).values()].slice(0,8);
+ const words=x=>String(x||'').toLowerCase().match(/[a-z0-9]+/g)?.filter(w=>!stop.has(w))||[];
+ const focus=words(record.keyword),title=words(record.title),seed=[...String(record.slug||record.title)].reduce((h,c)=>((h*31+c.charCodeAt(0))>>>0),0);
+ const candidates=[];
+ const add=(phrase,base)=>{const tag=clean(phrase);if(tag.length<4||tag.length>38)return;const w=words(phrase),overlap=w.filter(x=>focus.includes(x)||title.includes(x)).length;candidates.push({tag,score:base+overlap*3+(w.length>=2&&w.length<=4?4:0),tie:(seed+[...tag].reduce((n,c)=>n+c.charCodeAt(0),0))%97});};
+ if(focus.length)add(focus.slice(0,4).join(' '),30);
+ if(title.length>=2)add(title.slice(0,3).join(' '),24);
+ for(const q of [...(Array.isArray(record.secondary)?record.secondary:String(record.secondary||'').split(',')),...(Array.isArray(record.searchQueries)?record.searchQueries:[])]){if(words(q).some(x=>focus.includes(x)||title.includes(x)))add(q,20);}
+ for(let i=0;i<title.length-1&&i<8;i++)add(title.slice(i,i+2+(seed+i)%2).join(' '),13);
+ const category=ZAVRON_CATEGORIES[record.category]?.[0]||'Digital Marketing';if(words(category).some(x=>focus.includes(x)||title.includes(x)))add(category,8);
+ for(const tag of String(extra).split(/[\s,]+/).filter(Boolean))if(words(tag).some(x=>focus.includes(x)||title.includes(x)))add(tag,7);
+ const result=[],seen=new Set();
+ for(const {tag} of candidates.sort((a,b)=>b.score-a.score||b.tie-a.tie)){const k=tag.toLowerCase();if(k==='zavronsolutions'||seen.has(k)||result.some(t=>t.toLowerCase().includes(k)&&k.length>12))continue;seen.add(k);result.push('#'+tag);}
+ const max=platform==='x'||platform==='bluesky'?3:/facebook|pinterest/.test(platform)?4:/instagram/.test(platform)?5:6;
+ return [...result.slice(0,max-1),'#ZavronSolutions'];
 }
 function socialCaption(record,platform,extra=''){
- const url=ZAVRON_SITE+'/blog/'+encodeURIComponent(record.slug)+'/',tags=socialHashtags(record,extra);
+ const url=ZAVRON_SITE+'/blog/'+encodeURIComponent(record.slug)+'/',tags=socialHashtags(record,extra,platform);
  const limit={x:260,bluesky:300,threads:490,pinterest:480,telegram:1000,'telegram-direct':1000,instagram:2100,'instagram-direct':2100,tiktok:1700,google_business:1400,discord:1900,mastodon:490}[platform]||1800;
  const hashtags=tags.slice(0,platform==='x'||platform==='bluesky'?3:6).join(' '),suffix='\n\n'+url+'\n\n'+hashtags;
  const title=safeText(record.title,150),meta=safeText(record.description,240);
  const budget=Math.max(0,limit-[...suffix].length);
  const content=[...((title+(meta?'\n\n'+meta:'')))];return content.slice(0,budget).join('').trim()+(content.length>budget?'…':'')+suffix;
 }
+// Manual X queue includes every distinct live static and database article.
+function xManualArticles(records,done=new Set(),extra=''){
+ const entries=new Map();
+ for(const r of records){
+  if(r.status!=='published'||!['static','native'].includes(r.source)||!(/^[a-z0-9][a-z0-9-]{0,199}$/).test(r.slug)||!r.title||done.has(r.slug))continue;
+  if(entries.has(r.slug)&&r.source!=='native')continue;
+  let image='';try{image=socialImage(r);}catch{}
+  // Preserve the canonical article link, even when a long slug needs a shorter caption.
+  const articleUrl=ZAVRON_SITE+'/blog/'+encodeURIComponent(r.slug)+'/',tags=socialHashtags(r,extra,'x').join(' ');
+  // X counts one URL as 23 characters; cap visible content conservatively.
+  const budget=240-23-tags.length-4,title=[...safeText(r.title,150)],meta=[...safeText(r.description,150)];
+  let body=title.join('')+(meta.length?' — '+meta.join(''):'');
+  body=[...body].length>budget?[...body].slice(0,Math.max(0,budget-1)).join('').trim()+'…':body;
+  entries.set(r.slug,{slug:r.slug,title:r.title,date:r.date,articleUrl,image,caption:body+'\n\n'+articleUrl+'\n\n'+tags});
+ }
+ return [...entries.values()].sort((a,b)=>(Date.parse(b.date)||0)-(Date.parse(a.date)||0)||a.slug.localeCompare(b.slug));
+}
+async function googleOAuthRequest(client,params){
+ const id=String(client.clientId||''),secret=String(client.clientSecret||'');
+ if(!/^[A-Za-z0-9_.-]{10,250}\.apps\.googleusercontent\.com$/.test(id)||!secret||secret.length>400)throw Error('Configure a Google OAuth Web application client ID and secret.');
+ const result=await socialRequest('https://oauth2.googleapis.com/token',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams({client_id:id,client_secret:secret,...params}).toString()},'Google OAuth');
+ if(!result.access_token)throw Error('Google OAuth did not grant an access token.');
+ return result;
+}
+async function googleRefresh(client){
+ if(!client?.refreshToken)throw Error('Google connection needs reauthorization.');
+ return (await googleOAuthRequest(client,{grant_type:'refresh_token',refresh_token:client.refreshToken})).access_token;
+}
+async function bloggerBlogs(access){
+ const j=await socialRequest('https://www.googleapis.com/blogger/v3/users/self/blogs?role=ADMIN',{headers:{Authorization:'Bearer '+socialToken(access)}},'Blogger blogs');
+ return (j.items||[]).filter(x=>/^\d+$/.test(String(x.id))&&/^https?:\/\//i.test(x.url||'')).map(x=>({id:String(x.id),name:safeText(x.name,100),url:x.url}));
+}
+async function bloggerDirectPost(client,blog,record,image){
+ const access=client.access||await googleRefresh(client),url=ZAVRON_SITE+'/blog/'+encodeURIComponent(record.slug)+'/',title=safeText(record.title,150);
+ if(!/^\d+$/.test(String(blog)))throw Error('Select an authorized Blogger blog.');
+ // A short, independently useful summary and source link rather than a duplicate full article.
+ const body='<p>'+esc(safeText(record.description||title,500))+'</p>'+(image?'<p><img src="'+esc(image)+'" alt="'+esc(title)+'"></p>':'')+'<p>Read the full guide on <a href="'+esc(url)+'">Zavron Solutions</a> for the complete discussion and practical next steps.</p>';
+ const j=await socialRequest('https://www.googleapis.com/blogger/v3/blogs/'+blog+'/posts/',{method:'POST',headers:{Authorization:'Bearer '+socialToken(access),'Content-Type':'application/json'},body:JSON.stringify({kind:'blogger#post',title,content:body,labels:socialHashtags(record,'','blogger').map(x=>x.slice(1))})},'Blogger');
+ let link;try{link=new URL(j.url);}catch{throw Error('Blogger did not return a confirmed post URL.');}
+ if(!j.id||!['http:','https:'].includes(link.protocol)||link.username||link.password)throw Error('Blogger did not confirm publication.');
+ return {status:'published',url:link.href,note:'Confirmed Blogger post; external link verification is separate.'};
+}
 function socialConfig(input,previous=null){
  const platforms=[...new Set(Array.isArray(input.platforms)?input.platforms:[])];
  if(platforms.some(k=>!SOCIAL_PLATFORMS.includes(k)&&!SOCIAL_DIRECT.includes(k))||!platforms.length)throw Error('Select at least one supported social channel.');
- if(['facebook','instagram','telegram'].some(p=>platforms.includes(p)&&platforms.includes(p+'-direct')))throw Error('Choose either the direct or Upload-Post route for the same platform, not both.');
+ if(['facebook','instagram','telegram','pinterest'].some(p=>platforms.includes(p)&&platforms.includes(p+'-direct')))throw Error('Choose either the direct or Upload-Post route for the same platform, not both.');
  const useUpload=platforms.some(k=>SOCIAL_PLATFORMS.includes(k)),profile=useUpload?socialProfileName(input.profile):'';
- const targets={facebook:socialId(input.facebook,'facebook'),linkedin:socialId(input.linkedin,'linkedin'),pinterest:socialId(input.pinterest,'pinterest'),gbp:socialId(input.gbp,'gbp'),telegram:socialId(input.telegram,'telegram'),directFacebook:socialId(input.directFacebook,'facebook'),directInstagram:socialId(input.directInstagram,'instagram'),instagramMode:input.instagramMode?instagramMode(input.instagramMode):''};
+ const targets={facebook:socialId(input.facebook,'facebook'),linkedin:socialId(input.linkedin,'linkedin'),pinterest:socialId(input.pinterest,'pinterest'),gbp:socialId(input.gbp,'gbp'),telegram:socialId(input.telegram,'telegram'),directFacebook:socialId(input.directFacebook,'facebook'),directInstagram:socialId(input.directInstagram,'instagram'),directPinterest:socialId(input.directPinterest,'pinterest'),directBlogger:socialId(input.directBlogger,'blogger'),instagramMode:input.instagramMode?instagramMode(input.instagramMode):''};
  if(platforms.includes('facebook')&&!targets.facebook)throw Error('Enter the Facebook Page ID for Upload-Post.');
  if(platforms.includes('linkedin')&&!targets.linkedin)throw Error('Enter the LinkedIn Company Page ID or personal.');
  if(platforms.includes('pinterest')&&!targets.pinterest)throw Error('Enter a Pinterest board ID.');
@@ -888,13 +998,15 @@ function socialConfig(input,previous=null){
  if(platforms.includes('facebook-direct')&&targets.directFacebook!==ZAVRON_FACEBOOK_PAGE)throw Error('Connect the verified Zavron Facebook Page first.');
  if(platforms.includes('instagram-direct')&&(!targets.directInstagram||!targets.instagramMode))throw Error('Verify the authorized Zavron Instagram account first.');
  if(platforms.includes('telegram-direct')&&!targets.telegram)throw Error('Connect your Telegram channel first.');
+ if(platforms.includes('pinterest-direct')&&!targets.directPinterest)throw Error('Verify the Pinterest public board first.');
+ if(platforms.includes('blogger-direct')&&!targets.directBlogger)throw Error('Verify an owned Blogger blog first.');
  const count=Number(input.count||5),frequency=String(input.frequency||'30');
  if(!Number.isSafeInteger(count)||count<1)throw Error('Enter a positive whole number for articles per social run.');
  if(!['15','30','60'].includes(frequency))throw Error('Choose a valid social check interval.');
- return {owner:ownerTag,enabled:input.enabled===true,site:ZAVRON_SITE,branch:safeBranch(input.branch),profile,platforms,targets,count,frequency,extra:safeText(input.extra||'',200),credentialRevision:Object.fromEntries(['facebook-direct','instagram-direct'].flatMap(p=>{const v=input.credentialRevision?.[p];return typeof v==='string'&&Number.isFinite(Date.parse(v))?[[p,v]]:[];})),startAt:previous?.startAt||(input.includeExisting===true?'1970-01-01T00:00:00.000Z':new Date().toISOString())};
+ return {owner:ownerTag,enabled:input.enabled===true,site:ZAVRON_SITE,branch:safeBranch(input.branch),profile,platforms,targets,count,frequency,extra:safeText(input.extra||'',200),credentialRevision:Object.fromEntries(['facebook-direct','instagram-direct','pinterest-direct'].flatMap(p=>{const v=input.credentialRevision?.[p];return typeof v==='string'&&Number.isFinite(Date.parse(v))?[[p,v]]:[];})),startAt:previous?.startAt||(input.includeExisting===true?'1970-01-01T00:00:00.000Z':new Date().toISOString())};
 }
 function socialWorkflow(cfg){
- return '# '+ownerTag+'\nname: SEO Social Publisher\non:\n  workflow_dispatch:\n  schedule:\n    - cron: '+JSON.stringify(cfg.frequency==='60'?'17 * * * *':'7/'+cfg.frequency+' * * * *')+'\npermissions:\n  contents: write\nconcurrency:\n  group: github-seo-social-publisher\n  cancel-in-progress: false\njobs:\n  shares:\n    runs-on: ubuntu-latest\n    timeout-minutes: 25\n    steps:\n      - uses: actions/checkout@v4\n        with:\n          persist-credentials: false\n      - uses: actions/setup-node@v4\n        with:\n          node-version: 22\n'+(cfg.platforms?.includes('instagram-direct')?'      - name: Prepare Instagram image converter\n        run: command -v magick >/dev/null || command -v convert >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y imagemagick)\n':'')+'      - run: node .seo-publisher/social-run.mjs\n        env:\n          GITHUB_REPOSITORY: ${{ github.repository }}\n          SEO_GITHUB_TOKEN: ${{ secrets.SEO_GITHUB_TOKEN || github.token }}\n          ZAVRON_ADMIN_EMAIL: ${{ secrets.ZAVRON_ADMIN_EMAIL }}\n          ZAVRON_ADMIN_PASSWORD: ${{ secrets.ZAVRON_ADMIN_PASSWORD }}\n'+(cfg.platforms?.some(p=>SOCIAL_PLATFORMS.includes(p))?'          SOCIAL_UPLOAD_POST_KEY: ${{ secrets.SOCIAL_UPLOAD_POST_KEY }}\n':'')+''+(cfg.platforms?.includes('facebook-direct')?'          SOCIAL_FACEBOOK_PAGE_TOKEN: ${{ secrets.SOCIAL_META_PAGE_TOKEN || secrets.SOCIAL_FACEBOOK_PAGE_TOKEN }}\n':'')+''+(cfg.platforms?.includes('instagram-direct')?'          SOCIAL_INSTAGRAM_ACCESS_TOKEN: ${{ '+(cfg.targets.instagramMode==='facebook'?'secrets.SOCIAL_META_PAGE_TOKEN || ':'')+'secrets.SOCIAL_INSTAGRAM_ACCESS_TOKEN }}\n':'')+''+(cfg.platforms?.includes('telegram-direct')?'          SOCIAL_TELEGRAM_TOKEN: ${{ secrets.SOCIAL_TELEGRAM_TOKEN }}\n':'')+'';
+ return '# '+ownerTag+'\nname: SEO Social Publisher\non:\n  workflow_dispatch:\n  schedule:\n    - cron: '+JSON.stringify(cfg.frequency==='60'?'17 * * * *':'7/'+cfg.frequency+' * * * *')+'\npermissions:\n  contents: write\nconcurrency:\n  group: github-seo-social-publisher\n  cancel-in-progress: false\njobs:\n  shares:\n    runs-on: ubuntu-latest\n    timeout-minutes: 25\n    steps:\n      - uses: actions/checkout@v4\n        with:\n          persist-credentials: false\n      - uses: actions/setup-node@v4\n        with:\n          node-version: 22\n'+(cfg.platforms?.includes('instagram-direct')?'      - name: Prepare Instagram image converter\n        run: command -v magick >/dev/null || command -v convert >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y imagemagick)\n':'')+'      - run: node .seo-publisher/social-run.mjs\n        env:\n          GITHUB_REPOSITORY: ${{ github.repository }}\n          SEO_GITHUB_TOKEN: ${{ secrets.SEO_GITHUB_TOKEN || github.token }}\n          ZAVRON_ADMIN_EMAIL: ${{ secrets.ZAVRON_ADMIN_EMAIL }}\n          ZAVRON_ADMIN_PASSWORD: ${{ secrets.ZAVRON_ADMIN_PASSWORD }}\n'+(cfg.platforms?.some(p=>SOCIAL_PLATFORMS.includes(p))?'          SOCIAL_UPLOAD_POST_KEY: ${{ secrets.SOCIAL_UPLOAD_POST_KEY }}\n':'')+''+(cfg.platforms?.includes('facebook-direct')?'          SOCIAL_FACEBOOK_PAGE_TOKEN: ${{ secrets.SOCIAL_META_PAGE_TOKEN || secrets.SOCIAL_FACEBOOK_PAGE_TOKEN }}\n':'')+''+(cfg.platforms?.includes('instagram-direct')?'          SOCIAL_INSTAGRAM_ACCESS_TOKEN: ${{ '+(cfg.targets.instagramMode==='facebook'?'secrets.SOCIAL_META_PAGE_TOKEN || ':'')+'secrets.SOCIAL_INSTAGRAM_ACCESS_TOKEN }}\n':'')+''+(cfg.platforms?.includes('telegram-direct')?'          SOCIAL_TELEGRAM_TOKEN: ${{ secrets.SOCIAL_TELEGRAM_TOKEN }}\n':'')+(cfg.platforms?.includes('pinterest-direct')?'          SOCIAL_PINTEREST_ACCESS_TOKEN: ${{ secrets.SOCIAL_PINTEREST_ACCESS_TOKEN }}\n':'')+(cfg.platforms?.includes('blogger-direct')?'          BLOGGER_GOOGLE_CLIENT_ID: ${{ secrets.BLOGGER_GOOGLE_CLIENT_ID }}\n          BLOGGER_GOOGLE_CLIENT_SECRET: ${{ secrets.BLOGGER_GOOGLE_CLIENT_SECRET }}\n          BLOGGER_GOOGLE_REFRESH_TOKEN: ${{ secrets.BLOGGER_GOOGLE_REFRESH_TOKEN }}\n':'');
 }
 function socialArticles(records,cfg){
  return records.filter(r=>r.bot&&r.status==='published'&&r.source==='native'&&/^[a-z0-9-]{1,120}$/.test(r.slug)&&Number.isFinite(Date.parse(r.date))&&Date.parse(r.date)>=Date.parse(cfg.startAt)).sort((a,b)=>Date.parse(a.date)-Date.parse(b.date)||a.slug.localeCompare(b.slug));
@@ -937,6 +1049,8 @@ async function socialDirectPost(platform,record,image,cfg,secrets){
   if(!j.id&&!j.post_id)throw Error('Facebook did not confirm the post ID.');
   return {status:'published',url:'https://www.facebook.com/'+encodeURIComponent(j.post_id||j.id)};
  }
+ if(platform==='blogger-direct')return bloggerDirectPost(secrets.blogger,cfg.targets.directBlogger,record,image);
+ if(platform==='pinterest-direct')return pinterestDirectPost(secrets.pinterest,cfg.targets.directPinterest,record,image,cfg.extra);
  if(platform==='instagram-direct')return instagramDirectPost(secrets.instagram,cfg.targets.instagramMode,cfg.targets.directInstagram,image,caption,record.title);
  if(platform==='telegram-direct'){
   const j=await telegramRequest(secrets.telegram,'sendPhoto',{chat_id:cfg.targets.telegram,photo:image,caption});
@@ -949,7 +1063,7 @@ async function socialDirectPost(platform,record,image,cfg,secrets){
 // Direct posts have no idempotency guarantee: an ambiguous outcome is held, never blindly reposted.
 function retryDirectAuth(cfg,p,d){
  const rev=cfg.credentialRevision?.[p];
- return !!(rev&&['facebook-direct','instagram-direct'].includes(p)&&d?.status==='failed'&&d.note==='Platform HTTP 401; review connection and account.'&&d.credentialRevision!==rev);
+ return !!(rev&&['facebook-direct','instagram-direct','pinterest-direct'].includes(p)&&d?.status==='failed'&&d.note==='Platform HTTP 401; review connection and account.'&&d.credentialRevision!==rev);
 }
 async function processSocialArticle(cfg,record,entry,secrets,save,deps={}){
  const verify=deps.verifyImage||socialVerifyImage,request=deps.uploadPostRequest||uploadPostRequest,direct=deps.directPost||socialDirectPost;
@@ -978,9 +1092,9 @@ async function processSocialArticle(cfg,record,entry,secrets,save,deps={}){
   }
  }
  for(const p of SOCIAL_DIRECT)if(entry.deliveries[p]?.status==='reserved'){entry.deliveries[p]={status:'unknown',url:'',note:'Previous connection interrupted; verify on this platform before reposting.'};await persist();}
- for(const p of cfg.platforms)if(retryDirectAuth(cfg,p,entry.deliveries[p])||entry.deliveries[p]?.status==='image-hold')delete entry.deliveries[p];
+ for(const p of cfg.platforms)if(retryDirectAuth(cfg,p,entry.deliveries[p])||entry.deliveries[p]?.status==='image-hold'||(SOCIAL_DIRECT.includes(p)&&entry.deliveries[p]?.status==='deferred'&&entry.deliveries[p]?.note==='Platform rate limit; retry after cooldown.'&&Number(entry.deliveries[p]?.retryAt)<=Date.now()))delete entry.deliveries[p];
  // Switching the connection route must not repost the same article to the same network.
- for(const [platform,alternate] of [['facebook','facebook-direct'],['facebook-direct','facebook'],['instagram','instagram-direct'],['instagram-direct','instagram'],['telegram','telegram-direct'],['telegram-direct','telegram']]){
+ for(const [platform,alternate] of [['facebook','facebook-direct'],['facebook-direct','facebook'],['instagram','instagram-direct'],['instagram-direct','instagram'],['telegram','telegram-direct'],['telegram-direct','telegram'],['pinterest','pinterest-direct'],['pinterest-direct','pinterest']]){
   if(cfg.platforms.includes(platform)&&!entry.deliveries[platform]&&entry.deliveries[alternate]&&!['failed','image-hold'].includes(entry.deliveries[alternate].status)){entry.deliveries[platform]={status:'skipped',url:'',note:'Already submitted through the alternate connection route.'};await persist();}
  }
  const fresh=cfg.platforms.filter(p=>!entry.deliveries[p]);if(!fresh.length)return {entry,changed};
@@ -996,13 +1110,13 @@ async function processSocialArticle(cfg,record,entry,secrets,save,deps={}){
    else for(const p of group)entry.deliveries[p]={status:'pending',url:'',note:'Delivery unconfirmed; will recheck using the same request ID.'};await persist();}
  }
  for(const p of fresh.filter(p=>SOCIAL_DIRECT.includes(p))){
-  if(p==='facebook-direct'&&!secrets.facebook||p==='instagram-direct'&&!secrets.instagram||p==='telegram-direct'&&!secrets.telegram)continue;
+  if(deps.throttled?.has(p)||p==='facebook-direct'&&!secrets.facebook||p==='instagram-direct'&&!secrets.instagram||p==='telegram-direct'&&!secrets.telegram||p==='pinterest-direct'&&!secrets.pinterest||p==='blogger-direct'&&!secrets.blogger?.refreshToken)continue;
   let directImage=image;
   if(p==='instagram-direct'){
    try{if(!deps.prepareInstagramImage)throw Error('JPEG converter is not available.');directImage=await deps.prepareInstagramImage(image);}catch{entry.deliveries[p]={status:'image-hold',url:'',note:'Instagram JPEG preparation or public delivery failed before posting.'};await persist();continue;}
   }
   entry.deliveries[p]={status:'reserved',url:''};await persist();
-  try{entry.deliveries[p]=await direct(p,record,directImage,cfg,secrets);}catch(e){entry.deliveries[p]={status:e.status&&e.status<500?'failed':'unknown',url:'',note:e.status?'Platform HTTP '+e.status+'; review connection and account.':'Unconfirmed delivery. Verify manually before retrying.',...(e.status===401&&cfg.credentialRevision?.[p]?{credentialRevision:cfg.credentialRevision[p]}:{})};}await persist();
+  try{entry.deliveries[p]=await direct(p,record,directImage,cfg,secrets);}catch(e){if(e.status===429){deps.throttled?.add(p);entry.deliveries[p]={status:'deferred',url:'',note:'Platform rate limit; retry after cooldown.',retryAt:Date.now()+60*60000};}else entry.deliveries[p]={status:e.status&&e.status<500?'failed':'unknown',url:'',note:e.status?'Platform HTTP '+e.status+'; review connection and account.':'Unconfirmed delivery. Verify manually before retrying.',...(e.status===401&&cfg.credentialRevision?.[p]?{credentialRevision:cfg.credentialRevision[p]}:{})};}await persist();
  }
  return {entry,changed};
 }
@@ -1023,7 +1137,7 @@ async function runSocialCampaign(conn,cfg,secrets,deps={}){
  if(cfg.platforms.some(p=>SOCIAL_PLATFORMS.includes(p))&&!secrets.upload&&!cfg.platforms.some(p=>SOCIAL_DIRECT.includes(p)))throw Error('Add SOCIAL_UPLOAD_POST_KEY in repository Actions secrets.');
  const inventory=deps.inventory|| (async()=>nativeInventory((await nativeLogin(secrets.email,secrets.password)).session));
  const records=socialArticles((await inventory()).records,cfg);
- const cache=new Map(),started=now();let processed=0,pending=0,missingSecrets=0;
+ const cache=new Map(),started=now(),throttled=new Set();let processed=0,pending=0,missingSecrets=0;
  for(const record of records){
   if(now()-started>15*60000||processed>=cfg.count)break;
   const month=new Date(record.date).toISOString().slice(0,7),path='.seo-publisher/social-ledger/'+month+'.json';
@@ -1033,7 +1147,7 @@ async function runSocialCampaign(conn,cfg,secrets,deps={}){
   if(prior?.jobs?.some(j=>j.retryAfter>now())&&cfg.platforms.every(p=>prior.deliveries[p])){pending++;continue;}
   const result=await processSocialArticle(cfg,record,prior,secrets,async entry=>{
    bucket.doc.entries[record.slug]=entry;const content=JSON.stringify(bucket.doc)+'\n';await write(path,content,bucket.raw);bucket.raw=content;
-  },deps);
+  },{...deps,throttled});
   if(result.changed)processed++;else if(cfg.platforms.some(p=>!result.entry.deliveries[p]))missingSecrets++;
   if(result.entry.jobs.some(j=>['reserved','submitted','awaiting-approval'].includes(j.state)))pending++;
  }
@@ -1046,4 +1160,4 @@ async function runSocialCampaign(conn,cfg,secrets,deps={}){
  if(processed||!old||old.eligible!==summary.eligible||old.missingSecrets!==summary.missingSecrets||old.pending!==summary.pending)await write(socialReportPath,JSON.stringify(summary,null,2)+'\n',raw);
  return summary;
 }
-export {SOCIAL_PLATFORMS,SOCIAL_DIRECT,socialConfigPath,socialReportPath,socialConfig,socialWorkflow,socialCaption,socialHashtags,socialImage,socialPayload,socialDelivery,socialArticles,socialRequestId,uploadPostProfile,facebookDirectProfile,instagramDirectProfile,instagramDirectPost,telegramDirectProfile,processSocialArticle,runSocialCampaign};
+export {SOCIAL_PLATFORMS,SOCIAL_DIRECT,socialConfigPath,socialReportPath,socialConfig,socialWorkflow,socialCaption,socialHashtags,socialImage,socialPayload,socialDelivery,socialArticles,socialRequestId,uploadPostProfile,facebookDirectProfile,instagramDirectProfile,instagramDirectPost,telegramDirectProfile,pinterestDirectBoards,pinterestDirectProfile,pinterestDirectPost,pinterestOAuthUrl,pinterestOAuthToken,xManualArticles,googleOAuthRequest,googleRefresh,bloggerBlogs,bloggerDirectPost,processSocialArticle,runSocialCampaign};

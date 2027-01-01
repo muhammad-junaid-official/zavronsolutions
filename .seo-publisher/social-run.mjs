@@ -48,7 +48,7 @@ async function prepareInstagramImage(source){
 }
 try{
  const r=await runSocialCampaign(conn,config,{
-  upload:process.env.SOCIAL_UPLOAD_POST_KEY,facebook:process.env.SOCIAL_FACEBOOK_PAGE_TOKEN,instagram:process.env.SOCIAL_INSTAGRAM_ACCESS_TOKEN,telegram:process.env.SOCIAL_TELEGRAM_TOKEN,
+  upload:process.env.SOCIAL_UPLOAD_POST_KEY,facebook:process.env.SOCIAL_FACEBOOK_PAGE_TOKEN,instagram:process.env.SOCIAL_INSTAGRAM_ACCESS_TOKEN,telegram:process.env.SOCIAL_TELEGRAM_TOKEN,pinterest:process.env.SOCIAL_PINTEREST_ACCESS_TOKEN,blogger:{clientId:process.env.BLOGGER_GOOGLE_CLIENT_ID,clientSecret:process.env.BLOGGER_GOOGLE_CLIENT_SECRET,refreshToken:process.env.BLOGGER_GOOGLE_REFRESH_TOKEN},
   email:process.env.ZAVRON_ADMIN_EMAIL,password:process.env.ZAVRON_ADMIN_PASSWORD
  },{prepareInstagramImage});
  console.log(r.stopped?'Social sharing paused.':'Eligible articles: '+r.eligible+'; processed: '+r.processed+'; pending provider status: '+r.pending+'; missing credentials: '+r.missingSecrets+'. Inspect the dashboard report.');
