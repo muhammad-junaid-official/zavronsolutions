@@ -1,11 +1,191 @@
 {
   "owner": "github-seo-auto-publisher-v1",
-  "checkedAt": "2027-01-01T15:47:29.695Z",
-  "eligible": 441,
+  "checkedAt": "2027-01-01T21:55:27.000Z",
+  "eligible": 485,
   "processed": 10,
   "pending": 9,
   "missingSecrets": 0,
   "rows": [
+    {
+      "slug": "wordpress-image-compression-guide",
+      "title": "WordPress Image Compression: A Guide for Faster Websites",
+      "date": "2026-12-31T20:59:28.256Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/wordpress-image-compression-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122142362781461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2027-01-01T21:55:24.311Z"
+    },
+    {
+      "slug": "website-domain-redirects-strategic-guide",
+      "title": "Website Domain Redirects: A Strategic Guide for US Brands",
+      "date": "2026-12-31T20:59:07.678Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/website-domain-redirects-strategic-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122142362571461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2027-01-01T21:54:55.719Z"
+    },
+    {
+      "slug": "video-production-shot-lists-strategic-guide",
+      "title": "Video production shot lists: A Strategic Guide for US Brands",
+      "date": "2026-12-31T19:57:18.751Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/video-production-shot-lists-strategic-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122142362397461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2027-01-01T21:54:28.673Z"
+    },
+    {
+      "slug": "content-freshness-signals-strategy-guide",
+      "title": "Content Freshness Signals: A Strategic Guide for US Business",
+      "date": "2026-12-31T19:56:42.317Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/content-freshness-signals-strategy-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122142362253461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2027-01-01T21:54:03.284Z"
+    },
+    {
+      "slug": "local-service-page-comparisons-guide",
+      "title": "Local service page comparisons: A Strategic Guide for US Growth",
+      "date": "2026-12-31T19:56:20.058Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/local-service-page-comparisons-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122142362109461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2027-01-01T21:53:38.712Z"
+    },
+    {
+      "slug": "technical-seo-release-checklist",
+      "title": "Technical SEO release checklist: A Strategic Guide for US Brands",
+      "date": "2026-12-31T19:56:01.825Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/technical-seo-release-checklist.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122142361965461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2027-01-01T21:53:11.604Z"
+    },
+    {
+      "slug": "woocommerce-variable-product-setup",
+      "title": "Expert WooCommerce Variable Product Setup for US Stores",
+      "date": "2026-12-31T19:55:45.210Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/woocommerce-variable-product-setup.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122142361833461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2027-01-01T21:52:41.926Z"
+    },
+    {
+      "slug": "wordpress-block-accessibility-guide",
+      "title": "Mastering WordPress Block Accessibility for US Businesses",
+      "date": "2026-12-31T19:55:22.121Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/wordpress-block-accessibility-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122142361665461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2027-01-01T21:52:13.376Z"
+    },
+    {
+      "slug": "web-font-fallback-strategy",
+      "title": "Mastering the Web Font Fallback Strategy for US Sites",
+      "date": "2026-12-31T19:55:01.521Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/web-font-fallback-strategy.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122142361455461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2027-01-01T21:51:46.447Z"
+    },
+    {
+      "slug": "website-portfolio-presentation-strategy-guide",
+      "title": "Website Portfolio Presentation: A Strategy for US Agencies",
+      "date": "2026-12-31T19:54:44.695Z",
+      "image": "https://www.zavronsolutions.com/assets/article-covers/website-portfolio-presentation-strategy-guide.png",
+      "deliveries": {
+        "facebook-direct": {
+          "status": "published",
+          "url": "https://www.facebook.com/1311009522100278_122142361311461835"
+        },
+        "instagram-direct": {
+          "status": "failed",
+          "url": "",
+          "note": "Platform HTTP 403; review connection and account."
+        }
+      },
+      "updatedAt": "2027-01-01T21:51:18.391Z"
+    },
     {
       "slug": "lead-magnet-page-design-for-growth",
       "title": "Lead Magnet Page Design: Strategies for High-Conversion US Growth",
@@ -545,186 +725,6 @@
         }
       },
       "updatedAt": "2027-01-01T00:16:12.694Z"
-    },
-    {
-      "slug": "faceted-navigation-seo-best-practices",
-      "title": "Faceted Navigation SEO: Best Practices for US Websites",
-      "date": "2026-12-31T16:05:44.023Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/faceted-navigation-seo-best-practices.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122142111255461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-31T19:10:23.532Z"
-    },
-    {
-      "slug": "hire-zavron-solutions-for-social-media-marketing-services",
-      "title": "Hire Zavron Solutions for Social Media Marketing Services",
-      "date": "2026-12-31T15:58:45.552Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/hire-zavron-solutions-for-social-media-marketing-services.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122142111003461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-31T19:09:48.445Z"
-    },
-    {
-      "slug": "wordpress-admin-editorial-roles",
-      "title": "WordPress Admin Editorial Roles: A Guide for Team Efficiency",
-      "date": "2026-12-31T02:32:43.695Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/wordpress-admin-editorial-roles.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122142110463461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-31T19:09:10.270Z"
-    },
-    {
-      "slug": "website-prototyping-feedback-strategic-guide",
-      "title": "Website Prototyping Feedback: A Strategic Guide for US Brands",
-      "date": "2026-12-31T02:32:11.836Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/website-prototyping-feedback-strategic-guide.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122142109863461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-31T19:08:29.010Z"
-    },
-    {
-      "slug": "digital-marketing-content-repurposing-strategies",
-      "title": "Digital Marketing Content Repurposing Strategies for US Growth",
-      "date": "2026-12-31T02:31:52.489Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/digital-marketing-content-repurposing-strategies.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122142109581461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-31T19:07:51.968Z"
-    },
-    {
-      "slug": "brand-presentation-templates-for-zavron-admin",
-      "title": "Brand Presentation Templates For Zavron Admin Efficiency",
-      "date": "2026-12-31T02:31:36.479Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/brand-presentation-templates-for-zavron-admin.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122142109035461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-31T19:07:14.539Z"
-    },
-    {
-      "slug": "responsive-table-design-for-zavron-admin",
-      "title": "Responsive table design For Zavron admin and business sites",
-      "date": "2026-12-31T02:31:13.220Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/responsive-table-design-for-zavron-admin.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122142108849461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-31T19:06:37.862Z"
-    },
-    {
-      "slug": "topic-cluster-editorial-planning-for-growth",
-      "title": "Topic cluster editorial planning for strategic US growth",
-      "date": "2026-12-31T02:30:57.434Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/topic-cluster-editorial-planning-for-growth.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122142108525461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-31T19:05:59.945Z"
-    },
-    {
-      "slug": "local-seo-review-response-workflow",
-      "title": "Local SEO Review Response Workflow for Small Business Growth",
-      "date": "2026-12-31T02:30:40.107Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/local-seo-review-response-workflow.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122142108321461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-31T19:05:24.670Z"
-    },
-    {
-      "slug": "seo-category-page-structure",
-      "title": "Optimizing SEO category page structure for US Business Growth",
-      "date": "2026-12-31T02:28:42.037Z",
-      "image": "https://www.zavronsolutions.com/assets/article-covers/seo-category-page-structure.png",
-      "deliveries": {
-        "facebook-direct": {
-          "status": "published",
-          "url": "https://www.facebook.com/1311009522100278_122142108051461835"
-        },
-        "instagram-direct": {
-          "status": "failed",
-          "url": "",
-          "note": "Platform HTTP 403; review connection and account."
-        }
-      },
-      "updatedAt": "2026-12-31T19:04:48.784Z"
     }
   ]
 }
