@@ -4,14 +4,19 @@
   "processed": 221,
   "published": 221,
   "drafts": 0,
-  "pending": null,
+  "pending": {
+    "slug": "website-page-transition-effects-for-ux-retention",
+    "title": "Website Page Transition Effects: A Guide to UX Retention 2027",
+    "keyword": "website page transition effects",
+    "status": "published"
+  },
   "activeRun": {
     "id": "8b41f0a7-b72a-439f-b251-5a8c291585e8",
     "slot": "2027-01-01T09:30",
     "target": 20,
     "done": 1
   },
-  "updated": "2027-01-01T21:28:14.606Z",
+  "updated": "2027-01-01T21:28:55.750Z",
   "lastSlot": "2027-01-01T09:30",
   "rejectedTopics": [
     {
